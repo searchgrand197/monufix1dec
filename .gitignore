@@ -1,0 +1,22 @@
+# Runtime data — never commit or deploy over the VPS copy
+db.sqlite3
+db.sqlite3-journal
+db.sqlite3-wal
+db.sqlite3-shm
+
+.env
+venv/
+.venv/
+
+__pycache__/
+*.py[cod]
+
+node_modules/
+
+message-sender/.baileys_auth/
+message-sender/.wwebjs_auth/
+message-sender/.wwebjs_cache/
+message-sender/*.log
+message-sender/.gateway-spawn.lock
+
+*.log

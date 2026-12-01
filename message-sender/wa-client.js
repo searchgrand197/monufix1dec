@@ -16,6 +16,7 @@ const {
   makeWASocket,
   useMultiFileAuthState,
   fetchLatestBaileysVersion,
+  fetchLatestWaWebVersion,
   makeCacheableSignalKeyStore,
   DisconnectReason,
   Browsers,
@@ -100,7 +101,7 @@ class WhatsAppClient {
     if (resetAuth) this._wipeAuth();
 
     const { state, saveCreds } = await useMultiFileAuthState(AUTH_DIR);
-    const { version } = await fetchLatestBaileysVersion();
+    const version = await this._resolveVersion();
     this.log(`starting Baileys against WhatsApp protocol v${version.join('.')}`);
 
     const sock = makeWASocket({
@@ -110,7 +111,7 @@ class WhatsAppClient {
         keys: makeCacheableSignalKeyStore(state.keys, this.logger),
       },
       logger: this.logger,
-      browser: Browsers.ubuntu('Chrome'),
+      browser: Browsers.macOS('Chrome'),
       syncFullHistory: false,
       markOnlineOnConnect: false,
       generateHighQualityLinkPreview: false,
@@ -156,6 +157,12 @@ class WhatsAppClient {
 
       if (this.stopped) return;
 
+      if (statusCode === 405) {
+        this.lastError = 'WhatsApp rejected this client version (405). Restart the sender to fetch a new QR.';
+        this.initializing = false;
+        this.emit();
+      }
+
       if (statusCode === DisconnectReason.loggedOut) {
         // The session is dead; only a fresh QR scan can restore it.
         this.lastError = 'WhatsApp session was logged out. Scan the QR code again.';
@@ -176,6 +183,17 @@ class WhatsAppClient {
         if (!this.stopped) void this.start();
       }, delay);
     }
+  }
+
+  async _resolveVersion() {
+    const live = await fetchLatestWaWebVersion();
+    if (live && live.isLatest && Array.isArray(live.version)) {
+      this.log(`live WhatsApp Web revision ${live.version.join('.')}`);
+      return live.version;
+    }
+    const fallback = await fetchLatestBaileysVersion();
+    this.log(`live WhatsApp Web revision unavailable, using Baileys ${fallback.version.join('.')}`);
+    return fallback.version;
   }
 
   async _closeSocket() {
