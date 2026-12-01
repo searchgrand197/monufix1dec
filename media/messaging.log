@@ -1904,3 +1904,1798 @@ INFO 2026-10-05 11:07:42,319 services 3215012 134184597168448 [Queue] Message en
 INFO 2026-10-05 11:07:43,937 services 3215012 134184541619904 [Queue] Message ID 1583 delivered successfully.
 INFO 2026-10-05 11:23:10,289 services 3215012 134184597168448 [Queue] Message enqueued: ID 1584 to 919050205943
 INFO 2026-10-05 11:23:12,445 services 3215012 134184541619904 [Queue] Message ID 1584 delivered successfully.
+INFO 2026-10-05 12:01:52,524 services 3215012 134184597168448 [Queue] Message enqueued: ID 1585 to 919416663523
+INFO 2026-10-05 12:01:53,979 services 3215012 134184541619904 [Queue] Message ID 1585 delivered successfully.
+INFO 2026-10-05 12:11:26,557 services 3215012 134184597168448 [Queue] Message enqueued: ID 1586 to 918506094001
+INFO 2026-10-05 12:11:28,002 services 3215012 134184541619904 [Queue] Message ID 1586 delivered successfully.
+INFO 2026-10-05 12:13:07,035 services 3215013 134184597168448 [Queue] Message enqueued: ID 1587 to 919406218767
+INFO 2026-10-05 12:13:08,408 services 3215013 134184541619904 [Queue] Message ID 1587 delivered successfully.
+INFO 2026-10-05 12:20:54,346 services 3215012 134184597168448 [Queue] Message enqueued: ID 1588 to 918645931000
+INFO 2026-10-05 12:20:56,398 services 3215012 134184541619904 [Queue] Message ID 1588 delivered successfully.
+INFO 2026-10-05 12:30:42,607 services 3215013 134184597168448 [Queue] Message enqueued: ID 1589 to 918295548220
+INFO 2026-10-05 12:30:44,232 services 3215013 134184541619904 [Queue] Message ID 1589 delivered successfully.
+INFO 2026-10-05 12:42:51,625 services 3215012 134184597168448 [Queue] Message enqueued: ID 1590 to 918645931000
+INFO 2026-10-05 12:42:53,259 services 3215012 134184541619904 [Queue] Message ID 1590 delivered successfully.
+INFO 2026-10-05 13:36:04,864 services 3215012 134184597168448 [Queue] Message enqueued: ID 1591 to 918221004775
+INFO 2026-10-05 13:36:06,407 services 3215012 134184541619904 [Queue] Message ID 1591 delivered successfully.
+INFO 2026-10-05 13:38:48,150 services 3215013 134184597168448 [Queue] Message enqueued: ID 1592 to 918221004775
+INFO 2026-10-05 13:38:48,762 services 3215013 134184541619904 [Queue] Message ID 1592 delivered successfully.
+INFO 2026-10-05 14:11:46,775 services 3215012 134184597168448 [Queue] Message enqueued: ID 1593 to 918221004775
+INFO 2026-10-05 14:11:48,197 services 3215012 134184541619904 [Queue] Message ID 1593 delivered successfully.
+INFO 2026-10-05 15:14:50,497 services 3215014 134184597168448 [Queue] Message enqueued: ID 1594 to 919813700056
+INFO 2026-10-05 15:14:52,177 services 3215014 134184541619904 [Queue] Message ID 1594 delivered successfully.
+INFO 2026-10-05 15:30:30,892 services 3215012 134184597168448 [Queue] Message enqueued: ID 1595 to 918199845352
+INFO 2026-10-05 15:30:32,497 services 3215012 134184541619904 [Queue] Message ID 1595 delivered successfully.
+INFO 2026-10-05 16:29:40,810 services 3215014 134184597168448 [Queue] Message enqueued: ID 1596 to 919416537431
+INFO 2026-10-05 16:29:42,134 services 3215014 134184541619904 [Queue] Message ID 1596 delivered successfully.
+INFO 2026-10-05 16:39:21,395 services 3215012 134184597168448 [Queue] Message enqueued: ID 1597 to 919813700056
+INFO 2026-10-05 16:39:22,902 services 3215012 134184541619904 [Queue] Message ID 1597 delivered successfully.
+INFO 2026-10-06 11:07:32,062 services 3215012 134184597168448 [Queue] Message enqueued: ID 1598 to 919671212841
+INFO 2026-10-06 11:07:33,993 services 3215012 134184541619904 [Queue] Message ID 1598 delivered successfully.
+INFO 2026-10-06 11:19:46,716 services 3215012 134184597168448 [Queue] Message enqueued: ID 1599 to 919671212841
+INFO 2026-10-06 11:19:48,463 services 3215012 134184541619904 [Queue] Message ID 1599 delivered successfully.
+INFO 2026-10-06 11:42:55,654 services 3215014 134184597168448 [Queue] Message enqueued: ID 1600 to 919467709122
+INFO 2026-10-06 11:42:57,366 services 3215014 134184541619904 [Queue] Message ID 1600 delivered successfully.
+INFO 2026-10-06 12:17:55,312 services 3215012 134184597168448 [Queue] Message enqueued: ID 1601 to 919467709122
+INFO 2026-10-06 12:17:56,756 services 3215012 134184541619904 [Queue] Message ID 1601 delivered successfully.
+INFO 2026-10-06 12:18:37,033 services 3215014 134184597168448 [Queue] Message enqueued: ID 1602 to 919467709122
+INFO 2026-10-06 12:18:37,678 services 3215014 134184541619904 [Queue] Message ID 1602 delivered successfully.
+INFO 2026-10-06 12:25:53,727 services 3215013 134184597168448 [Queue] Message enqueued: ID 1603 to 918901031091
+INFO 2026-10-06 12:25:55,261 services 3215013 134184541619904 [Queue] Message ID 1603 delivered successfully.
+INFO 2026-10-06 12:45:01,205 services 3215012 134184597168448 [Queue] Message enqueued: ID 1604 to 919050205943
+INFO 2026-10-06 12:45:02,655 services 3215012 134184541619904 [Queue] Message ID 1604 delivered successfully.
+INFO 2026-10-06 12:50:23,381 services 3215014 134184597168448 [Queue] Message enqueued: ID 1605 to 918901031091
+INFO 2026-10-06 12:50:24,882 services 3215014 134184541619904 [Queue] Message ID 1605 delivered successfully.
+INFO 2026-10-06 12:57:05,623 services 3215013 134184597168448 [Queue] Message enqueued: ID 1606 to 919416734618
+INFO 2026-10-06 12:57:06,955 services 3215013 134184541619904 [Queue] Message ID 1606 delivered successfully.
+INFO 2026-10-06 13:24:09,799 services 3215013 134184597168448 [Queue] Message enqueued: ID 1607 to 919416734618
+INFO 2026-10-06 13:24:11,124 services 3215013 134184541619904 [Queue] Message ID 1607 delivered successfully.
+INFO 2026-10-06 13:24:40,869 services 3215012 134184597168448 [Queue] Message enqueued: ID 1608 to 919416734618
+INFO 2026-10-06 13:24:41,620 services 3215012 134184541619904 [Queue] Message ID 1608 delivered successfully.
+INFO 2026-10-06 13:58:36,556 services 3215013 134184597168448 [Queue] Message enqueued: ID 1609 to 919671690701
+INFO 2026-10-06 13:58:39,483 services 3215013 134184541619904 [Queue] Message ID 1609 delivered successfully.
+INFO 2026-10-06 14:22:06,183 services 3215012 134184597168448 [Queue] Message enqueued: ID 1610 to 919354864180
+INFO 2026-10-06 14:22:07,903 services 3215012 134184541619904 [Queue] Message ID 1610 delivered successfully.
+INFO 2026-10-06 14:51:09,011 services 3215012 134184597168448 [Queue] Message enqueued: ID 1611 to 918529712407
+INFO 2026-10-06 14:51:10,569 services 3215012 134184541619904 [Queue] Message ID 1611 delivered successfully.
+INFO 2026-10-06 15:33:33,921 services 3215014 134184597168448 [Queue] Message enqueued: ID 1612 to 919813700056
+INFO 2026-10-06 15:33:36,477 services 3215014 134184541619904 [Queue] Message ID 1612 delivered successfully.
+INFO 2026-10-06 16:01:57,773 services 3215012 134184597168448 [Queue] Message enqueued: ID 1613 to 919996386626
+INFO 2026-10-06 16:02:01,220 services 3215012 134184541619904 [Queue] Message ID 1613 delivered successfully.
+INFO 2026-10-06 17:27:07,088 services 3215014 134184597168448 [Queue] Message enqueued: ID 1614 to 918685817616
+INFO 2026-10-06 17:27:08,750 services 3215014 134184541619904 [Queue] Message ID 1614 delivered successfully.
+INFO 2026-10-06 18:11:34,669 services 3215012 134184597168448 [Queue] Message enqueued: ID 1615 to 919467709122
+INFO 2026-10-06 18:11:36,570 services 3215012 134184541619904 [Queue] Message ID 1615 delivered successfully.
+INFO 2026-10-06 19:44:39,708 whatsapp_runtime 892 127591772755648 Another process is already starting the WhatsApp sender; skipping.
+INFO 2026-10-06 19:44:39,717 whatsapp_runtime 886 127591772755648 Starting WhatsApp sender on 127.0.0.1:8787
+INFO 2026-10-06 19:44:39,718 whatsapp_runtime 876 127591772755648 Another process is already starting the WhatsApp sender; skipping.
+INFO 2026-10-06 19:45:26,773 whatsapp_runtime 1317 136842021570240 WhatsApp sender already running on 127.0.0.1:8787
+INFO 2026-10-06 19:45:26,884 whatsapp_runtime 1318 136842021570240 WhatsApp sender already running on 127.0.0.1:8787
+INFO 2026-10-06 19:45:26,880 whatsapp_runtime 1319 136842021570240 WhatsApp sender already running on 127.0.0.1:8787
+INFO 2026-10-06 20:41:13,678 services 1318 136842076893504 [Queue] Message enqueued: ID 1616 to 919354864180
+INFO 2026-10-06 20:41:15,159 services 1318 136842021570240 [Queue] Message ID 1616 delivered successfully.
+INFO 2026-10-06 20:42:03,223 services 1319 136842076893504 [Queue] Message enqueued: ID 1617 to 919996514624
+INFO 2026-10-06 20:42:04,731 services 1319 136842029962944 [Queue] Message ID 1617 delivered successfully.
+INFO 2026-10-07 10:35:36,032 services 1319 136842076893504 [Queue] Message enqueued: ID 1618 to 917419674396
+INFO 2026-10-07 10:35:37,517 services 1319 136842029962944 [Queue] Message ID 1618 delivered successfully.
+INFO 2026-10-07 12:14:01,647 services 1317 136842076893504 [Queue] Message enqueued: ID 1619 to 919315569919
+INFO 2026-10-07 12:14:03,243 services 1317 136842021570240 [Queue] Message ID 1619 delivered successfully.
+INFO 2026-10-07 12:15:35,402 services 1317 136842076893504 [Queue] Message enqueued: ID 1620 to 919315569919
+INFO 2026-10-07 12:15:36,069 services 1317 136842021570240 [Queue] Message ID 1620 delivered successfully.
+INFO 2026-10-07 12:17:31,775 services 1319 136842076893504 [Queue] Message enqueued: ID 1621 to 919406218767
+INFO 2026-10-07 12:17:32,924 services 1319 136842029962944 [Queue] Message ID 1621 delivered successfully.
+INFO 2026-10-07 12:18:11,053 services 1318 136842076893504 [Queue] Message enqueued: ID 1622 to 919406218767
+INFO 2026-10-07 12:18:11,664 services 1318 136842021570240 [Queue] Message ID 1622 delivered successfully.
+INFO 2026-10-07 12:47:09,079 services 1317 136842076893504 [Queue] Message enqueued: ID 1623 to 919671687800
+INFO 2026-10-07 12:47:10,541 services 1317 136842021570240 [Queue] Message ID 1623 delivered successfully.
+INFO 2026-10-07 13:26:43,702 services 1319 136842076893504 [Queue] Message enqueued: ID 1624 to 918506094001
+INFO 2026-10-07 13:26:45,173 services 1319 136842029962944 [Queue] Message ID 1624 delivered successfully.
+INFO 2026-10-07 13:36:27,036 services 1318 136842076893504 [Queue] Message enqueued: ID 1625 to 919306845656
+INFO 2026-10-07 13:36:28,807 services 1318 136842021570240 [Queue] Message ID 1625 delivered successfully.
+INFO 2026-10-07 13:39:16,971 services 1319 136842076893504 [Queue] Message enqueued: ID 1626 to 919306845656
+INFO 2026-10-07 13:39:17,525 services 1319 136842029962944 [Queue] Message ID 1626 delivered successfully.
+INFO 2026-10-07 15:34:57,162 services 1319 136842076893504 [Queue] Message enqueued: ID 1627 to 919034685788
+INFO 2026-10-07 15:34:58,726 services 1319 136842029962944 [Queue] Message ID 1627 delivered successfully.
+INFO 2026-10-07 15:51:44,622 services 1318 136842076893504 [Queue] Message enqueued: ID 1628 to 919050205943
+INFO 2026-10-07 15:51:46,043 services 1318 136842021570240 [Queue] Message ID 1628 delivered successfully.
+INFO 2026-10-07 16:23:11,145 services 1317 136842076893504 [Queue] Message enqueued: ID 1629 to 919034685788
+INFO 2026-10-07 16:23:12,597 services 1317 136842021570240 [Queue] Message ID 1629 delivered successfully.
+INFO 2026-10-07 17:01:18,072 services 1317 136842076893504 [Queue] Message enqueued: ID 1630 to 919813195725
+INFO 2026-10-07 17:01:19,544 services 1317 136842021570240 [Queue] Message ID 1630 delivered successfully.
+INFO 2026-10-07 17:03:05,432 services 1319 136842076893504 [Queue] Message enqueued: ID 1631 to 919813195725
+INFO 2026-10-07 17:03:06,068 services 1319 136842029962944 [Queue] Message ID 1631 delivered successfully.
+INFO 2026-10-07 17:33:27,412 services 1317 136842076893504 [Queue] Message enqueued: ID 1632 to 919416663523
+INFO 2026-10-07 17:33:28,772 services 1317 136842021570240 [Queue] Message ID 1632 delivered successfully.
+INFO 2026-10-07 18:14:15,252 services 1318 136842076893504 [Queue] Message enqueued: ID 1633 to 919671687800
+INFO 2026-10-07 18:14:16,726 services 1318 136842021570240 [Queue] Message ID 1633 delivered successfully.
+INFO 2026-10-07 18:14:53,966 services 1318 136842076893504 [Queue] Message enqueued: ID 1634 to 919671687800
+INFO 2026-10-07 18:14:54,523 services 1318 136842021570240 [Queue] Message ID 1634 delivered successfully.
+INFO 2026-10-07 19:21:02,606 services 1317 136842076893504 [Queue] Message enqueued: ID 1635 to 919466012400
+INFO 2026-10-07 19:21:04,337 services 1317 136842021570240 [Queue] Message ID 1635 delivered successfully.
+INFO 2026-10-08 08:29:23,985 services 1318 136842076893504 [Queue] Message enqueued: ID 1636 to 918708378509
+INFO 2026-10-08 08:29:25,523 services 1318 136842021570240 [Queue] Message ID 1636 delivered successfully.
+INFO 2026-10-08 12:00:52,538 services 1318 136842076893504 [Queue] Message enqueued: ID 1637 to 918708378509
+INFO 2026-10-08 12:00:53,994 services 1318 136842021570240 [Queue] Message ID 1637 delivered successfully.
+INFO 2026-10-08 13:06:07,460 services 1317 136842076893504 [Queue] Message enqueued: ID 1638 to 917876687219
+INFO 2026-10-08 13:06:09,332 services 1317 136842021570240 [Queue] Message ID 1638 delivered successfully.
+INFO 2026-10-08 13:57:23,724 services 1319 136842076893504 [Queue] Message enqueued: ID 1639 to 919034685788
+INFO 2026-10-08 13:57:25,510 services 1319 136842029962944 [Queue] Message ID 1639 delivered successfully.
+INFO 2026-10-08 14:30:07,851 services 1319 136842076893504 [Queue] Message enqueued: ID 1640 to 919466012400
+INFO 2026-10-08 14:30:09,558 services 1319 136842029962944 [Queue] Message ID 1640 delivered successfully.
+INFO 2026-10-08 15:26:25,175 services 1319 136842076893504 [Queue] Message enqueued: ID 1641 to 918950046442
+INFO 2026-10-08 15:26:26,719 services 1319 136842029962944 [Queue] Message ID 1641 delivered successfully.
+INFO 2026-10-08 16:34:55,254 services 1319 136842076893504 [Queue] Message enqueued: ID 1642 to 919467709122
+INFO 2026-10-08 16:34:56,860 services 1319 136842029962944 [Queue] Message ID 1642 delivered successfully.
+INFO 2026-10-08 17:17:54,453 services 1318 136842076893504 [Queue] Message enqueued: ID 1643 to 919053331409
+INFO 2026-10-08 17:17:56,159 services 1318 136842021570240 [Queue] Message ID 1643 delivered successfully.
+INFO 2026-10-08 17:22:30,881 services 1318 136842076893504 [Queue] Message enqueued: ID 1644 to 919996386626
+INFO 2026-10-08 17:22:32,399 services 1318 136842021570240 [Queue] Message ID 1644 delivered successfully.
+INFO 2026-10-08 17:33:09,773 services 1319 136842076893504 [Queue] Message enqueued: ID 1645 to 919034685788
+INFO 2026-10-08 17:33:11,455 services 1319 136842029962944 [Queue] Message ID 1645 delivered successfully.
+INFO 2026-10-09 10:06:00,496 services 1318 136842076893504 [Queue] Message enqueued: ID 1646 to 919813700056
+INFO 2026-10-09 10:06:02,266 services 1318 136842021570240 [Queue] Message ID 1646 delivered successfully.
+INFO 2026-10-09 10:16:43,054 services 1317 136842076893504 [Queue] Message enqueued: ID 1647 to 919466928000
+INFO 2026-10-09 10:16:44,611 services 1317 136842021570240 [Queue] Message ID 1647 delivered successfully.
+INFO 2026-10-09 10:20:55,260 services 1319 136842076893504 [Queue] Message enqueued: ID 1648 to 919996386626
+INFO 2026-10-09 10:20:56,681 services 1319 136842029962944 [Queue] Message ID 1648 delivered successfully.
+INFO 2026-10-09 11:20:16,196 services 1318 136842076893504 [Queue] Message enqueued: ID 1649 to 919813700056
+INFO 2026-10-09 11:20:17,726 services 1318 136842021570240 [Queue] Message ID 1649 delivered successfully.
+INFO 2026-10-09 11:40:02,819 services 1319 136842076893504 [Queue] Message enqueued: ID 1650 to 919991335497
+INFO 2026-10-09 11:40:04,480 services 1319 136842029962944 [Queue] Message ID 1650 delivered successfully.
+INFO 2026-10-09 12:24:51,951 services 1318 136842076893504 [Queue] Message enqueued: ID 1651 to 919416663523
+INFO 2026-10-09 12:24:53,826 services 1318 136842021570240 [Queue] Message ID 1651 delivered successfully.
+INFO 2026-10-09 16:01:41,553 services 1317 136842076893504 [Queue] Message enqueued: ID 1652 to 918950046442
+INFO 2026-10-09 16:01:43,346 services 1317 136842021570240 [Queue] Message ID 1652 delivered successfully.
+INFO 2026-10-09 16:05:11,289 services 1318 136842076893504 [Queue] Message enqueued: ID 1653 to 919466012400
+INFO 2026-10-09 16:05:12,747 services 1318 136842021570240 [Queue] Message ID 1653 delivered successfully.
+INFO 2026-10-09 16:23:37,926 services 1317 136842076893504 [Queue] Message enqueued: ID 1654 to 919996489915
+INFO 2026-10-09 16:23:39,478 services 1317 136842021570240 [Queue] Message ID 1654 delivered successfully.
+INFO 2026-10-09 17:42:37,736 services 1318 136842076893504 [Queue] Message enqueued: ID 1655 to 919034685788
+INFO 2026-10-09 17:42:39,311 services 1318 136842021570240 [Queue] Message ID 1655 delivered successfully.
+INFO 2026-10-09 17:45:19,026 services 1318 136842076893504 [Queue] Message enqueued: ID 1656 to 919034685788
+INFO 2026-10-09 17:45:19,674 services 1318 136842021570240 [Queue] Message ID 1656 delivered successfully.
+INFO 2026-10-09 17:46:38,597 services 1318 136842076893504 [Queue] Message enqueued: ID 1657 to 919034685788
+INFO 2026-10-09 17:46:39,239 services 1318 136842021570240 [Queue] Message ID 1657 delivered successfully.
+INFO 2026-10-10 09:09:28,170 services 1318 136842076893504 [Queue] Message enqueued: ID 1658 to 917876687219
+INFO 2026-10-10 09:09:30,261 services 1318 136842021570240 [Queue] Message ID 1658 delivered successfully.
+INFO 2026-10-10 11:50:04,356 services 1319 136842076893504 [Queue] Message enqueued: ID 1659 to 918506094001
+INFO 2026-10-10 11:50:05,979 services 1319 136842029962944 [Queue] Message ID 1659 delivered successfully.
+INFO 2026-10-10 11:59:39,885 services 1319 136842076893504 [Queue] Message enqueued: ID 1660 to 918053377121
+INFO 2026-10-10 11:59:41,525 services 1319 136842029962944 [Queue] Message ID 1660 delivered successfully.
+INFO 2026-10-10 12:26:18,478 services 1319 136842076893504 [Queue] Message enqueued: ID 1661 to 918053377121
+INFO 2026-10-10 12:26:20,546 services 1319 136842029962944 [Queue] Message ID 1661 delivered successfully.
+INFO 2026-10-10 13:38:27,910 services 1319 136842076893504 [Queue] Message enqueued: ID 1662 to 918506094001
+INFO 2026-10-10 13:38:29,494 services 1319 136842029962944 [Queue] Message ID 1662 delivered successfully.
+INFO 2026-10-10 13:58:08,720 services 1319 136842076893504 [Queue] Message enqueued: ID 1663 to 918397824497
+INFO 2026-10-10 13:58:10,120 services 1319 136842029962944 [Queue] Message ID 1663 delivered successfully.
+INFO 2026-10-10 14:34:03,021 services 1317 136842076893504 [Queue] Message enqueued: ID 1664 to 918397824497
+INFO 2026-10-10 14:34:04,639 services 1317 136842021570240 [Queue] Message ID 1664 delivered successfully.
+INFO 2026-10-10 14:34:42,749 services 1317 136842076893504 [Queue] Message enqueued: ID 1665 to 918397824497
+INFO 2026-10-10 14:34:43,381 services 1317 136842021570240 [Queue] Message ID 1665 delivered successfully.
+INFO 2026-10-10 14:37:56,521 services 1317 136842076893504 [Queue] Message enqueued: ID 1666 to 918397824497
+INFO 2026-10-10 14:37:57,134 services 1317 136842021570240 [Queue] Message ID 1666 delivered successfully.
+INFO 2026-10-10 14:55:37,957 services 1318 136842076893504 [Queue] Message enqueued: ID 1667 to 919354864180
+INFO 2026-10-10 14:55:39,781 services 1318 136842021570240 [Queue] Message ID 1667 delivered successfully.
+INFO 2026-10-10 15:47:00,196 services 1318 136842076893504 [Queue] Message enqueued: ID 1668 to 917876687219
+INFO 2026-10-10 15:47:01,925 services 1318 136842021570240 [Queue] Message ID 1668 delivered successfully.
+INFO 2026-10-10 16:54:15,331 services 1319 136842076893504 [Queue] Message enqueued: ID 1669 to 917876687219
+INFO 2026-10-10 16:54:16,950 services 1319 136842029962944 [Queue] Message ID 1669 delivered successfully.
+INFO 2026-10-10 16:54:59,893 services 1319 136842076893504 [Queue] Message enqueued: ID 1670 to 917876687219
+INFO 2026-10-10 16:55:00,652 services 1319 136842029962944 [Queue] Message ID 1670 delivered successfully.
+INFO 2026-10-10 16:56:07,123 services 1318 136842076893504 [Queue] Message enqueued: ID 1671 to 917876687219
+INFO 2026-10-10 16:56:07,838 services 1318 136842021570240 [Queue] Message ID 1671 delivered successfully.
+INFO 2026-10-11 08:36:04,227 services 1319 136842076893504 [Queue] Message enqueued: ID 1672 to 918529712407
+INFO 2026-10-11 08:36:06,095 services 1319 136842029962944 [Queue] Message ID 1672 delivered successfully.
+INFO 2026-10-11 10:31:29,005 services 1318 136842076893504 [Queue] Message enqueued: ID 1673 to 919813700056
+INFO 2026-10-11 10:31:30,428 services 1318 136842021570240 [Queue] Message ID 1673 delivered successfully.
+INFO 2026-10-11 10:52:36,096 services 1319 136842076893504 [Queue] Message enqueued: ID 1674 to 919050419074
+INFO 2026-10-11 10:52:37,549 services 1319 136842029962944 [Queue] Message ID 1674 delivered successfully.
+INFO 2026-10-11 10:55:11,197 services 1319 136842076893504 [Queue] Message enqueued: ID 1675 to 919050419074
+INFO 2026-10-11 10:55:11,815 services 1319 136842029962944 [Queue] Message ID 1675 delivered successfully.
+INFO 2026-10-11 10:59:02,826 services 1318 136842076893504 [Queue] Message enqueued: ID 1676 to 919050419074
+INFO 2026-10-11 10:59:04,197 services 1318 136842021570240 [Queue] Message ID 1676 delivered successfully.
+INFO 2026-10-11 11:02:35,027 services 1319 136842076893504 [Queue] Message enqueued: ID 1677 to 919050419074
+INFO 2026-10-11 11:02:35,671 services 1319 136842029962944 [Queue] Message ID 1677 delivered successfully.
+INFO 2026-10-11 11:11:06,764 services 1319 136842076893504 [Queue] Message enqueued: ID 1678 to 917357309353
+INFO 2026-10-11 11:11:08,254 services 1319 136842029962944 [Queue] Message ID 1678 delivered successfully.
+INFO 2026-10-11 11:13:41,212 services 1319 136842076893504 [Queue] Message enqueued: ID 1679 to 917357309353
+INFO 2026-10-11 11:13:41,870 services 1319 136842029962944 [Queue] Message ID 1679 delivered successfully.
+INFO 2026-10-11 11:36:53,491 services 1317 136842076893504 [Queue] Message enqueued: ID 1680 to 918708378509
+INFO 2026-10-11 11:36:54,860 services 1317 136842021570240 [Queue] Message ID 1680 delivered successfully.
+INFO 2026-10-11 11:54:14,991 services 1319 136842076893504 [Queue] Message enqueued: ID 1681 to 918168135975
+INFO 2026-10-11 11:54:16,323 services 1319 136842029962944 [Queue] Message ID 1681 delivered successfully.
+INFO 2026-10-11 12:06:02,571 services 1319 136842076893504 [Queue] Message enqueued: ID 1682 to 918168135975
+INFO 2026-10-11 12:06:03,971 services 1319 136842029962944 [Queue] Message ID 1682 delivered successfully.
+INFO 2026-10-11 12:16:19,553 services 1319 136842076893504 [Queue] Message enqueued: ID 1683 to 919416189912
+INFO 2026-10-11 12:16:21,001 services 1319 136842029962944 [Queue] Message ID 1683 delivered successfully.
+INFO 2026-10-11 12:19:42,405 services 1319 136842076893504 [Queue] Message enqueued: ID 1684 to 919416189912
+INFO 2026-10-11 12:19:43,107 services 1319 136842029962944 [Queue] Message ID 1684 delivered successfully.
+INFO 2026-10-11 12:26:06,588 services 1317 136842076893504 [Queue] Message enqueued: ID 1685 to 917419555310
+INFO 2026-10-11 12:26:08,582 services 1317 136842021570240 [Queue] Message ID 1685 delivered successfully.
+INFO 2026-10-11 12:40:54,201 services 1319 136842076893504 [Queue] Message enqueued: ID 1686 to 919416238726
+INFO 2026-10-11 12:40:55,729 services 1319 136842029962944 [Queue] Message ID 1686 delivered successfully.
+INFO 2026-10-11 13:06:06,663 services 1317 136842076893504 [Queue] Message enqueued: ID 1687 to 919466304080
+INFO 2026-10-11 13:06:08,116 services 1317 136842021570240 [Queue] Message ID 1687 delivered successfully.
+INFO 2026-10-11 13:08:22,888 services 1317 136842076893504 [Queue] Message enqueued: ID 1688 to 919306969687
+INFO 2026-10-11 13:08:24,150 services 1317 136842021570240 [Queue] Message ID 1688 delivered successfully.
+INFO 2026-10-11 15:37:13,608 services 1318 136842076893504 [Queue] Message enqueued: ID 1689 to 919996386626
+INFO 2026-10-11 15:37:15,094 services 1318 136842021570240 [Queue] Message ID 1689 delivered successfully.
+INFO 2026-10-11 15:40:30,648 services 1319 136842076893504 [Queue] Message enqueued: ID 1690 to 918168135975
+INFO 2026-10-11 15:40:31,829 services 1319 136842029962944 [Queue] Message ID 1690 delivered successfully.
+INFO 2026-10-11 15:42:10,397 services 1317 136842076893504 [Queue] Message enqueued: ID 1691 to 918168135975
+INFO 2026-10-11 15:42:11,006 services 1317 136842021570240 [Queue] Message ID 1691 delivered successfully.
+INFO 2026-10-11 15:46:31,846 services 1317 136842076893504 [Queue] Message enqueued: ID 1692 to 919467136536
+INFO 2026-10-11 15:46:33,257 services 1317 136842021570240 [Queue] Message ID 1692 delivered successfully.
+INFO 2026-10-11 15:58:47,459 services 1317 136842076893504 [Queue] Message enqueued: ID 1693 to 917357309353
+INFO 2026-10-11 15:58:48,906 services 1317 136842021570240 [Queue] Message ID 1693 delivered successfully.
+INFO 2026-10-11 16:00:48,990 services 1317 136842076893504 [Queue] Message enqueued: ID 1694 to 918645931000
+INFO 2026-10-11 16:00:50,467 services 1317 136842021570240 [Queue] Message ID 1694 delivered successfully.
+INFO 2026-10-11 16:09:26,427 services 1317 136842076893504 [Queue] Message enqueued: ID 1695 to 918506094001
+INFO 2026-10-11 16:09:27,821 services 1317 136842021570240 [Queue] Message ID 1695 delivered successfully.
+INFO 2026-10-11 16:20:07,223 services 1317 136842076893504 [Queue] Message enqueued: ID 1696 to 918506094001
+INFO 2026-10-11 16:20:08,533 services 1317 136842021570240 [Queue] Message ID 1696 delivered successfully.
+INFO 2026-10-11 16:36:03,728 services 1319 136842076893504 [Queue] Message enqueued: ID 1697 to 918645931000
+INFO 2026-10-11 16:36:05,152 services 1319 136842029962944 [Queue] Message ID 1697 delivered successfully.
+INFO 2026-10-11 16:44:18,983 services 1319 136842076893504 [Queue] Message enqueued: ID 1698 to 919306969687
+INFO 2026-10-11 16:44:20,285 services 1319 136842029962944 [Queue] Message ID 1698 delivered successfully.
+INFO 2026-10-11 17:16:28,299 services 1319 136842076893504 [Queue] Message enqueued: ID 1699 to 917357309353
+INFO 2026-10-11 17:16:29,629 services 1319 136842029962944 [Queue] Message ID 1699 delivered successfully.
+INFO 2026-10-11 17:55:31,554 services 1317 136842076893504 [Queue] Message enqueued: ID 1700 to 919416537431
+INFO 2026-10-11 17:55:32,958 services 1317 136842021570240 [Queue] Message ID 1700 delivered successfully.
+INFO 2026-10-11 18:33:35,307 services 1317 136842076893504 [Queue] Message enqueued: ID 1701 to 919416537431
+INFO 2026-10-11 18:33:36,719 services 1317 136842021570240 [Queue] Message ID 1701 delivered successfully.
+INFO 2026-10-11 18:34:09,944 services 1319 136842076893504 [Queue] Message enqueued: ID 1702 to 919416537431
+INFO 2026-10-11 18:34:10,550 services 1319 136842029962944 [Queue] Message ID 1702 delivered successfully.
+INFO 2026-10-12 11:50:56,340 services 1317 136842076893504 [Queue] Message enqueued: ID 1703 to 918397824497
+INFO 2026-10-12 11:50:57,975 services 1317 136842021570240 [Queue] Message ID 1703 delivered successfully.
+INFO 2026-10-12 11:51:32,110 services 1319 136842076893504 [Queue] Message enqueued: ID 1704 to 918397824497
+INFO 2026-10-12 11:51:32,733 services 1319 136842029962944 [Queue] Message ID 1704 delivered successfully.
+INFO 2026-10-12 13:47:50,467 services 1318 136842076893504 [Queue] Message enqueued: ID 1705 to 917876687219
+INFO 2026-10-12 13:47:52,850 services 1318 136842021570240 [Queue] Message ID 1705 delivered successfully.
+INFO 2026-10-12 13:49:50,846 services 1318 136842076893504 [Queue] Message enqueued: ID 1706 to 919996514624
+INFO 2026-10-12 13:49:51,991 services 1318 136842021570240 [Queue] Message ID 1706 delivered successfully.
+INFO 2026-10-12 14:27:13,984 services 1317 136842076893504 [Queue] Message enqueued: ID 1707 to 918199845352
+INFO 2026-10-12 14:27:15,548 services 1317 136842021570240 [Queue] Message ID 1707 delivered successfully.
+INFO 2026-10-12 15:15:30,409 services 1318 136842076893504 [Queue] Message enqueued: ID 1708 to 918950046442
+INFO 2026-10-12 15:15:31,971 services 1318 136842021570240 [Queue] Message ID 1708 delivered successfully.
+INFO 2026-10-12 16:48:19,582 services 1318 136842076893504 [Queue] Message enqueued: ID 1709 to 918529712407
+INFO 2026-10-12 16:48:21,069 services 1318 136842021570240 [Queue] Message ID 1709 delivered successfully.
+INFO 2026-10-12 18:52:45,448 services 1319 136842076893504 [Queue] Message enqueued: ID 1710 to 918199845352
+INFO 2026-10-12 18:52:46,941 services 1319 136842029962944 [Queue] Message ID 1710 delivered successfully.
+INFO 2026-10-12 18:53:24,572 services 1319 136842076893504 [Queue] Message enqueued: ID 1711 to 918199845352
+INFO 2026-10-12 18:53:25,225 services 1319 136842029962944 [Queue] Message ID 1711 delivered successfully.
+INFO 2026-10-13 10:10:41,585 services 1319 136842076893504 [Queue] Message enqueued: ID 1712 to 919992471256
+INFO 2026-10-13 10:10:43,007 services 1319 136842029962944 [Queue] Message ID 1712 delivered successfully.
+INFO 2026-10-13 10:19:32,785 services 1319 136842076893504 [Queue] Message enqueued: ID 1713 to 919992471256
+INFO 2026-10-13 10:19:34,224 services 1319 136842029962944 [Queue] Message ID 1713 delivered successfully.
+INFO 2026-10-13 10:20:24,177 services 1319 136842076893504 [Queue] Message enqueued: ID 1714 to 919992471256
+INFO 2026-10-13 10:20:24,834 services 1319 136842029962944 [Queue] Message ID 1714 delivered successfully.
+INFO 2026-10-13 10:50:25,387 services 1317 136842076893504 [Queue] Message enqueued: ID 1715 to 919467136536
+INFO 2026-10-13 10:50:26,748 services 1317 136842021570240 [Queue] Message ID 1715 delivered successfully.
+INFO 2026-10-13 10:50:53,433 services 1318 136842076893504 [Queue] Message enqueued: ID 1716 to 919467136536
+INFO 2026-10-13 10:50:54,015 services 1318 136842021570240 [Queue] Message ID 1716 delivered successfully.
+INFO 2026-10-13 11:05:04,271 services 1318 136842076893504 [Queue] Message enqueued: ID 1717 to 919992471256
+INFO 2026-10-13 11:05:05,731 services 1318 136842021570240 [Queue] Message ID 1717 delivered successfully.
+INFO 2026-10-13 11:11:24,429 services 1317 136842076893504 [Queue] Message enqueued: ID 1718 to 919466012400
+INFO 2026-10-13 11:11:25,914 services 1317 136842021570240 [Queue] Message ID 1718 delivered successfully.
+INFO 2026-10-13 11:24:19,816 services 1318 136842076893504 [Queue] Message enqueued: ID 1719 to 918506094001
+INFO 2026-10-13 11:24:21,263 services 1318 136842021570240 [Queue] Message ID 1719 delivered successfully.
+INFO 2026-10-13 12:05:58,025 services 1319 136842076893504 [Queue] Message enqueued: ID 1720 to 918168100920
+INFO 2026-10-13 12:05:59,550 services 1319 136842029962944 [Queue] Message ID 1720 delivered successfully.
+INFO 2026-10-13 13:56:42,917 services 1319 136842076893504 [Queue] Message enqueued: ID 1721 to 919253744434
+INFO 2026-10-13 13:56:44,565 services 1319 136842029962944 [Queue] Message ID 1721 delivered successfully.
+INFO 2026-10-13 13:58:36,729 services 1318 136842076893504 [Queue] Message enqueued: ID 1722 to 919253744434
+INFO 2026-10-13 13:58:37,375 services 1318 136842021570240 [Queue] Message ID 1722 delivered successfully.
+INFO 2026-10-13 13:59:18,217 services 1318 136842076893504 [Queue] Message enqueued: ID 1723 to 919050606304
+INFO 2026-10-13 13:59:19,509 services 1318 136842021570240 [Queue] Message ID 1723 delivered successfully.
+INFO 2026-10-13 14:02:21,045 services 1319 136842076893504 [Queue] Message enqueued: ID 1724 to 919050606304
+INFO 2026-10-13 14:02:22,524 services 1319 136842029962944 [Queue] Message ID 1724 delivered successfully.
+INFO 2026-10-13 14:06:03,861 services 1318 136842076893504 [Queue] Message enqueued: ID 1725 to 919050606304
+INFO 2026-10-13 14:06:05,283 services 1318 136842021570240 [Queue] Message ID 1725 delivered successfully.
+INFO 2026-10-13 14:08:26,525 services 1318 136842076893504 [Queue] Message enqueued: ID 1726 to 918221965824
+INFO 2026-10-13 14:08:28,077 services 1318 136842021570240 [Queue] Message ID 1726 delivered successfully.
+INFO 2026-10-13 14:16:27,872 services 1319 136842076893504 [Queue] Message enqueued: ID 1727 to 917876687219
+INFO 2026-10-13 14:16:27,931 services 1317 136842076893504 [Queue] Message enqueued: ID 1728 to 917876687219
+INFO 2026-10-13 14:16:29,424 services 1317 136842021570240 [Queue] Message ID 1728 delivered successfully.
+INFO 2026-10-13 14:16:29,433 services 1319 136842029962944 [Queue] Message ID 1727 delivered successfully.
+INFO 2026-10-13 14:20:19,370 services 1319 136842076893504 [Queue] Message enqueued: ID 1729 to 919992471256
+INFO 2026-10-13 14:20:21,189 services 1319 136842029962944 [Queue] Message ID 1729 delivered successfully.
+INFO 2026-10-13 14:28:49,064 services 1318 136842076893504 [Queue] Message enqueued: ID 1730 to 918506094001
+INFO 2026-10-13 14:28:50,661 services 1318 136842021570240 [Queue] Message ID 1730 delivered successfully.
+INFO 2026-10-13 15:08:06,617 services 1318 136842076893504 [Queue] Message enqueued: ID 1731 to 919215001517
+INFO 2026-10-13 15:08:08,170 services 1318 136842021570240 [Queue] Message ID 1731 delivered successfully.
+INFO 2026-10-13 16:27:29,404 services 1317 136842076893504 [Queue] Message enqueued: ID 1732 to 919416663523
+INFO 2026-10-13 16:27:30,869 services 1317 136842021570240 [Queue] Message ID 1732 delivered successfully.
+INFO 2026-10-13 17:01:44,996 services 1317 136842076893504 [Queue] Message enqueued: ID 1733 to 918506094001
+INFO 2026-10-13 17:01:46,507 services 1317 136842021570240 [Queue] Message ID 1733 delivered successfully.
+INFO 2026-10-13 17:03:04,846 services 1319 136842076893504 [Queue] Message enqueued: ID 1734 to 918506094001
+INFO 2026-10-13 17:03:05,498 services 1319 136842029962944 [Queue] Message ID 1734 delivered successfully.
+INFO 2026-10-13 17:17:30,167 services 1319 136842076893504 [Queue] Message enqueued: ID 1735 to 919812061530
+INFO 2026-10-13 17:17:31,747 services 1319 136842029962944 [Queue] Message ID 1735 delivered successfully.
+INFO 2026-10-13 18:03:28,168 services 1318 136842076893504 [Queue] Message enqueued: ID 1736 to 918506094001
+INFO 2026-10-13 18:03:29,642 services 1318 136842021570240 [Queue] Message ID 1736 delivered successfully.
+INFO 2026-10-13 18:09:17,608 services 1318 136842076893504 [Queue] Message enqueued: ID 1737 to 918506094001
+INFO 2026-10-13 18:09:19,150 services 1318 136842021570240 [Queue] Message ID 1737 delivered successfully.
+INFO 2026-10-13 18:10:27,744 services 1317 136842076893504 [Queue] Message enqueued: ID 1738 to 918708378509
+INFO 2026-10-13 18:10:29,135 services 1317 136842021570240 [Queue] Message ID 1738 delivered successfully.
+INFO 2026-10-13 18:32:42,132 services 1318 136842076893504 [Queue] Message enqueued: ID 1739 to 919812382412
+INFO 2026-10-13 18:32:43,638 services 1318 136842021570240 [Queue] Message ID 1739 delivered successfully.
+INFO 2026-10-13 18:41:16,164 services 1317 136842076893504 [Queue] Message enqueued: ID 1740 to 919034156797
+INFO 2026-10-13 18:41:17,670 services 1317 136842021570240 [Queue] Message ID 1740 delivered successfully.
+INFO 2026-10-13 18:43:01,968 services 1317 136842076893504 [Queue] Message enqueued: ID 1741 to 919812382412
+INFO 2026-10-13 18:43:03,334 services 1317 136842021570240 [Queue] Message ID 1741 delivered successfully.
+INFO 2026-10-13 19:05:26,783 services 1319 136842076893504 [Queue] Message enqueued: ID 1742 to 919050419074
+INFO 2026-10-13 19:05:28,692 services 1319 136842029962944 [Queue] Message ID 1742 delivered successfully.
+INFO 2026-10-14 10:33:18,614 services 1319 136842076893504 [Queue] Message enqueued: ID 1743 to 919215001517
+INFO 2026-10-14 10:33:20,716 services 1319 136842029962944 [Queue] Message ID 1743 delivered successfully.
+INFO 2026-10-14 10:35:22,974 services 1319 136842076893504 [Queue] Message enqueued: ID 1744 to 919812061530
+INFO 2026-10-14 10:35:24,206 services 1319 136842029962944 [Queue] Message ID 1744 delivered successfully.
+INFO 2026-10-14 10:35:56,259 services 1318 136842076893504 [Queue] Message enqueued: ID 1745 to 919812061530
+INFO 2026-10-14 10:35:57,414 services 1318 136842021570240 [Queue] Message ID 1745 delivered successfully.
+INFO 2026-10-14 11:08:06,576 services 1317 136842076893504 [Queue] Message enqueued: ID 1746 to 918950059554
+INFO 2026-10-14 11:08:08,081 services 1317 136842021570240 [Queue] Message ID 1746 delivered successfully.
+INFO 2026-10-14 11:39:43,378 services 1319 136842076893504 [Queue] Message enqueued: ID 1747 to 918950059554
+INFO 2026-10-14 11:39:43,962 services 1317 136842076893504 [Queue] Message enqueued: ID 1748 to 918950059554
+INFO 2026-10-14 11:39:44,811 services 1319 136842029962944 [Queue] Message ID 1747 delivered successfully.
+INFO 2026-10-14 11:39:44,819 services 1317 136842021570240 [Queue] Message ID 1748 delivered successfully.
+INFO 2026-10-14 11:45:35,197 services 1318 136842076893504 [Queue] Message enqueued: ID 1749 to 919996386626
+INFO 2026-10-14 11:45:36,562 services 1318 136842021570240 [Queue] Message ID 1749 delivered successfully.
+INFO 2026-10-14 11:51:47,059 services 1318 136842076893504 [Queue] Message enqueued: ID 1750 to 919996386626
+INFO 2026-10-14 11:51:48,668 services 1318 136842021570240 [Queue] Message ID 1750 delivered successfully.
+INFO 2026-10-14 11:53:05,669 services 1317 136842076893504 [Queue] Message enqueued: ID 1751 to 919996386626
+INFO 2026-10-14 11:53:06,283 services 1317 136842021570240 [Queue] Message ID 1751 delivered successfully.
+INFO 2026-10-14 13:24:16,675 services 1317 136842076893504 [Queue] Message enqueued: ID 1752 to 918397824497
+INFO 2026-10-14 13:24:18,488 services 1317 136842021570240 [Queue] Message ID 1752 delivered successfully.
+INFO 2026-10-14 13:25:39,135 services 1318 136842076893504 [Queue] Message enqueued: ID 1753 to 918397824497
+INFO 2026-10-14 13:25:39,819 services 1318 136842021570240 [Queue] Message ID 1753 delivered successfully.
+INFO 2026-10-14 13:59:21,491 services 1318 136842076893504 [Queue] Message enqueued: ID 1754 to 919215001517
+INFO 2026-10-14 13:59:22,974 services 1318 136842021570240 [Queue] Message ID 1754 delivered successfully.
+INFO 2026-10-14 14:17:47,934 services 1319 136842076893504 [Queue] Message enqueued: ID 1755 to 918506094001
+INFO 2026-10-14 14:17:49,670 services 1319 136842029962944 [Queue] Message ID 1755 delivered successfully.
+INFO 2026-10-14 14:18:42,194 services 1318 136842076893504 [Queue] Message enqueued: ID 1756 to 918506094001
+INFO 2026-10-14 14:18:42,829 services 1318 136842021570240 [Queue] Message ID 1756 delivered successfully.
+INFO 2026-10-14 17:49:20,400 services 1317 136842076893504 [Queue] Message enqueued: ID 1757 to 919215001517
+INFO 2026-10-14 17:49:21,983 services 1317 136842021570240 [Queue] Message ID 1757 delivered successfully.
+INFO 2026-10-14 18:41:42,285 services 1317 136842076893504 [Queue] Message enqueued: ID 1758 to 919813700056
+INFO 2026-10-14 18:41:43,829 services 1317 136842021570240 [Queue] Message ID 1758 delivered successfully.
+INFO 2026-10-15 10:06:04,662 services 1318 136842076893504 [Queue] Message enqueued: ID 1759 to 918506094001
+INFO 2026-10-15 10:06:06,117 services 1318 136842021570240 [Queue] Message ID 1759 delivered successfully.
+INFO 2026-10-15 18:28:33,049 services 1319 136842076893504 [Queue] Message enqueued: ID 1760 to 919555552544
+INFO 2026-10-15 18:28:34,670 services 1319 136842029962944 [Queue] Message ID 1760 delivered successfully.
+INFO 2026-10-15 18:32:57,748 services 1317 136842076893504 [Queue] Message enqueued: ID 1761 to 919555552544
+INFO 2026-10-15 18:32:58,431 services 1317 136842021570240 [Queue] Message ID 1761 delivered successfully.
+INFO 2026-10-15 18:35:31,662 services 1317 136842076893504 [Queue] Message enqueued: ID 1762 to 919555552544
+INFO 2026-10-15 18:35:33,031 services 1317 136842021570240 [Queue] Message ID 1762 delivered successfully.
+INFO 2026-10-15 19:06:43,553 services 1317 136842076893504 [Queue] Message enqueued: ID 1763 to 919416074441
+INFO 2026-10-15 19:06:44,984 services 1317 136842021570240 [Queue] Message ID 1763 delivered successfully.
+INFO 2026-10-15 19:09:31,573 services 1317 136842076893504 [Queue] Message enqueued: ID 1764 to 919416074441
+INFO 2026-10-15 19:09:32,260 services 1317 136842021570240 [Queue] Message ID 1764 delivered successfully.
+INFO 2026-10-15 19:13:41,745 services 1317 136842076893504 [Queue] Message enqueued: ID 1765 to 918950059554
+INFO 2026-10-15 19:13:43,129 services 1317 136842021570240 [Queue] Message ID 1765 delivered successfully.
+INFO 2026-10-15 19:23:15,488 services 1319 136842076893504 [Queue] Message enqueued: ID 1766 to 919896365042
+INFO 2026-10-15 19:23:16,920 services 1319 136842029962944 [Queue] Message ID 1766 delivered successfully.
+INFO 2026-10-16 10:20:49,656 services 1318 136842076893504 [Queue] Message enqueued: ID 1767 to 919729134439
+INFO 2026-10-16 10:20:51,162 services 1318 136842021570240 [Queue] Message ID 1767 delivered successfully.
+INFO 2026-10-16 11:09:24,203 services 1319 136842076893504 [Queue] Message enqueued: ID 1768 to 919729134439
+INFO 2026-10-16 11:09:26,064 services 1319 136842029962944 [Queue] Message ID 1768 delivered successfully.
+INFO 2026-10-16 13:47:39,643 services 1318 136842076893504 [Queue] Message enqueued: ID 1769 to 917015129533
+INFO 2026-10-16 13:47:41,096 services 1318 136842021570240 [Queue] Message ID 1769 delivered successfully.
+INFO 2026-10-16 15:36:10,915 services 1317 136842076893504 [Queue] Message enqueued: ID 1770 to 919996386626
+INFO 2026-10-16 15:36:12,415 services 1317 136842021570240 [Queue] Message ID 1770 delivered successfully.
+INFO 2026-10-16 15:40:42,126 services 1318 136842076893504 [Queue] Message enqueued: ID 1771 to 919996386626
+INFO 2026-10-16 15:40:43,641 services 1318 136842021570240 [Queue] Message ID 1771 delivered successfully.
+INFO 2026-10-16 16:58:11,265 services 1318 136842076893504 [Queue] Message enqueued: ID 1772 to 919991591198
+INFO 2026-10-16 16:58:12,851 services 1318 136842021570240 [Queue] Message ID 1772 delivered successfully.
+INFO 2026-10-16 16:59:51,039 services 1318 136842076893504 [Queue] Message enqueued: ID 1773 to 919991591198
+INFO 2026-10-16 16:59:51,632 services 1318 136842021570240 [Queue] Message ID 1773 delivered successfully.
+INFO 2026-10-17 07:45:10,489 whatsapp_runtime 874 135767289497280 Starting WhatsApp sender on 127.0.0.1:8787
+INFO 2026-10-17 07:45:10,504 whatsapp_runtime 862 135767289497280 Another process is already starting the WhatsApp sender; skipping.
+INFO 2026-10-17 07:45:10,500 whatsapp_runtime 887 135767289497280 Another process is already starting the WhatsApp sender; skipping.
+INFO 2026-10-17 09:11:35,496 services 862 135767344709952 [Queue] Message enqueued: ID 1774 to 919812601226
+INFO 2026-10-17 09:11:37,132 services 862 135767297889984 [Queue] Message ID 1774 delivered successfully.
+INFO 2026-10-17 10:43:12,802 services 887 135767344709952 [Queue] Message enqueued: ID 1775 to 918506094001
+INFO 2026-10-17 10:43:14,048 services 887 135767297889984 [Queue] Message ID 1775 delivered successfully.
+INFO 2026-10-17 10:49:11,447 services 862 135767344709952 [Queue] Message enqueued: ID 1776 to 918506094001
+INFO 2026-10-17 10:49:12,894 services 862 135767297889984 [Queue] Message ID 1776 delivered successfully.
+INFO 2026-10-17 10:50:00,045 services 874 135767344709952 [Queue] Message enqueued: ID 1777 to 918506094001
+INFO 2026-10-17 10:50:00,943 services 874 135767289497280 [Queue] Message ID 1777 delivered successfully.
+INFO 2026-10-17 10:50:41,736 services 887 135767344709952 [Queue] Message enqueued: ID 1778 to 918506094001
+INFO 2026-10-17 10:50:42,323 services 887 135767297889984 [Queue] Message ID 1778 delivered successfully.
+INFO 2026-10-17 10:54:28,646 services 862 135767344709952 [Queue] Message enqueued: ID 1779 to 918506094001
+INFO 2026-10-17 10:54:29,975 services 862 135767297889984 [Queue] Message ID 1779 delivered successfully.
+INFO 2026-10-17 11:01:42,729 services 862 135767344709952 [Queue] Message enqueued: ID 1780 to 918506094001
+INFO 2026-10-17 11:01:44,035 services 862 135767297889984 [Queue] Message ID 1780 delivered successfully.
+INFO 2026-10-17 11:03:18,286 services 887 135767344709952 [Queue] Message enqueued: ID 1781 to 918506094001
+INFO 2026-10-17 11:03:18,914 services 887 135767297889984 [Queue] Message ID 1781 delivered successfully.
+INFO 2026-10-17 11:06:00,079 services 874 135767344709952 [Queue] Message enqueued: ID 1782 to 918506094001
+INFO 2026-10-17 11:06:01,520 services 874 135767289497280 [Queue] Message ID 1782 delivered successfully.
+INFO 2026-10-17 11:07:52,724 services 874 135767344709952 [Queue] Message enqueued: ID 1783 to 918506094001
+INFO 2026-10-17 11:07:53,357 services 874 135767289497280 [Queue] Message ID 1783 delivered successfully.
+INFO 2026-10-17 11:11:31,921 services 874 135767344709952 [Queue] Message enqueued: ID 1784 to 918506094001
+INFO 2026-10-17 11:11:33,362 services 874 135767289497280 [Queue] Message ID 1784 delivered successfully.
+INFO 2026-10-17 11:11:55,245 services 874 135767344709952 [Queue] Message enqueued: ID 1785 to 918506094001
+INFO 2026-10-17 11:11:55,831 services 874 135767289497280 [Queue] Message ID 1785 delivered successfully.
+INFO 2026-10-17 11:18:46,256 services 874 135767344709952 [Queue] Message enqueued: ID 1786 to 919466928000
+INFO 2026-10-17 11:18:47,682 services 874 135767289497280 [Queue] Message ID 1786 delivered successfully.
+INFO 2026-10-17 12:39:50,853 services 887 135767344709952 [Queue] Message enqueued: ID 1787 to 919416074441
+INFO 2026-10-17 12:39:52,335 services 887 135767297889984 [Queue] Message ID 1787 delivered successfully.
+INFO 2026-10-17 12:40:34,091 services 862 135767344709952 [Queue] Message enqueued: ID 1788 to 919416074441
+INFO 2026-10-17 12:40:34,767 services 862 135767297889984 [Queue] Message ID 1788 delivered successfully.
+INFO 2026-10-17 12:41:53,057 services 874 135767344709952 [Queue] Message enqueued: ID 1789 to 919416074441
+INFO 2026-10-17 12:41:53,699 services 874 135767289497280 [Queue] Message ID 1789 delivered successfully.
+INFO 2026-10-17 13:58:49,247 services 862 135767344709952 [Queue] Message enqueued: ID 1790 to 917876687219
+INFO 2026-10-17 13:58:50,577 services 862 135767297889984 [Queue] Message ID 1790 delivered successfully.
+INFO 2026-10-17 14:15:31,720 services 862 135767344709952 [Queue] Message enqueued: ID 1791 to 919306969687
+INFO 2026-10-17 14:15:33,214 services 862 135767297889984 [Queue] Message ID 1791 delivered successfully.
+INFO 2026-10-17 14:47:28,762 services 862 135767344709952 [Queue] Message enqueued: ID 1792 to 919306969687
+INFO 2026-10-17 14:47:30,500 services 862 135767297889984 [Queue] Message ID 1792 delivered successfully.
+INFO 2026-10-17 14:48:36,631 services 862 135767344709952 [Queue] Message enqueued: ID 1793 to 919416074441
+INFO 2026-10-17 14:48:37,713 services 862 135767297889984 [Queue] Message ID 1793 delivered successfully.
+INFO 2026-10-17 15:47:14,563 services 862 135767344709952 [Queue] Message enqueued: ID 1794 to 919466304080
+INFO 2026-10-17 15:47:15,987 services 862 135767297889984 [Queue] Message ID 1794 delivered successfully.
+INFO 2026-10-17 15:49:21,122 services 862 135767344709952 [Queue] Message enqueued: ID 1795 to 919813700056
+INFO 2026-10-17 15:49:22,193 services 862 135767297889984 [Queue] Message ID 1795 delivered successfully.
+INFO 2026-10-17 15:57:32,993 services 862 135767344709952 [Queue] Message enqueued: ID 1796 to 918708378509
+INFO 2026-10-17 15:57:34,378 services 862 135767297889984 [Queue] Message ID 1796 delivered successfully.
+INFO 2026-10-17 16:24:10,524 services 887 135767344709952 [Queue] Message enqueued: ID 1797 to 919416189912
+INFO 2026-10-17 16:24:12,555 services 887 135767297889984 [Queue] Message ID 1797 delivered successfully.
+INFO 2026-10-17 16:26:31,610 services 862 135767344709952 [Queue] Message enqueued: ID 1798 to 919416189912
+INFO 2026-10-17 16:26:32,216 services 862 135767297889984 [Queue] Message ID 1798 delivered successfully.
+INFO 2026-10-17 17:44:02,731 services 887 135767344709952 [Queue] Message enqueued: ID 1799 to 918645931000
+INFO 2026-10-17 17:44:04,333 services 887 135767297889984 [Queue] Message ID 1799 delivered successfully.
+INFO 2026-10-18 09:11:56,035 services 874 135767344709952 [Queue] Message enqueued: ID 1800 to 919996514624
+INFO 2026-10-18 09:11:57,690 services 874 135767289497280 [Queue] Message ID 1800 delivered successfully.
+INFO 2026-10-18 11:19:29,814 services 874 135767344709952 [Queue] Message enqueued: ID 1801 to 919315569919
+INFO 2026-10-18 11:19:31,249 services 874 135767289497280 [Queue] Message ID 1801 delivered successfully.
+INFO 2026-10-18 13:14:04,318 services 862 135767344709952 [Queue] Message enqueued: ID 1802 to 918529712407
+INFO 2026-10-18 13:14:05,719 services 862 135767297889984 [Queue] Message ID 1802 delivered successfully.
+INFO 2026-10-18 13:39:08,724 services 862 135767344709952 [Queue] Message enqueued: ID 1803 to 919416189912
+INFO 2026-10-18 13:39:10,153 services 862 135767297889984 [Queue] Message ID 1803 delivered successfully.
+INFO 2026-10-18 13:40:04,327 services 874 135767344709952 [Queue] Message enqueued: ID 1804 to 919416189912
+INFO 2026-10-18 13:40:04,971 services 874 135767289497280 [Queue] Message ID 1804 delivered successfully.
+INFO 2026-10-18 14:23:32,048 services 874 135767344709952 [Queue] Message enqueued: ID 1805 to 919053124054
+INFO 2026-10-18 14:23:34,181 services 874 135767289497280 [Queue] Message ID 1805 delivered successfully.
+INFO 2026-10-18 14:26:13,954 services 887 135767344709952 [Queue] Message enqueued: ID 1806 to 919053124054
+INFO 2026-10-18 14:26:14,680 services 887 135767297889984 [Queue] Message ID 1806 delivered successfully.
+INFO 2026-10-18 14:36:36,438 services 874 135767344709952 [Queue] Message enqueued: ID 1807 to 919306845656
+INFO 2026-10-18 14:36:38,173 services 874 135767289497280 [Queue] Message ID 1807 delivered successfully.
+INFO 2026-10-18 14:40:39,976 services 874 135767344709952 [Queue] Message enqueued: ID 1808 to 919050205943
+INFO 2026-10-18 14:40:41,419 services 874 135767289497280 [Queue] Message ID 1808 delivered successfully.
+INFO 2026-10-18 14:49:52,398 services 862 135767344709952 [Queue] Message enqueued: ID 1809 to 918708378509
+INFO 2026-10-18 14:49:54,170 services 862 135767297889984 [Queue] Message ID 1809 delivered successfully.
+INFO 2026-10-18 17:17:20,422 services 874 135767344709952 [Queue] Message enqueued: ID 1810 to 918570062656
+INFO 2026-10-18 17:17:22,033 services 874 135767289497280 [Queue] Message ID 1810 delivered successfully.
+INFO 2026-10-18 17:18:27,812 services 862 135767344709952 [Queue] Message enqueued: ID 1811 to 918570062656
+INFO 2026-10-18 17:18:28,374 services 862 135767297889984 [Queue] Message ID 1811 delivered successfully.
+INFO 2026-10-18 17:18:51,701 services 887 135767344709952 [Queue] Message enqueued: ID 1812 to 918570062656
+INFO 2026-10-18 17:18:52,399 services 887 135767297889984 [Queue] Message ID 1812 delivered successfully.
+INFO 2026-10-19 09:47:38,072 services 887 135767344709952 [Queue] Message enqueued: ID 1813 to 919671226248
+INFO 2026-10-19 09:47:39,926 services 887 135767297889984 [Queue] Message ID 1813 delivered successfully.
+INFO 2026-10-19 09:49:19,488 services 887 135767344709952 [Queue] Message enqueued: ID 1814 to 919996514624
+INFO 2026-10-19 09:49:20,606 services 887 135767297889984 [Queue] Message ID 1814 delivered successfully.
+INFO 2026-10-19 11:05:47,454 services 862 135767344709952 [Queue] Message enqueued: ID 1815 to 919802102340
+INFO 2026-10-19 11:05:48,854 services 862 135767297889984 [Queue] Message ID 1815 delivered successfully.
+INFO 2026-10-19 11:08:52,192 services 874 135767344709952 [Queue] Message enqueued: ID 1816 to 919802102340
+INFO 2026-10-19 11:08:52,834 services 874 135767289497280 [Queue] Message ID 1816 delivered successfully.
+INFO 2026-10-19 11:41:01,857 services 862 135767344709952 [Queue] Message enqueued: ID 1817 to 919996514624
+INFO 2026-10-19 11:41:03,298 services 862 135767297889984 [Queue] Message ID 1817 delivered successfully.
+INFO 2026-10-19 14:01:38,808 services 862 135767344709952 [Queue] Message enqueued: ID 1818 to 919896365042
+INFO 2026-10-19 14:01:40,341 services 862 135767297889984 [Queue] Message ID 1818 delivered successfully.
+INFO 2026-10-19 14:05:04,100 services 887 135767344709952 [Queue] Message enqueued: ID 1819 to 919896365042
+INFO 2026-10-19 14:05:04,738 services 887 135767297889984 [Queue] Message ID 1819 delivered successfully.
+INFO 2026-10-19 15:57:27,778 services 874 135767344709952 [Queue] Message enqueued: ID 1820 to 919053124054
+INFO 2026-10-19 15:57:29,283 services 874 135767289497280 [Queue] Message ID 1820 delivered successfully.
+INFO 2026-10-19 15:57:53,143 services 874 135767344709952 [Queue] Message enqueued: ID 1821 to 919053124054
+INFO 2026-10-19 15:57:53,759 services 874 135767289497280 [Queue] Message ID 1821 delivered successfully.
+INFO 2026-10-19 18:07:38,193 services 874 135767344709952 [Queue] Message enqueued: ID 1822 to 919467136536
+INFO 2026-10-19 18:07:39,570 services 874 135767289497280 [Queue] Message ID 1822 delivered successfully.
+INFO 2026-10-19 18:26:17,844 services 862 135767344709952 [Queue] Message enqueued: ID 1823 to 919416189912
+INFO 2026-10-19 18:26:19,253 services 862 135767297889984 [Queue] Message ID 1823 delivered successfully.
+INFO 2026-10-19 19:03:11,767 services 862 135767344709952 [Queue] Message enqueued: ID 1824 to 919812199992
+INFO 2026-10-19 19:03:13,603 services 862 135767297889984 [Queue] Message ID 1824 delivered successfully.
+INFO 2026-10-20 06:47:21,774 services 862 135767344709952 [Queue] Message enqueued: ID 1825 to 919812199992
+INFO 2026-10-20 06:47:23,249 services 862 135767297889984 [Queue] Message ID 1825 delivered successfully.
+INFO 2026-10-20 09:04:00,439 services 887 135767344709952 [Queue] Message enqueued: ID 1826 to 919813700056
+INFO 2026-10-20 09:04:01,976 services 887 135767297889984 [Queue] Message ID 1826 delivered successfully.
+INFO 2026-10-20 09:49:07,812 services 887 135767344709952 [Queue] Message enqueued: ID 1827 to 918168135975
+INFO 2026-10-20 09:49:09,200 services 887 135767297889984 [Queue] Message ID 1827 delivered successfully.
+INFO 2026-10-20 10:36:06,655 services 862 135767344709952 [Queue] Message enqueued: ID 1828 to 919406218767
+INFO 2026-10-20 10:36:07,940 services 862 135767297889984 [Queue] Message ID 1828 delivered successfully.
+INFO 2026-10-20 14:41:51,940 services 862 135767344709952 [Queue] Message enqueued: ID 1829 to 919466891026
+INFO 2026-10-20 14:41:53,337 services 862 135767297889984 [Queue] Message ID 1829 delivered successfully.
+INFO 2026-10-20 14:42:16,082 services 874 135767344709952 [Queue] Message enqueued: ID 1830 to 919466891026
+INFO 2026-10-20 14:42:16,664 services 874 135767289497280 [Queue] Message ID 1830 delivered successfully.
+INFO 2026-10-20 14:51:53,696 services 862 135767344709952 [Queue] Message enqueued: ID 1831 to 919466891026
+INFO 2026-10-20 14:51:55,061 services 862 135767297889984 [Queue] Message ID 1831 delivered successfully.
+INFO 2026-10-20 16:38:13,819 services 862 135767344709952 [Queue] Message enqueued: ID 1832 to 919812199992
+INFO 2026-10-20 16:38:15,443 services 862 135767297889984 [Queue] Message ID 1832 delivered successfully.
+INFO 2026-10-20 17:08:21,384 services 887 135767344709952 [Queue] Message enqueued: ID 1833 to 918529712407
+INFO 2026-10-20 17:08:22,721 services 887 135767297889984 [Queue] Message ID 1833 delivered successfully.
+INFO 2026-10-20 17:19:05,653 services 862 135767344709952 [Queue] Message enqueued: ID 1834 to 919050205943
+INFO 2026-10-20 17:19:07,037 services 862 135767297889984 [Queue] Message ID 1834 delivered successfully.
+INFO 2026-10-20 18:12:37,060 services 862 135767344709952 [Queue] Message enqueued: ID 1835 to 919354864180
+INFO 2026-10-20 18:12:38,390 services 862 135767297889984 [Queue] Message ID 1835 delivered successfully.
+INFO 2026-10-20 18:13:08,570 services 874 135767344709952 [Queue] Message enqueued: ID 1836 to 919354864180
+INFO 2026-10-20 18:13:09,160 services 874 135767289497280 [Queue] Message ID 1836 delivered successfully.
+INFO 2026-10-20 18:21:11,739 services 887 135767344709952 [Queue] Message enqueued: ID 1837 to 917876687219
+INFO 2026-10-20 18:21:13,202 services 887 135767297889984 [Queue] Message ID 1837 delivered successfully.
+INFO 2026-10-21 09:06:39,214 services 862 135767344709952 [Queue] Message enqueued: ID 1838 to 919813700056
+INFO 2026-10-21 09:06:40,729 services 862 135767297889984 [Queue] Message ID 1838 delivered successfully.
+INFO 2026-10-21 10:12:30,200 services 862 135767344709952 [Queue] Message enqueued: ID 1839 to 917988223400
+INFO 2026-10-21 10:12:31,600 services 862 135767297889984 [Queue] Message ID 1839 delivered successfully.
+INFO 2026-10-21 10:14:57,504 services 887 135767344709952 [Queue] Message enqueued: ID 1840 to 919812382412
+INFO 2026-10-21 10:14:58,686 services 887 135767297889984 [Queue] Message ID 1840 delivered successfully.
+INFO 2026-10-21 10:21:13,797 services 862 135767344709952 [Queue] Message enqueued: ID 1841 to 917419555310
+INFO 2026-10-21 10:21:15,199 services 862 135767297889984 [Queue] Message ID 1841 delivered successfully.
+INFO 2026-10-21 10:38:55,587 services 887 135767344709952 [Queue] Message enqueued: ID 1842 to 918685817616
+INFO 2026-10-21 10:38:56,902 services 887 135767297889984 [Queue] Message ID 1842 delivered successfully.
+INFO 2026-10-21 11:23:24,343 services 862 135767344709952 [Queue] Message enqueued: ID 1843 to 919050039687
+INFO 2026-10-21 11:23:25,978 services 862 135767297889984 [Queue] Message ID 1843 delivered successfully.
+INFO 2026-10-21 11:24:05,700 services 874 135767344709952 [Queue] Message enqueued: ID 1844 to 919354864180
+INFO 2026-10-21 11:24:06,933 services 874 135767289497280 [Queue] Message ID 1844 delivered successfully.
+INFO 2026-10-21 11:25:34,327 services 874 135767344709952 [Queue] Message enqueued: ID 1845 to 919354864180
+INFO 2026-10-21 11:25:34,907 services 874 135767289497280 [Queue] Message ID 1845 delivered successfully.
+INFO 2026-10-21 16:08:40,592 services 862 135767344709952 [Queue] Message enqueued: ID 1846 to 918950003525
+INFO 2026-10-21 16:08:42,186 services 862 135767297889984 [Queue] Message ID 1846 delivered successfully.
+INFO 2026-10-21 16:20:26,518 services 874 135767344709952 [Queue] Message enqueued: ID 1847 to 917988223400
+INFO 2026-10-21 16:20:28,024 services 874 135767289497280 [Queue] Message ID 1847 delivered successfully.
+INFO 2026-10-21 16:44:28,941 services 862 135767344709952 [Queue] Message enqueued: ID 1848 to 919896326757
+INFO 2026-10-21 16:44:30,283 services 862 135767297889984 [Queue] Message ID 1848 delivered successfully.
+INFO 2026-10-21 17:27:52,028 services 874 135767344709952 [Queue] Message enqueued: ID 1849 to 919050606250
+INFO 2026-10-21 17:27:53,438 services 874 135767289497280 [Queue] Message ID 1849 delivered successfully.
+INFO 2026-10-21 17:33:21,850 services 874 135767344709952 [Queue] Message enqueued: ID 1850 to 919050606250
+INFO 2026-10-21 17:33:23,268 services 874 135767289497280 [Queue] Message ID 1850 delivered successfully.
+INFO 2026-10-21 18:44:27,148 services 874 135767344709952 [Queue] Message enqueued: ID 1851 to 919354864180
+INFO 2026-10-21 18:44:28,542 services 874 135767289497280 [Queue] Message ID 1851 delivered successfully.
+INFO 2026-10-21 19:07:05,665 services 862 135767344709952 [Queue] Message enqueued: ID 1852 to 919416354422
+INFO 2026-10-21 19:07:07,713 services 862 135767297889984 [Queue] Message ID 1852 delivered successfully.
+INFO 2026-10-22 08:53:19,450 services 874 135767344709952 [Queue] Message enqueued: ID 1853 to 919466304080
+INFO 2026-10-22 08:53:20,837 services 874 135767289497280 [Queue] Message ID 1853 delivered successfully.
+INFO 2026-10-22 12:52:32,552 services 862 135767344709952 [Queue] Message enqueued: ID 1854 to 919813700056
+INFO 2026-10-22 12:52:33,990 services 862 135767297889984 [Queue] Message ID 1854 delivered successfully.
+INFO 2026-10-22 17:24:59,424 services 874 135767344709952 [Queue] Message enqueued: ID 1855 to 918645931000
+INFO 2026-10-22 17:25:01,746 services 874 135767289497280 [Queue] Message ID 1855 delivered successfully.
+INFO 2026-10-23 09:12:53,682 services 862 135767344709952 [Queue] Message enqueued: ID 1856 to 919812199992
+INFO 2026-10-23 09:12:55,315 services 862 135767297889984 [Queue] Message ID 1856 delivered successfully.
+INFO 2026-10-23 15:16:03,041 services 887 135767344709952 [Queue] Message enqueued: ID 1857 to 919466629581
+INFO 2026-10-23 15:16:04,740 services 887 135767297889984 [Queue] Message ID 1857 delivered successfully.
+INFO 2026-10-23 15:56:39,105 services 862 135767344709952 [Queue] Message enqueued: ID 1858 to 919416238726
+INFO 2026-10-23 15:56:40,516 services 862 135767297889984 [Queue] Message ID 1858 delivered successfully.
+INFO 2026-10-23 18:03:27,022 services 887 135767344709952 [Queue] Message enqueued: ID 1859 to 918506094001
+INFO 2026-10-23 18:03:28,454 services 887 135767297889984 [Queue] Message ID 1859 delivered successfully.
+INFO 2026-10-24 09:40:58,683 services 874 135767344709952 [Queue] Message enqueued: ID 1860 to 919991064991
+INFO 2026-10-24 09:41:00,045 services 874 135767289497280 [Queue] Message ID 1860 delivered successfully.
+INFO 2026-10-24 11:10:22,586 services 887 135767344709952 [Queue] Message enqueued: ID 1861 to 919671095313
+INFO 2026-10-24 11:10:24,060 services 887 135767297889984 [Queue] Message ID 1861 delivered successfully.
+INFO 2026-10-24 11:11:46,150 services 862 135767344709952 [Queue] Message enqueued: ID 1862 to 918950003525
+INFO 2026-10-24 11:11:47,642 services 862 135767297889984 [Queue] Message ID 1862 delivered successfully.
+INFO 2026-10-24 11:14:31,024 services 862 135767344709952 [Queue] Message enqueued: ID 1863 to 919812199992
+INFO 2026-10-24 11:14:32,091 services 862 135767297889984 [Queue] Message ID 1863 delivered successfully.
+INFO 2026-10-24 11:20:31,160 services 862 135767344709952 [Queue] Message enqueued: ID 1864 to 918529712407
+INFO 2026-10-24 11:20:32,636 services 862 135767297889984 [Queue] Message ID 1864 delivered successfully.
+INFO 2026-10-24 12:26:53,085 services 874 135767344709952 [Queue] Message enqueued: ID 1865 to 919671095313
+INFO 2026-10-24 12:26:54,496 services 874 135767289497280 [Queue] Message ID 1865 delivered successfully.
+INFO 2026-10-24 12:40:50,784 services 874 135767344709952 [Queue] Message enqueued: ID 1866 to 919671095313
+INFO 2026-10-24 12:40:52,205 services 874 135767289497280 [Queue] Message ID 1866 delivered successfully.
+INFO 2026-10-24 12:50:21,005 services 874 135767344709952 [Queue] Message enqueued: ID 1867 to 919050205943
+INFO 2026-10-24 12:50:22,523 services 874 135767289497280 [Queue] Message ID 1867 delivered successfully.
+INFO 2026-10-24 13:22:42,741 services 862 135767344709952 [Queue] Message enqueued: ID 1868 to 919416189912
+INFO 2026-10-24 13:22:44,183 services 862 135767297889984 [Queue] Message ID 1868 delivered successfully.
+INFO 2026-10-24 13:23:13,312 services 874 135767344709952 [Queue] Message enqueued: ID 1869 to 919416189912
+INFO 2026-10-24 13:23:14,445 services 874 135767289497280 [Queue] Message ID 1869 delivered successfully.
+INFO 2026-10-24 13:26:21,635 services 874 135767344709952 [Queue] Message enqueued: ID 1870 to 919813700056
+INFO 2026-10-24 13:26:22,845 services 874 135767289497280 [Queue] Message ID 1870 delivered successfully.
+INFO 2026-10-24 13:51:15,440 services 887 135767344709952 [Queue] Message enqueued: ID 1871 to 918570062656
+INFO 2026-10-24 13:51:16,963 services 887 135767297889984 [Queue] Message ID 1871 delivered successfully.
+INFO 2026-10-24 13:51:29,522 services 862 135767344709952 [Queue] Message enqueued: ID 1872 to 918570062656
+INFO 2026-10-24 13:51:30,096 services 862 135767297889984 [Queue] Message ID 1872 delivered successfully.
+INFO 2026-10-24 14:24:30,047 services 874 135767344709952 [Queue] Message enqueued: ID 1873 to 919050205943
+INFO 2026-10-24 14:24:31,605 services 874 135767289497280 [Queue] Message ID 1873 delivered successfully.
+INFO 2026-10-24 14:30:35,699 services 887 135767344709952 [Queue] Message enqueued: ID 1874 to 919416734618
+INFO 2026-10-24 14:30:37,294 services 887 135767297889984 [Queue] Message ID 1874 delivered successfully.
+INFO 2026-10-24 14:33:26,790 services 887 135767344709952 [Queue] Message enqueued: ID 1875 to 919416734618
+INFO 2026-10-24 14:33:27,407 services 887 135767297889984 [Queue] Message ID 1875 delivered successfully.
+INFO 2026-10-24 15:00:28,256 services 862 135767344709952 [Queue] Message enqueued: ID 1876 to 919416189912
+INFO 2026-10-24 15:00:29,762 services 862 135767297889984 [Queue] Message ID 1876 delivered successfully.
+INFO 2026-10-24 15:44:01,130 services 874 135767344709952 [Queue] Message enqueued: ID 1877 to 919050205943
+INFO 2026-10-24 15:44:03,186 services 874 135767289497280 [Queue] Message ID 1877 delivered successfully.
+INFO 2026-10-24 15:57:45,731 services 887 135767344709952 [Queue] Message enqueued: ID 1878 to 919416189912
+INFO 2026-10-24 15:57:47,189 services 887 135767297889984 [Queue] Message ID 1878 delivered successfully.
+INFO 2026-10-24 16:42:31,698 services 887 135767344709952 [Queue] Message enqueued: ID 1879 to 919896326757
+INFO 2026-10-24 16:42:33,305 services 887 135767297889984 [Queue] Message ID 1879 delivered successfully.
+INFO 2026-10-24 17:21:52,777 services 874 135767344709952 [Queue] Message enqueued: ID 1880 to 919896365042
+INFO 2026-10-24 17:21:54,286 services 874 135767289497280 [Queue] Message ID 1880 delivered successfully.
+INFO 2026-10-24 17:32:23,062 services 887 135767344709952 [Queue] Message enqueued: ID 1881 to 918950003525
+INFO 2026-10-24 17:32:24,577 services 887 135767297889984 [Queue] Message ID 1881 delivered successfully.
+INFO 2026-10-24 17:35:31,822 services 862 135767344709952 [Queue] Message enqueued: ID 1882 to 919050205943
+INFO 2026-10-24 17:35:33,059 services 862 135767297889984 [Queue] Message ID 1882 delivered successfully.
+INFO 2026-10-24 18:31:12,978 services 874 135767344709952 [Queue] Message enqueued: ID 1883 to 919812500189
+INFO 2026-10-24 18:31:14,573 services 874 135767289497280 [Queue] Message ID 1883 delivered successfully.
+INFO 2026-10-24 19:09:01,413 services 887 135767344709952 [Queue] Message enqueued: ID 1884 to 918529712407
+INFO 2026-10-24 19:09:03,026 services 887 135767297889984 [Queue] Message ID 1884 delivered successfully.
+INFO 2026-10-24 19:28:46,400 services 874 135767344709952 [Queue] Message enqueued: ID 1885 to 919812500189
+INFO 2026-10-24 19:28:47,856 services 874 135767289497280 [Queue] Message ID 1885 delivered successfully.
+INFO 2026-10-25 10:06:36,056 services 862 135767344709952 [Queue] Message enqueued: ID 1886 to 919996514624
+INFO 2026-10-25 10:06:37,745 services 862 135767297889984 [Queue] Message ID 1886 delivered successfully.
+INFO 2026-10-25 10:13:44,430 services 862 135767344709952 [Queue] Message enqueued: ID 1887 to 919729400718
+INFO 2026-10-25 10:13:45,857 services 862 135767297889984 [Queue] Message ID 1887 delivered successfully.
+INFO 2026-10-25 10:34:36,108 services 887 135767344709952 [Queue] Message enqueued: ID 1888 to 917056641815
+INFO 2026-10-25 10:34:37,698 services 887 135767297889984 [Queue] Message ID 1888 delivered successfully.
+INFO 2026-10-25 11:05:00,164 services 874 135767344709952 [Queue] Message enqueued: ID 1889 to 917876687219
+INFO 2026-10-25 11:05:01,701 services 874 135767289497280 [Queue] Message ID 1889 delivered successfully.
+INFO 2026-10-25 11:31:29,238 services 874 135767344709952 [Queue] Message enqueued: ID 1890 to 919518146411
+INFO 2026-10-25 11:31:30,726 services 874 135767289497280 [Queue] Message ID 1890 delivered successfully.
+INFO 2026-10-25 11:49:10,648 services 862 135767344709952 [Queue] Message enqueued: ID 1891 to 917056641815
+INFO 2026-10-25 11:49:12,142 services 862 135767297889984 [Queue] Message ID 1891 delivered successfully.
+INFO 2026-10-25 13:08:00,993 services 874 135767344709952 [Queue] Message enqueued: ID 1892 to 919416074441
+INFO 2026-10-25 13:08:02,521 services 874 135767289497280 [Queue] Message ID 1892 delivered successfully.
+INFO 2026-10-25 16:15:03,180 services 862 135767344709952 [Queue] Message enqueued: ID 1893 to 919416189912
+INFO 2026-10-25 16:15:05,288 services 862 135767297889984 [Queue] Message ID 1893 delivered successfully.
+INFO 2026-10-25 16:52:05,472 services 874 135767344709952 [Queue] Message enqueued: ID 1894 to 917357309353
+INFO 2026-10-25 16:52:07,145 services 874 135767289497280 [Queue] Message ID 1894 delivered successfully.
+INFO 2026-10-25 17:25:53,118 services 862 135767344709952 [Queue] Message enqueued: ID 1895 to 918901031091
+INFO 2026-10-25 17:25:54,624 services 862 135767297889984 [Queue] Message ID 1895 delivered successfully.
+INFO 2026-10-25 17:33:26,645 services 874 135767344709952 [Queue] Message enqueued: ID 1896 to 917357309353
+INFO 2026-10-25 17:33:28,186 services 874 135767289497280 [Queue] Message ID 1896 delivered successfully.
+INFO 2026-10-25 17:57:29,203 services 874 135767344709952 [Queue] Message enqueued: ID 1897 to 919416074441
+INFO 2026-10-25 17:57:30,627 services 874 135767289497280 [Queue] Message ID 1897 delivered successfully.
+INFO 2026-10-25 18:06:37,637 services 862 135767344709952 [Queue] Message enqueued: ID 1898 to 919466891026
+INFO 2026-10-25 18:06:39,163 services 862 135767297889984 [Queue] Message ID 1898 delivered successfully.
+INFO 2026-10-26 10:10:26,890 services 862 135767344709952 [Queue] Message enqueued: ID 1899 to 919416074441
+INFO 2026-10-26 10:10:28,531 services 862 135767297889984 [Queue] Message ID 1899 delivered successfully.
+INFO 2026-10-26 11:27:50,578 services 874 135767344709952 [Queue] Message enqueued: ID 1900 to 919992471256
+INFO 2026-10-26 11:27:52,225 services 874 135767289497280 [Queue] Message ID 1900 delivered successfully.
+INFO 2026-10-26 11:29:46,380 services 887 135767344709952 [Queue] Message enqueued: ID 1901 to 919992471256
+INFO 2026-10-26 11:29:47,139 services 887 135767297889984 [Queue] Message ID 1901 delivered successfully.
+INFO 2026-10-26 11:46:46,531 services 874 135767344709952 [Queue] Message enqueued: ID 1902 to 917056641815
+INFO 2026-10-26 11:46:48,073 services 874 135767289497280 [Queue] Message ID 1902 delivered successfully.
+INFO 2026-10-26 11:48:32,146 services 874 135767344709952 [Queue] Message enqueued: ID 1903 to 917056641815
+INFO 2026-10-26 11:48:32,851 services 874 135767289497280 [Queue] Message ID 1903 delivered successfully.
+INFO 2026-10-26 12:16:17,102 services 862 135767344709952 [Queue] Message enqueued: ID 1904 to 919050205943
+INFO 2026-10-26 12:16:18,694 services 862 135767297889984 [Queue] Message ID 1904 delivered successfully.
+INFO 2026-10-26 12:38:29,170 services 862 135767344709952 [Queue] Message enqueued: ID 1905 to 919306969687
+INFO 2026-10-26 12:38:30,607 services 862 135767297889984 [Queue] Message ID 1905 delivered successfully.
+INFO 2026-10-26 13:19:40,936 services 874 135767344709952 [Queue] Message enqueued: ID 1906 to 919812199992
+INFO 2026-10-26 13:19:42,539 services 874 135767289497280 [Queue] Message ID 1906 delivered successfully.
+INFO 2026-10-26 13:32:51,353 services 874 135767344709952 [Queue] Message enqueued: ID 1907 to 919729400718
+INFO 2026-10-26 13:32:52,861 services 874 135767289497280 [Queue] Message ID 1907 delivered successfully.
+INFO 2026-10-26 15:12:21,197 services 862 135767344709952 [Queue] Message enqueued: ID 1908 to 919992471256
+INFO 2026-10-26 15:12:22,773 services 862 135767297889984 [Queue] Message ID 1908 delivered successfully.
+INFO 2026-10-26 15:21:27,072 services 874 135767344709952 [Queue] Message enqueued: ID 1909 to 919416074441
+INFO 2026-10-26 15:21:28,653 services 874 135767289497280 [Queue] Message ID 1909 delivered successfully.
+INFO 2026-10-26 17:37:46,958 services 862 135767344709952 [Queue] Message enqueued: ID 1910 to 919996386626
+INFO 2026-10-26 17:37:48,989 services 862 135767297889984 [Queue] Message ID 1910 delivered successfully.
+INFO 2026-10-26 17:41:20,031 services 887 135767344709952 [Queue] Message enqueued: ID 1911 to 919996386626
+INFO 2026-10-26 17:41:20,769 services 887 135767297889984 [Queue] Message ID 1911 delivered successfully.
+INFO 2026-10-26 18:09:09,896 services 887 135767344709952 [Queue] Message enqueued: ID 1912 to 919416074441
+INFO 2026-10-26 18:09:11,411 services 887 135767297889984 [Queue] Message ID 1912 delivered successfully.
+INFO 2026-10-26 18:38:22,193 services 874 135767344709952 [Queue] Message enqueued: ID 1913 to 918950059554
+INFO 2026-10-26 18:38:23,812 services 874 135767289497280 [Queue] Message ID 1913 delivered successfully.
+INFO 2026-10-26 20:25:20,652 services 862 135767344709952 [Queue] Message enqueued: ID 1914 to 917015129533
+INFO 2026-10-26 20:25:22,228 services 862 135767297889984 [Queue] Message ID 1914 delivered successfully.
+INFO 2026-10-27 08:40:06,857 services 887 135767344709952 [Queue] Message enqueued: ID 1915 to 918708378509
+INFO 2026-10-27 08:40:08,382 services 887 135767297889984 [Queue] Message ID 1915 delivered successfully.
+INFO 2026-10-27 09:54:14,211 services 887 135767344709952 [Queue] Message enqueued: ID 1916 to 919813700056
+INFO 2026-10-27 09:54:15,933 services 887 135767297889984 [Queue] Message ID 1916 delivered successfully.
+INFO 2026-10-27 10:47:05,969 services 862 135767344709952 [Queue] Message enqueued: ID 1917 to 919416074441
+INFO 2026-10-27 10:47:07,579 services 862 135767297889984 [Queue] Message ID 1917 delivered successfully.
+INFO 2026-10-27 11:33:43,674 services 874 135767344709952 [Queue] Message enqueued: ID 1918 to 917419555310
+INFO 2026-10-27 11:33:45,638 services 874 135767289497280 [Queue] Message ID 1918 delivered successfully.
+INFO 2026-10-27 11:35:58,397 services 862 135767344709952 [Queue] Message enqueued: ID 1919 to 917419555310
+INFO 2026-10-27 11:35:59,077 services 862 135767297889984 [Queue] Message ID 1919 delivered successfully.
+INFO 2026-10-27 11:37:22,429 services 862 135767344709952 [Queue] Message enqueued: ID 1920 to 917419555310
+INFO 2026-10-27 11:37:23,146 services 862 135767297889984 [Queue] Message ID 1920 delivered successfully.
+INFO 2026-10-27 12:05:26,639 services 887 135767344709952 [Queue] Message enqueued: ID 1921 to 919518059011
+INFO 2026-10-27 12:05:28,331 services 887 135767297889984 [Queue] Message ID 1921 delivered successfully.
+INFO 2026-10-27 13:05:28,391 services 887 135767344709952 [Queue] Message enqueued: ID 1922 to 919466891026
+INFO 2026-10-27 13:05:29,868 services 887 135767297889984 [Queue] Message ID 1922 delivered successfully.
+INFO 2026-10-27 14:29:04,836 services 874 135767344709952 [Queue] Message enqueued: ID 1923 to 919991064991
+INFO 2026-10-27 14:29:06,335 services 874 135767289497280 [Queue] Message ID 1923 delivered successfully.
+INFO 2026-10-27 15:17:56,669 services 874 135767344709952 [Queue] Message enqueued: ID 1924 to 919992628642
+INFO 2026-10-27 15:17:58,299 services 874 135767289497280 [Queue] Message ID 1924 delivered successfully.
+INFO 2026-10-27 15:32:51,499 services 887 135767344709952 [Queue] Message enqueued: ID 1925 to 919467241038
+INFO 2026-10-27 15:32:53,032 services 887 135767297889984 [Queue] Message ID 1925 delivered successfully.
+INFO 2026-10-27 15:37:53,459 services 874 135767344709952 [Queue] Message enqueued: ID 1926 to 919467241038
+INFO 2026-10-27 15:37:54,895 services 874 135767289497280 [Queue] Message ID 1926 delivered successfully.
+INFO 2026-10-27 15:58:47,558 services 862 135767344709952 [Queue] Message enqueued: ID 1927 to 919518059011
+INFO 2026-10-27 15:58:49,049 services 862 135767297889984 [Queue] Message ID 1927 delivered successfully.
+INFO 2026-10-27 16:09:03,415 services 874 135767344709952 [Queue] Message enqueued: ID 1928 to 919812240174
+INFO 2026-10-27 16:09:04,876 services 874 135767289497280 [Queue] Message ID 1928 delivered successfully.
+INFO 2026-10-27 16:27:14,801 services 887 135767344709952 [Queue] Message enqueued: ID 1929 to 919896365042
+INFO 2026-10-27 16:27:16,414 services 887 135767297889984 [Queue] Message ID 1929 delivered successfully.
+INFO 2026-10-27 16:30:56,311 services 887 135767344709952 [Queue] Message enqueued: ID 1930 to 919896365042
+INFO 2026-10-27 16:30:56,957 services 887 135767297889984 [Queue] Message ID 1930 delivered successfully.
+INFO 2026-10-27 17:39:12,816 services 874 135767344709952 [Queue] Message enqueued: ID 1931 to 919992471256
+INFO 2026-10-27 17:39:14,429 services 874 135767289497280 [Queue] Message ID 1931 delivered successfully.
+INFO 2026-10-27 17:41:16,579 services 862 135767344709952 [Queue] Message enqueued: ID 1932 to 919813700056
+INFO 2026-10-27 17:41:18,098 services 862 135767297889984 [Queue] Message ID 1932 delivered successfully.
+INFO 2026-10-27 17:41:36,929 services 862 135767344709952 [Queue] Message enqueued: ID 1933 to 919813700056
+INFO 2026-10-27 17:41:37,600 services 862 135767297889984 [Queue] Message ID 1933 delivered successfully.
+INFO 2026-10-27 17:43:11,012 services 862 135767344709952 [Queue] Message enqueued: ID 1934 to 919813700056
+INFO 2026-10-27 17:43:11,758 services 862 135767297889984 [Queue] Message ID 1934 delivered successfully.
+INFO 2026-10-27 17:44:06,737 services 862 135767344709952 [Queue] Message enqueued: ID 1935 to 919813700056
+INFO 2026-10-27 17:44:07,491 services 862 135767297889984 [Queue] Message ID 1935 delivered successfully.
+INFO 2026-10-27 17:46:12,494 services 862 135767344709952 [Queue] Message enqueued: ID 1936 to 919813700056
+INFO 2026-10-27 17:46:14,037 services 862 135767297889984 [Queue] Message ID 1936 delivered successfully.
+INFO 2026-10-27 17:48:08,376 services 887 135767344709952 [Queue] Message enqueued: ID 1937 to 919813700056
+INFO 2026-10-27 17:48:09,592 services 887 135767297889984 [Queue] Message ID 1937 delivered successfully.
+INFO 2026-10-27 17:49:56,952 services 862 135767344709952 [Queue] Message enqueued: ID 1938 to 919896365042
+INFO 2026-10-27 17:49:58,258 services 862 135767297889984 [Queue] Message ID 1938 delivered successfully.
+INFO 2026-10-27 18:37:05,320 services 874 135767344709952 [Queue] Message enqueued: ID 1939 to 917056641815
+INFO 2026-10-27 18:37:06,947 services 874 135767289497280 [Queue] Message ID 1939 delivered successfully.
+INFO 2026-10-28 08:41:41,811 services 874 135767344709952 [Queue] Message enqueued: ID 1940 to 918708378509
+INFO 2026-10-28 08:41:43,360 services 874 135767289497280 [Queue] Message ID 1940 delivered successfully.
+INFO 2026-10-28 09:40:57,118 services 874 135767344709952 [Queue] Message enqueued: ID 1941 to 917419555310
+INFO 2026-10-28 09:40:58,766 services 874 135767289497280 [Queue] Message ID 1941 delivered successfully.
+INFO 2026-10-28 10:01:05,978 services 874 135767344709952 [Queue] Message enqueued: ID 1942 to 919896326757
+INFO 2026-10-28 10:01:07,433 services 874 135767289497280 [Queue] Message ID 1942 delivered successfully.
+INFO 2026-10-28 10:25:58,028 services 862 135767344709952 [Queue] Message enqueued: ID 1943 to 919467709122
+INFO 2026-10-28 10:25:59,386 services 862 135767297889984 [Queue] Message ID 1943 delivered successfully.
+INFO 2026-10-28 10:35:56,969 services 874 135767344709952 [Queue] Message enqueued: ID 1944 to 919729750209
+INFO 2026-10-28 10:35:58,432 services 874 135767289497280 [Queue] Message ID 1944 delivered successfully.
+INFO 2026-10-28 10:36:54,389 services 874 135767344709952 [Queue] Message enqueued: ID 1945 to 919729750209
+INFO 2026-10-28 10:36:55,015 services 874 135767289497280 [Queue] Message ID 1945 delivered successfully.
+INFO 2026-10-28 11:38:34,930 services 887 135767344709952 [Queue] Message enqueued: ID 1946 to 919416189912
+INFO 2026-10-28 11:38:36,399 services 887 135767297889984 [Queue] Message ID 1946 delivered successfully.
+INFO 2026-10-28 11:46:27,537 services 874 135767344709952 [Queue] Message enqueued: ID 1947 to 919215305494
+INFO 2026-10-28 11:46:29,077 services 874 135767289497280 [Queue] Message ID 1947 delivered successfully.
+INFO 2026-10-28 12:14:44,306 services 862 135767344709952 [Queue] Message enqueued: ID 1948 to 919215305494
+INFO 2026-10-28 12:14:45,768 services 862 135767297889984 [Queue] Message ID 1948 delivered successfully.
+INFO 2026-10-28 14:12:09,622 services 874 135767344709952 [Queue] Message enqueued: ID 1949 to 919215305494
+INFO 2026-10-28 14:12:11,143 services 874 135767289497280 [Queue] Message ID 1949 delivered successfully.
+INFO 2026-10-28 14:49:36,277 services 874 135767344709952 [Queue] Message enqueued: ID 1950 to 917056641815
+INFO 2026-10-28 14:49:38,275 services 874 135767289497280 [Queue] Message ID 1950 delivered successfully.
+INFO 2026-10-28 15:51:06,904 services 887 135767344709952 [Queue] Message enqueued: ID 1951 to 919812601226
+INFO 2026-10-28 15:51:08,524 services 887 135767297889984 [Queue] Message ID 1951 delivered successfully.
+INFO 2026-10-28 16:02:03,103 services 874 135767344709952 [Queue] Message enqueued: ID 1952 to 919053124054
+INFO 2026-10-28 16:02:04,525 services 874 135767289497280 [Queue] Message ID 1952 delivered successfully.
+INFO 2026-10-28 16:11:27,416 services 862 135767344709952 [Queue] Message enqueued: ID 1953 to 919053124054
+INFO 2026-10-28 16:11:28,785 services 862 135767297889984 [Queue] Message ID 1953 delivered successfully.
+INFO 2026-10-28 16:14:28,096 services 887 135767344709952 [Queue] Message enqueued: ID 1954 to 919812601226
+INFO 2026-10-28 16:14:29,356 services 887 135767297889984 [Queue] Message ID 1954 delivered successfully.
+INFO 2026-10-28 17:01:46,038 services 874 135767344709952 [Queue] Message enqueued: ID 1955 to 919354864180
+INFO 2026-10-28 17:01:47,496 services 874 135767289497280 [Queue] Message ID 1955 delivered successfully.
+INFO 2026-10-28 17:23:04,817 services 874 135767344709952 [Queue] Message enqueued: ID 1956 to 917419674396
+INFO 2026-10-28 17:23:06,705 services 874 135767289497280 [Queue] Message ID 1956 delivered successfully.
+INFO 2026-10-28 18:10:44,276 services 887 135767344709952 [Queue] Message enqueued: ID 1957 to 919812199992
+INFO 2026-10-28 18:10:45,663 services 887 135767297889984 [Queue] Message ID 1957 delivered successfully.
+INFO 2026-10-28 18:37:43,559 services 887 135767344709952 [Queue] Message enqueued: ID 1958 to 918930013372
+INFO 2026-10-28 18:37:45,421 services 887 135767297889984 [Queue] Message ID 1958 delivered successfully.
+INFO 2026-10-28 18:44:42,229 services 862 135767344709952 [Queue] Message enqueued: ID 1959 to 918930013372
+INFO 2026-10-28 18:44:44,005 services 862 135767297889984 [Queue] Message ID 1959 delivered successfully.
+INFO 2026-10-29 08:44:00,752 services 862 135767344709952 [Queue] Message enqueued: ID 1960 to 919812199992
+INFO 2026-10-29 08:44:02,166 services 862 135767297889984 [Queue] Message ID 1960 delivered successfully.
+INFO 2026-10-29 09:29:06,648 services 887 135767344709952 [Queue] Message enqueued: ID 1961 to 919812500189
+INFO 2026-10-29 09:29:08,287 services 887 135767297889984 [Queue] Message ID 1961 delivered successfully.
+INFO 2026-10-29 09:30:27,758 services 862 135767344709952 [Queue] Message enqueued: ID 1962 to 919812500189
+INFO 2026-10-29 09:30:28,485 services 862 135767297889984 [Queue] Message ID 1962 delivered successfully.
+INFO 2026-10-29 10:35:39,902 services 874 135767344709952 [Queue] Message enqueued: ID 1963 to 919215001517
+INFO 2026-10-29 10:35:40,538 services 887 135767344709952 [Queue] Message enqueued: ID 1964 to 919215001517
+INFO 2026-10-29 10:35:40,752 services 862 135767344709952 [Queue] Message enqueued: ID 1965 to 919215001517
+INFO 2026-10-29 10:35:41,021 services 874 135767344709952 [Queue] Message enqueued: ID 1966 to 919215001517
+INFO 2026-10-29 10:35:41,460 services 887 135767297889984 [Queue] Message ID 1964 delivered successfully.
+INFO 2026-10-29 10:35:41,466 services 874 135767289497280 [Queue] Message ID 1963 delivered successfully.
+INFO 2026-10-29 10:35:41,517 services 862 135767297889984 [Queue] Message ID 1965 delivered successfully.
+INFO 2026-10-29 10:35:41,744 services 874 135767297889984 [Queue] Message ID 1966 delivered successfully.
+INFO 2026-10-29 10:38:51,572 services 874 135767344709952 [Queue] Message enqueued: ID 1967 to 919215001517
+INFO 2026-10-29 10:38:52,210 services 874 135767297889984 [Queue] Message ID 1967 delivered successfully.
+INFO 2026-10-29 10:54:51,477 services 862 135767344709952 [Queue] Message enqueued: ID 1968 to 918168135975
+INFO 2026-10-29 10:54:52,949 services 862 135767297889984 [Queue] Message ID 1968 delivered successfully.
+INFO 2026-10-29 11:01:23,704 services 887 135767344709952 [Queue] Message enqueued: ID 1969 to 918708378509
+INFO 2026-10-29 11:01:25,238 services 887 135767297889984 [Queue] Message ID 1969 delivered successfully.
+INFO 2026-10-29 11:26:34,967 services 862 135767344709952 [Queue] Message enqueued: ID 1970 to 918708378509
+INFO 2026-10-29 11:26:36,395 services 862 135767297889984 [Queue] Message ID 1970 delivered successfully.
+INFO 2026-10-29 11:45:54,039 services 862 135767344709952 [Queue] Message enqueued: ID 1971 to 919466633988
+INFO 2026-10-29 11:45:55,660 services 862 135767297889984 [Queue] Message ID 1971 delivered successfully.
+INFO 2026-10-29 12:05:12,801 services 862 135767344709952 [Queue] Message enqueued: ID 1972 to 919050205943
+INFO 2026-10-29 12:05:14,309 services 862 135767297889984 [Queue] Message ID 1972 delivered successfully.
+INFO 2026-10-29 12:58:38,610 services 862 135767344709952 [Queue] Message enqueued: ID 1973 to 917777021735
+INFO 2026-10-29 12:58:39,982 services 862 135767297889984 [Queue] Message ID 1973 delivered successfully.
+INFO 2026-10-29 17:04:20,611 services 887 135767344709952 [Queue] Message enqueued: ID 1974 to 919416074441
+INFO 2026-10-29 17:04:22,194 services 887 135767297889984 [Queue] Message ID 1974 delivered successfully.
+INFO 2026-10-29 17:11:23,444 services 862 135767344709952 [Queue] Message enqueued: ID 1975 to 919518146411
+INFO 2026-10-29 17:11:24,796 services 862 135767297889984 [Queue] Message ID 1975 delivered successfully.
+INFO 2026-10-29 17:12:32,328 services 862 135767344709952 [Queue] Message enqueued: ID 1976 to 919518146411
+INFO 2026-10-29 17:12:33,044 services 862 135767297889984 [Queue] Message ID 1976 delivered successfully.
+INFO 2026-10-29 18:13:08,775 services 887 135767344709952 [Queue] Message enqueued: ID 1977 to 917497856946
+INFO 2026-10-29 18:13:10,180 services 887 135767297889984 [Queue] Message ID 1977 delivered successfully.
+INFO 2026-10-29 18:56:22,178 services 887 135767344709952 [Queue] Message enqueued: ID 1978 to 919896365042
+INFO 2026-10-29 18:56:23,778 services 887 135767297889984 [Queue] Message ID 1978 delivered successfully.
+INFO 2026-10-30 09:29:25,876 services 862 135767344709952 [Queue] Message enqueued: ID 1979 to 919354864180
+INFO 2026-10-30 09:29:27,750 services 862 135767297889984 [Queue] Message ID 1979 delivered successfully.
+INFO 2026-10-30 09:50:16,247 services 887 135767344709952 [Queue] Message enqueued: ID 1980 to 917419555310
+INFO 2026-10-30 09:50:17,945 services 887 135767297889984 [Queue] Message ID 1980 delivered successfully.
+INFO 2026-10-30 10:24:43,741 services 874 135767344709952 [Queue] Message enqueued: ID 1981 to 917056641815
+INFO 2026-10-30 10:24:45,701 services 874 135767297889984 [Queue] Message ID 1981 delivered successfully.
+INFO 2026-10-30 11:39:50,855 services 887 135767344709952 [Queue] Message enqueued: ID 1982 to 919416189912
+INFO 2026-10-30 11:39:52,892 services 887 135767297889984 [Queue] Message ID 1982 delivered successfully.
+INFO 2026-10-30 11:41:11,161 services 862 135767344709952 [Queue] Message enqueued: ID 1983 to 919416189912
+INFO 2026-10-30 11:41:12,118 services 862 135767297889984 [Queue] Message ID 1983 delivered successfully.
+INFO 2026-10-30 11:50:44,366 services 874 135767344709952 [Queue] Message enqueued: ID 1984 to 919812500189
+INFO 2026-10-30 11:50:46,174 services 874 135767297889984 [Queue] Message ID 1984 delivered successfully.
+INFO 2026-10-30 11:51:57,456 services 887 135767344709952 [Queue] Message enqueued: ID 1985 to 919812500189
+INFO 2026-10-30 11:51:58,175 services 887 135767297889984 [Queue] Message ID 1985 delivered successfully.
+INFO 2026-10-30 12:23:17,398 services 874 135767344709952 [Queue] Message enqueued: ID 1986 to 919992252820
+INFO 2026-10-30 12:23:18,914 services 874 135767297889984 [Queue] Message ID 1986 delivered successfully.
+INFO 2026-10-30 12:31:38,001 services 874 135767344709952 [Queue] Message enqueued: ID 1987 to 919992252820
+INFO 2026-10-30 12:31:39,435 services 874 135767297889984 [Queue] Message ID 1987 delivered successfully.
+INFO 2026-10-30 12:56:16,033 services 874 135767344709952 [Queue] Message enqueued: ID 1988 to 919992471256
+INFO 2026-10-30 12:56:17,504 services 874 135767297889984 [Queue] Message ID 1988 delivered successfully.
+INFO 2026-10-30 13:03:43,825 services 874 135767344709952 [Queue] Message enqueued: ID 1989 to 919992471256
+INFO 2026-10-30 13:03:45,735 services 874 135767297889984 [Queue] Message ID 1989 delivered successfully.
+INFO 2026-10-30 13:29:55,727 services 874 135767344709952 [Queue] Message enqueued: ID 1990 to 919813700056
+INFO 2026-10-30 13:29:57,492 services 874 135767297889984 [Queue] Message ID 1990 delivered successfully.
+INFO 2026-10-30 16:37:47,542 services 862 135767344709952 [Queue] Message enqueued: ID 1991 to 918168025586
+INFO 2026-10-30 16:37:49,552 services 862 135767297889984 [Queue] Message ID 1991 delivered successfully.
+INFO 2026-10-30 17:48:03,211 services 874 135767344709952 [Queue] Message enqueued: ID 1992 to 919354864180
+INFO 2026-10-30 17:48:04,730 services 874 135767297889984 [Queue] Message ID 1992 delivered successfully.
+INFO 2026-10-30 17:48:48,689 services 887 135767344709952 [Queue] Message enqueued: ID 1993 to 919354864180
+INFO 2026-10-30 17:48:49,637 services 887 135767297889984 [Queue] Message ID 1993 delivered successfully.
+INFO 2026-10-30 18:21:44,905 services 887 135767344709952 [Queue] Message enqueued: ID 1994 to 918950059554
+INFO 2026-10-30 18:21:46,444 services 887 135767297889984 [Queue] Message ID 1994 delivered successfully.
+INFO 2026-10-30 18:49:24,773 services 887 135767344709952 [Queue] Message enqueued: ID 1995 to 918950046442
+INFO 2026-10-30 18:49:26,579 services 887 135767297889984 [Queue] Message ID 1995 delivered successfully.
+INFO 2026-10-30 18:50:13,965 services 874 135767344709952 [Queue] Message enqueued: ID 1996 to 918950059554
+INFO 2026-10-30 18:50:15,563 services 874 135767297889984 [Queue] Message ID 1996 delivered successfully.
+INFO 2026-10-30 19:08:37,446 services 887 135767344709952 [Queue] Message enqueued: ID 1997 to 918527098298
+INFO 2026-10-30 19:08:39,178 services 887 135767297889984 [Queue] Message ID 1997 delivered successfully.
+INFO 2026-10-31 10:44:41,589 services 887 135767344709952 [Queue] Message enqueued: ID 1998 to 919050205943
+INFO 2026-10-31 10:44:43,233 services 887 135767297889984 [Queue] Message ID 1998 delivered successfully.
+INFO 2026-10-31 10:58:31,501 services 862 135767344709952 [Queue] Message enqueued: ID 1999 to 917876687219
+INFO 2026-10-31 10:58:33,323 services 862 135767297889984 [Queue] Message ID 1999 delivered successfully.
+INFO 2026-10-31 11:13:07,397 services 887 135767344709952 [Queue] Message enqueued: ID 2000 to 919050606250
+INFO 2026-10-31 11:13:09,074 services 887 135767297889984 [Queue] Message ID 2000 delivered successfully.
+INFO 2026-10-31 11:36:25,493 services 862 135767344709952 [Queue] Message enqueued: ID 2001 to 919416942810
+INFO 2026-10-31 11:36:27,221 services 862 135767297889984 [Queue] Message ID 2001 delivered successfully.
+INFO 2026-10-31 11:39:32,818 services 887 135767344709952 [Queue] Message enqueued: ID 2002 to 919416942810
+INFO 2026-10-31 11:39:33,727 services 887 135767297889984 [Queue] Message ID 2002 delivered successfully.
+INFO 2026-10-31 11:55:13,414 services 874 135767344709952 [Queue] Message enqueued: ID 2003 to 918708509372
+INFO 2026-10-31 11:55:15,091 services 874 135767297889984 [Queue] Message ID 2003 delivered successfully.
+INFO 2026-10-31 11:57:28,269 services 862 135767344709952 [Queue] Message enqueued: ID 2004 to 918708509372
+INFO 2026-10-31 11:57:28,973 services 862 135767297889984 [Queue] Message ID 2004 delivered successfully.
+INFO 2026-10-31 12:03:03,804 services 862 135767344709952 [Queue] Message enqueued: ID 2005 to 918708509372
+INFO 2026-10-31 12:03:05,622 services 862 135767297889984 [Queue] Message ID 2005 delivered successfully.
+INFO 2026-10-31 12:49:08,293 services 862 135767344709952 [Queue] Message enqueued: ID 2006 to 919729750209
+INFO 2026-10-31 12:49:09,984 services 862 135767297889984 [Queue] Message ID 2006 delivered successfully.
+INFO 2026-10-31 12:49:55,760 services 862 135767344709952 [Queue] Message enqueued: ID 2007 to 919729750209
+INFO 2026-10-31 12:49:56,496 services 862 135767297889984 [Queue] Message ID 2007 delivered successfully.
+INFO 2026-10-31 13:26:10,041 services 874 135767344709952 [Queue] Message enqueued: ID 2008 to 918950181158
+INFO 2026-10-31 13:26:11,731 services 874 135767297889984 [Queue] Message ID 2008 delivered successfully.
+INFO 2026-10-31 13:48:20,806 services 874 135767344709952 [Queue] Message enqueued: ID 2009 to 918950046442
+INFO 2026-10-31 13:48:22,232 services 874 135767297889984 [Queue] Message ID 2009 delivered successfully.
+INFO 2026-10-31 14:01:49,645 services 862 135767344709952 [Queue] Message enqueued: ID 2010 to 919466891026
+INFO 2026-10-31 14:01:51,306 services 862 135767297889984 [Queue] Message ID 2010 delivered successfully.
+INFO 2026-10-31 14:08:02,131 services 874 135767344709952 [Queue] Message enqueued: ID 2011 to 918527098298
+INFO 2026-10-31 14:08:03,693 services 874 135767297889984 [Queue] Message ID 2011 delivered successfully.
+INFO 2026-10-31 15:18:03,186 services 862 135767344709952 [Queue] Message enqueued: ID 2012 to 919996826000
+INFO 2026-10-31 15:18:04,702 services 862 135767297889984 [Queue] Message ID 2012 delivered successfully.
+INFO 2026-10-31 15:23:21,741 services 874 135767344709952 [Queue] Message enqueued: ID 2013 to 919466891026
+INFO 2026-10-31 15:23:23,258 services 874 135767297889984 [Queue] Message ID 2013 delivered successfully.
+INFO 2026-10-31 15:56:03,650 services 874 135767344709952 [Queue] Message enqueued: ID 2014 to 919813249674
+INFO 2026-10-31 15:56:05,319 services 874 135767297889984 [Queue] Message ID 2014 delivered successfully.
+INFO 2026-10-31 16:15:40,198 services 887 135767344709952 [Queue] Message enqueued: ID 2015 to 919416354422
+INFO 2026-10-31 16:15:42,032 services 887 135767297889984 [Queue] Message ID 2015 delivered successfully.
+INFO 2026-10-31 16:39:12,152 services 874 135767344709952 [Queue] Message enqueued: ID 2016 to 919518688701
+INFO 2026-10-31 16:39:13,918 services 874 135767297889984 [Queue] Message ID 2016 delivered successfully.
+INFO 2026-10-31 16:51:27,380 services 887 135767344709952 [Queue] Message enqueued: ID 2017 to 919896326757
+INFO 2026-10-31 16:51:28,866 services 887 135767297889984 [Queue] Message ID 2017 delivered successfully.
+INFO 2026-10-31 18:35:05,275 services 862 135767344709952 [Queue] Message enqueued: ID 2018 to 918529712407
+INFO 2026-10-31 18:35:06,930 services 862 135767297889984 [Queue] Message ID 2018 delivered successfully.
+INFO 2026-10-31 20:03:33,689 services 862 135767344709952 [Queue] Message enqueued: ID 2019 to 918053377121
+INFO 2026-10-31 20:03:35,595 services 862 135767297889984 [Queue] Message ID 2019 delivered successfully.
+INFO 2026-11-01 09:05:23,154 services 862 135767344709952 [Queue] Message enqueued: ID 2020 to 918901031091
+INFO 2026-11-01 09:05:25,037 services 862 135767297889984 [Queue] Message ID 2020 delivered successfully.
+INFO 2026-11-01 09:08:45,296 services 862 135767344709952 [Queue] Message enqueued: ID 2021 to 919812199992
+INFO 2026-11-01 09:08:46,884 services 862 135767297889984 [Queue] Message ID 2021 delivered successfully.
+INFO 2026-11-01 11:00:09,336 services 862 135767344709952 [Queue] Message enqueued: ID 2022 to 919992252820
+INFO 2026-11-01 11:00:11,202 services 862 135767297889984 [Queue] Message ID 2022 delivered successfully.
+INFO 2026-11-01 11:28:19,546 services 887 135767344709952 [Queue] Message enqueued: ID 2023 to 919671687800
+INFO 2026-11-01 11:28:21,416 services 887 135767297889984 [Queue] Message ID 2023 delivered successfully.
+INFO 2026-11-01 13:06:18,868 services 887 135767344709952 [Queue] Message enqueued: ID 2024 to 919992471256
+INFO 2026-11-01 13:06:20,663 services 887 135767297889984 [Queue] Message ID 2024 delivered successfully.
+INFO 2026-11-01 14:21:45,014 services 862 135767344709952 [Queue] Message enqueued: ID 2025 to 919518146411
+INFO 2026-11-01 14:21:46,427 services 862 135767297889984 [Queue] Message ID 2025 delivered successfully.
+INFO 2026-11-01 15:58:16,563 services 862 135767344709952 [Queue] Message enqueued: ID 2026 to 918901031091
+INFO 2026-11-01 15:58:18,307 services 862 135767297889984 [Queue] Message ID 2026 delivered successfully.
+INFO 2026-11-01 17:06:21,828 services 874 135767344709952 [Queue] Message enqueued: ID 2027 to 919813494815
+INFO 2026-11-01 17:06:23,814 services 874 135767297889984 [Queue] Message ID 2027 delivered successfully.
+INFO 2026-11-01 17:11:40,096 services 862 135767344709952 [Queue] Message enqueued: ID 2028 to 919416942810
+INFO 2026-11-01 17:11:41,822 services 862 135767297889984 [Queue] Message ID 2028 delivered successfully.
+INFO 2026-11-01 17:32:28,354 services 874 135767344709952 [Queue] Message enqueued: ID 2029 to 918168025586
+INFO 2026-11-01 17:32:29,931 services 874 135767297889984 [Queue] Message ID 2029 delivered successfully.
+INFO 2026-11-01 17:46:57,940 services 887 135767344709952 [Queue] Message enqueued: ID 2030 to 919518146411
+INFO 2026-11-01 17:46:59,682 services 887 135767297889984 [Queue] Message ID 2030 delivered successfully.
+INFO 2026-11-01 17:48:27,854 services 862 135767344709952 [Queue] Message enqueued: ID 2031 to 919518146411
+INFO 2026-11-01 17:48:28,648 services 862 135767297889984 [Queue] Message ID 2031 delivered successfully.
+INFO 2026-11-01 18:03:51,953 services 874 135767344709952 [Queue] Message enqueued: ID 2032 to 919466317441
+INFO 2026-11-01 18:03:52,148 services 862 135767344709952 [Queue] Message enqueued: ID 2033 to 919466317441
+INFO 2026-11-01 18:03:53,510 services 862 135767297889984 [Queue] Message ID 2033 delivered successfully.
+INFO 2026-11-01 18:03:53,525 services 874 135767297889984 [Queue] Message ID 2032 delivered successfully.
+INFO 2026-11-02 08:30:25,383 services 874 135767344709952 [Queue] Message enqueued: ID 2034 to 919354864180
+INFO 2026-11-02 08:30:27,385 services 874 135767297889984 [Queue] Message ID 2034 delivered successfully.
+INFO 2026-11-02 09:47:58,989 services 887 135767344709952 [Queue] Message enqueued: ID 2035 to 919050205943
+INFO 2026-11-02 09:48:00,904 services 887 135767297889984 [Queue] Message ID 2035 delivered successfully.
+INFO 2026-11-02 12:26:06,306 services 862 135767344709952 [Queue] Message enqueued: ID 2036 to 919671687800
+INFO 2026-11-02 12:26:08,350 services 862 135767297889984 [Queue] Message ID 2036 delivered successfully.
+INFO 2026-11-02 12:51:45,780 services 874 135767344709952 [Queue] Message enqueued: ID 2037 to 919813700056
+INFO 2026-11-02 12:51:47,405 services 874 135767297889984 [Queue] Message ID 2037 delivered successfully.
+INFO 2026-11-02 13:08:11,547 services 862 135767344709952 [Queue] Message enqueued: ID 2038 to 919813700056
+INFO 2026-11-02 13:08:13,962 services 862 135767297889984 [Queue] Message ID 2038 delivered successfully.
+INFO 2026-11-02 13:24:36,341 services 862 135767344709952 [Queue] Message enqueued: ID 2039 to 919813700056
+INFO 2026-11-02 13:24:37,843 services 862 135767297889984 [Queue] Message ID 2039 delivered successfully.
+INFO 2026-11-02 13:25:03,558 services 874 135767344709952 [Queue] Message enqueued: ID 2040 to 919813700056
+INFO 2026-11-02 13:25:04,520 services 874 135767297889984 [Queue] Message ID 2040 delivered successfully.
+INFO 2026-11-02 13:25:37,011 services 887 135767344709952 [Queue] Message enqueued: ID 2041 to 919813700056
+INFO 2026-11-02 13:25:37,964 services 887 135767297889984 [Queue] Message ID 2041 delivered successfully.
+INFO 2026-11-02 16:38:28,119 services 862 135767344709952 [Queue] Message enqueued: ID 2042 to 918708378509
+INFO 2026-11-02 16:38:30,083 services 862 135767297889984 [Queue] Message ID 2042 delivered successfully.
+INFO 2026-11-02 16:40:03,365 services 874 135767344709952 [Queue] Message enqueued: ID 2043 to 919050205943
+INFO 2026-11-02 16:40:04,841 services 874 135767297889984 [Queue] Message ID 2043 delivered successfully.
+INFO 2026-11-02 16:51:04,452 services 862 135767344709952 [Queue] Message enqueued: ID 2044 to 918221965824
+INFO 2026-11-02 16:51:05,854 services 862 135767297889984 [Queue] Message ID 2044 delivered successfully.
+INFO 2026-11-02 16:55:38,055 services 887 135767344709952 [Queue] Message enqueued: ID 2045 to 919416189912
+INFO 2026-11-02 16:55:39,403 services 887 135767297889984 [Queue] Message ID 2045 delivered successfully.
+INFO 2026-11-02 17:14:26,391 services 874 135767344709952 [Queue] Message enqueued: ID 2046 to 918307266904
+INFO 2026-11-02 17:14:28,328 services 874 135767297889984 [Queue] Message ID 2046 delivered successfully.
+INFO 2026-11-02 17:49:09,829 services 887 135767344709952 [Queue] Message enqueued: ID 2047 to 919813748195
+INFO 2026-11-02 17:49:11,564 services 887 135767297889984 [Queue] Message ID 2047 delivered successfully.
+INFO 2026-11-02 18:09:20,603 services 862 135767344709952 [Queue] Message enqueued: ID 2048 to 919518654855
+WARNING 2026-11-02 18:09:20,851 services 862 135767297889984 [Queue] Message ID 2048 delivery failed: Gateway returned error code 400: {"error":"Number not on WhatsApp"}
+INFO 2026-11-02 18:10:28,622 services 874 135767344709952 [Queue] Message enqueued: ID 2049 to 919034492526
+INFO 2026-11-02 18:10:30,359 services 874 135767297889984 [Queue] Message ID 2049 delivered successfully.
+INFO 2026-11-02 18:43:29,914 services 887 135767344709952 [Queue] Message enqueued: ID 2050 to 917497856946
+INFO 2026-11-02 18:43:31,770 services 887 135767297889984 [Queue] Message ID 2050 delivered successfully.
+INFO 2026-11-02 18:45:19,977 services 874 135767344709952 [Queue] Message enqueued: ID 2051 to 918685817616
+INFO 2026-11-02 18:45:21,532 services 874 135767297889984 [Queue] Message ID 2051 delivered successfully.
+INFO 2026-11-02 18:46:13,751 services 887 135767344709952 [Queue] Message enqueued: ID 2052 to 919034492526
+INFO 2026-11-02 18:46:14,993 services 887 135767297889984 [Queue] Message ID 2052 delivered successfully.
+INFO 2026-11-02 18:47:53,102 services 862 135767344709952 [Queue] Message enqueued: ID 2053 to 919034492526
+INFO 2026-11-02 18:47:53,935 services 862 135767297889984 [Queue] Message ID 2053 delivered successfully.
+INFO 2026-11-02 18:49:55,764 services 887 135767344709952 [Queue] Message enqueued: ID 2054 to 917497856946
+INFO 2026-11-02 18:49:57,506 services 887 135767297889984 [Queue] Message ID 2054 delivered successfully.
+INFO 2026-11-02 18:55:49,117 services 887 135767344709952 [Queue] Message enqueued: ID 2055 to 917206305233
+INFO 2026-11-02 18:55:50,858 services 887 135767297889984 [Queue] Message ID 2055 delivered successfully.
+INFO 2026-11-02 18:57:14,155 services 862 135767344709952 [Queue] Message enqueued: ID 2056 to 917206305233
+INFO 2026-11-02 18:57:14,932 services 862 135767297889984 [Queue] Message ID 2056 delivered successfully.
+INFO 2026-11-02 18:59:54,331 services 862 135767344709952 [Queue] Message enqueued: ID 2057 to 918950218921
+INFO 2026-11-02 18:59:55,666 services 862 135767297889984 [Queue] Message ID 2057 delivered successfully.
+INFO 2026-11-03 08:45:44,577 services 874 135767344709952 [Queue] Message enqueued: ID 2058 to 918685817616
+INFO 2026-11-03 08:45:46,338 services 874 135767297889984 [Queue] Message ID 2058 delivered successfully.
+INFO 2026-11-03 08:49:47,872 services 887 135767344709952 [Queue] Message enqueued: ID 2059 to 919050205943
+INFO 2026-11-03 08:49:49,378 services 887 135767297889984 [Queue] Message ID 2059 delivered successfully.
+INFO 2026-11-03 09:57:14,574 services 874 135767344709952 [Queue] Message enqueued: ID 2060 to 919518146411
+INFO 2026-11-03 09:57:16,805 services 874 135767297889984 [Queue] Message ID 2060 delivered successfully.
+INFO 2026-11-03 09:58:13,848 services 887 135767344709952 [Queue] Message enqueued: ID 2061 to 919518146411
+INFO 2026-11-03 09:58:15,114 services 887 135767297889984 [Queue] Message ID 2061 delivered successfully.
+INFO 2026-11-03 10:15:46,681 services 874 135767344709952 [Queue] Message enqueued: ID 2062 to 918307266904
+INFO 2026-11-03 10:15:48,249 services 874 135767297889984 [Queue] Message ID 2062 delivered successfully.
+INFO 2026-11-03 10:24:20,857 services 874 135767344709952 [Queue] Message enqueued: ID 2063 to 918685817616
+INFO 2026-11-03 10:24:22,593 services 874 135767297889984 [Queue] Message ID 2063 delivered successfully.
+INFO 2026-11-03 10:34:02,172 services 887 135767344709952 [Queue] Message enqueued: ID 2064 to 919518146411
+INFO 2026-11-03 10:34:04,033 services 887 135767297889984 [Queue] Message ID 2064 delivered successfully.
+INFO 2026-11-03 10:46:47,427 services 887 135767344709952 [Queue] Message enqueued: ID 2065 to 919812864473
+INFO 2026-11-03 10:46:49,249 services 887 135767297889984 [Queue] Message ID 2065 delivered successfully.
+INFO 2026-11-03 10:48:32,391 services 874 135767344709952 [Queue] Message enqueued: ID 2066 to 919812864473
+INFO 2026-11-03 10:48:33,641 services 874 135767297889984 [Queue] Message ID 2066 delivered successfully.
+INFO 2026-11-03 11:04:43,746 services 887 135767344709952 [Queue] Message enqueued: ID 2067 to 918685817616
+INFO 2026-11-03 11:04:45,494 services 887 135767297889984 [Queue] Message ID 2067 delivered successfully.
+INFO 2026-11-03 11:37:17,939 services 874 135767344709952 [Queue] Message enqueued: ID 2068 to 919215001517
+INFO 2026-11-03 11:37:19,584 services 874 135767297889984 [Queue] Message ID 2068 delivered successfully.
+INFO 2026-11-03 11:38:50,992 services 874 135767344709952 [Queue] Message enqueued: ID 2069 to 919518146411
+INFO 2026-11-03 11:38:52,267 services 874 135767297889984 [Queue] Message ID 2069 delivered successfully.
+INFO 2026-11-03 11:52:16,064 services 862 135767344709952 [Queue] Message enqueued: ID 2070 to 919215001517
+INFO 2026-11-03 11:52:17,800 services 862 135767297889984 [Queue] Message ID 2070 delivered successfully.
+INFO 2026-11-03 12:22:34,864 services 874 135767344709952 [Queue] Message enqueued: ID 2071 to 919813700056
+INFO 2026-11-03 12:22:36,527 services 874 135767297889984 [Queue] Message ID 2071 delivered successfully.
+INFO 2026-11-03 12:23:22,517 services 887 135767344709952 [Queue] Message enqueued: ID 2072 to 919315569919
+INFO 2026-11-03 12:23:23,842 services 887 135767297889984 [Queue] Message ID 2072 delivered successfully.
+INFO 2026-11-03 12:37:21,058 services 862 135767344709952 [Queue] Message enqueued: ID 2073 to 919050205943
+INFO 2026-11-03 12:37:22,680 services 862 135767297889984 [Queue] Message ID 2073 delivered successfully.
+INFO 2026-11-03 13:16:26,483 services 887 135767344709952 [Queue] Message enqueued: ID 2074 to 919215001517
+INFO 2026-11-03 13:16:28,253 services 887 135767297889984 [Queue] Message ID 2074 delivered successfully.
+INFO 2026-11-03 15:57:41,710 services 874 135767344709952 [Queue] Message enqueued: ID 2075 to 919215001517
+INFO 2026-11-03 15:57:43,655 services 874 135767297889984 [Queue] Message ID 2075 delivered successfully.
+INFO 2026-11-03 16:09:41,329 services 874 135767344709952 [Queue] Message enqueued: ID 2076 to 919050550936
+INFO 2026-11-03 16:09:43,049 services 874 135767297889984 [Queue] Message ID 2076 delivered successfully.
+INFO 2026-11-03 16:22:30,954 services 862 135767344709952 [Queue] Message enqueued: ID 2077 to 918295110043
+INFO 2026-11-03 16:22:33,034 services 862 135767297889984 [Queue] Message ID 2077 delivered successfully.
+INFO 2026-11-03 16:24:26,144 services 887 135767344709952 [Queue] Message enqueued: ID 2078 to 919050550936
+INFO 2026-11-03 16:24:27,699 services 887 135767297889984 [Queue] Message ID 2078 delivered successfully.
+INFO 2026-11-03 17:11:59,603 services 887 135767344709952 [Queue] Message enqueued: ID 2079 to 919416942810
+INFO 2026-11-03 17:12:01,505 services 887 135767297889984 [Queue] Message ID 2079 delivered successfully.
+INFO 2026-11-03 17:12:49,171 services 887 135767344709952 [Queue] Message enqueued: ID 2080 to 918295548220
+INFO 2026-11-03 17:12:50,707 services 887 135767297889984 [Queue] Message ID 2080 delivered successfully.
+INFO 2026-11-03 17:13:44,717 services 887 135767344709952 [Queue] Message enqueued: ID 2081 to 919416942810
+INFO 2026-11-03 17:13:45,739 services 887 135767297889984 [Queue] Message ID 2081 delivered successfully.
+INFO 2026-11-03 18:34:57,648 services 887 135767344709952 [Queue] Message enqueued: ID 2082 to 919813748195
+INFO 2026-11-03 18:34:59,529 services 887 135767297889984 [Queue] Message ID 2082 delivered successfully.
+INFO 2026-11-03 19:01:35,171 services 862 135767344709952 [Queue] Message enqueued: ID 2083 to 919813748195
+INFO 2026-11-03 19:01:37,098 services 862 135767297889984 [Queue] Message ID 2083 delivered successfully.
+INFO 2026-11-04 08:54:24,824 services 874 135767344709952 [Queue] Message enqueued: ID 2084 to 919518146411
+INFO 2026-11-04 08:54:26,566 services 874 135767297889984 [Queue] Message ID 2084 delivered successfully.
+INFO 2026-11-04 09:22:35,445 services 874 135767344709952 [Queue] Message enqueued: ID 2085 to 918168741217
+INFO 2026-11-04 09:22:37,194 services 874 135767297889984 [Queue] Message ID 2085 delivered successfully.
+INFO 2026-11-04 10:17:09,790 services 862 135767344709952 [Queue] Message enqueued: ID 2086 to 919215001517
+INFO 2026-11-04 10:17:11,517 services 862 135767297889984 [Queue] Message ID 2086 delivered successfully.
+INFO 2026-11-04 10:18:19,196 services 874 135767344709952 [Queue] Message enqueued: ID 2087 to 918570062656
+INFO 2026-11-04 10:18:20,588 services 874 135767297889984 [Queue] Message ID 2087 delivered successfully.
+INFO 2026-11-04 11:41:07,690 services 887 135767344709952 [Queue] Message enqueued: ID 2088 to 919254797617
+INFO 2026-11-04 11:41:09,850 services 887 135767297889984 [Queue] Message ID 2088 delivered successfully.
+INFO 2026-11-04 12:19:18,712 services 874 135767344709952 [Queue] Message enqueued: ID 2089 to 919466304080
+INFO 2026-11-04 12:19:20,305 services 874 135767297889984 [Queue] Message ID 2089 delivered successfully.
+INFO 2026-11-04 12:24:22,043 services 887 135767344709952 [Queue] Message enqueued: ID 2090 to 918708378509
+INFO 2026-11-04 12:24:23,792 services 887 135767297889984 [Queue] Message ID 2090 delivered successfully.
+INFO 2026-11-04 12:32:40,912 services 887 135767344709952 [Queue] Message enqueued: ID 2091 to 919466304080
+INFO 2026-11-04 12:32:42,566 services 887 135767297889984 [Queue] Message ID 2091 delivered successfully.
+INFO 2026-11-04 12:33:23,992 services 874 135767344709952 [Queue] Message enqueued: ID 2092 to 919466304080
+INFO 2026-11-04 12:33:25,113 services 874 135767297889984 [Queue] Message ID 2092 delivered successfully.
+INFO 2026-11-04 12:42:04,948 services 887 135767344709952 [Queue] Message enqueued: ID 2093 to 917497856946
+INFO 2026-11-04 12:42:06,810 services 887 135767297889984 [Queue] Message ID 2093 delivered successfully.
+INFO 2026-11-04 13:52:20,751 services 874 135767344709952 [Queue] Message enqueued: ID 2094 to 919813700056
+INFO 2026-11-04 13:52:22,493 services 874 135767297889984 [Queue] Message ID 2094 delivered successfully.
+INFO 2026-11-04 14:24:00,276 services 862 135767344709952 [Queue] Message enqueued: ID 2095 to 917876687219
+INFO 2026-11-04 14:24:02,015 services 862 135767297889984 [Queue] Message ID 2095 delivered successfully.
+INFO 2026-11-04 15:00:21,630 services 862 135767344709952 [Queue] Message enqueued: ID 2096 to 918570062656
+INFO 2026-11-04 15:00:23,322 services 862 135767297889984 [Queue] Message ID 2096 delivered successfully.
+INFO 2026-11-04 15:01:07,801 services 862 135767344709952 [Queue] Message enqueued: ID 2097 to 918570062656
+INFO 2026-11-04 15:01:08,574 services 862 135767297889984 [Queue] Message ID 2097 delivered successfully.
+INFO 2026-11-04 15:21:25,307 services 862 135767344709952 [Queue] Message enqueued: ID 2098 to 919813700056
+INFO 2026-11-04 15:21:26,927 services 862 135767297889984 [Queue] Message ID 2098 delivered successfully.
+INFO 2026-11-04 15:39:39,896 services 887 135767344709952 [Queue] Message enqueued: ID 2099 to 919215305494
+INFO 2026-11-04 15:39:41,768 services 887 135767297889984 [Queue] Message ID 2099 delivered successfully.
+INFO 2026-11-04 15:53:32,409 services 874 135767344709952 [Queue] Message enqueued: ID 2100 to 919215305494
+INFO 2026-11-04 15:53:34,101 services 874 135767297889984 [Queue] Message ID 2100 delivered successfully.
+INFO 2026-11-04 16:06:53,649 services 862 135767344709952 [Queue] Message enqueued: ID 2101 to 919215305494
+INFO 2026-11-04 16:06:55,280 services 862 135767297889984 [Queue] Message ID 2101 delivered successfully.
+INFO 2026-11-04 17:20:29,374 services 874 135767344709952 [Queue] Message enqueued: ID 2102 to 919050205943
+INFO 2026-11-04 17:20:30,761 services 874 135767297889984 [Queue] Message ID 2102 delivered successfully.
+INFO 2026-11-04 17:48:08,766 services 887 135767344709952 [Queue] Message enqueued: ID 2103 to 919518688701
+INFO 2026-11-04 17:48:10,390 services 887 135767297889984 [Queue] Message ID 2103 delivered successfully.
+INFO 2026-11-04 17:51:23,067 services 887 135767344709952 [Queue] Message enqueued: ID 2104 to 919518688701
+INFO 2026-11-04 17:51:23,533 services 874 135767344709952 [Queue] Message enqueued: ID 2105 to 919518688701
+INFO 2026-11-04 17:51:23,917 services 887 135767297889984 [Queue] Message ID 2104 delivered successfully.
+INFO 2026-11-04 17:51:24,488 services 874 135767297889984 [Queue] Message ID 2105 delivered successfully.
+INFO 2026-11-04 17:52:03,249 services 862 135767344709952 [Queue] Message enqueued: ID 2106 to 919813195725
+INFO 2026-11-04 17:52:04,886 services 862 135767297889984 [Queue] Message ID 2106 delivered successfully.
+INFO 2026-11-04 17:53:04,665 services 862 135767344709952 [Queue] Message enqueued: ID 2107 to 919813700056
+INFO 2026-11-04 17:53:06,424 services 862 135767297889984 [Queue] Message ID 2107 delivered successfully.
+INFO 2026-11-04 18:48:04,868 services 862 135767344709952 [Queue] Message enqueued: ID 2108 to 919518688701
+INFO 2026-11-04 18:48:06,544 services 862 135767297889984 [Queue] Message ID 2108 delivered successfully.
+INFO 2026-11-04 18:49:19,200 services 862 135767344709952 [Queue] Message enqueued: ID 2109 to 919518688701
+INFO 2026-11-04 18:49:20,058 services 862 135767297889984 [Queue] Message ID 2109 delivered successfully.
+INFO 2026-11-05 09:54:20,450 services 862 135767344709952 [Queue] Message enqueued: ID 2110 to 917419674396
+INFO 2026-11-05 09:54:22,032 services 862 135767297889984 [Queue] Message ID 2110 delivered successfully.
+INFO 2026-11-05 10:08:28,826 services 874 135767344709952 [Queue] Message enqueued: ID 2111 to 919215001517
+INFO 2026-11-05 10:08:30,632 services 874 135767297889984 [Queue] Message ID 2111 delivered successfully.
+INFO 2026-11-05 11:32:50,382 services 874 135767344709952 [Queue] Message enqueued: ID 2112 to 919813700056
+INFO 2026-11-05 11:32:51,843 services 874 135767297889984 [Queue] Message ID 2112 delivered successfully.
+INFO 2026-11-05 12:09:44,313 services 887 135767344709952 [Queue] Message enqueued: ID 2113 to 919813700056
+INFO 2026-11-05 12:09:45,822 services 887 135767297889984 [Queue] Message ID 2113 delivered successfully.
+INFO 2026-11-05 12:27:28,884 services 862 135767344709952 [Queue] Message enqueued: ID 2114 to 919729750209
+INFO 2026-11-05 12:27:30,490 services 862 135767297889984 [Queue] Message ID 2114 delivered successfully.
+INFO 2026-11-05 12:27:50,262 services 862 135767344709952 [Queue] Message enqueued: ID 2115 to 919729750209
+INFO 2026-11-05 12:27:50,909 services 862 135767297889984 [Queue] Message ID 2115 delivered successfully.
+INFO 2026-11-05 13:04:21,055 services 874 135767344709952 [Queue] Message enqueued: ID 2116 to 916280436329
+INFO 2026-11-05 13:04:22,794 services 874 135767297889984 [Queue] Message ID 2116 delivered successfully.
+INFO 2026-11-05 13:19:41,743 services 862 135767344709952 [Queue] Message enqueued: ID 2117 to 919671095313
+INFO 2026-11-05 13:19:43,402 services 862 135767297889984 [Queue] Message ID 2117 delivered successfully.
+INFO 2026-11-05 14:24:47,565 services 862 135767344709952 [Queue] Message enqueued: ID 2118 to 919813700056
+INFO 2026-11-05 14:24:49,174 services 862 135767297889984 [Queue] Message ID 2118 delivered successfully.
+INFO 2026-11-05 15:16:14,163 services 887 135767344709952 [Queue] Message enqueued: ID 2119 to 919215001517
+INFO 2026-11-05 15:16:16,035 services 887 135767297889984 [Queue] Message ID 2119 delivered successfully.
+INFO 2026-11-05 16:09:03,275 services 887 135767344709952 [Queue] Message enqueued: ID 2120 to 918570062656
+INFO 2026-11-05 16:09:05,148 services 887 135767297889984 [Queue] Message ID 2120 delivered successfully.
+INFO 2026-11-05 16:19:59,849 services 874 135767344709952 [Queue] Message enqueued: ID 2121 to 919671095313
+INFO 2026-11-05 16:20:01,625 services 874 135767297889984 [Queue] Message ID 2121 delivered successfully.
+INFO 2026-11-05 17:01:22,068 services 874 135767344709952 [Queue] Message enqueued: ID 2122 to 918743081000
+INFO 2026-11-05 17:01:23,452 services 874 135767297889984 [Queue] Message ID 2122 delivered successfully.
+INFO 2026-11-05 17:03:15,795 services 887 135767344709952 [Queue] Message enqueued: ID 2123 to 918743081000
+INFO 2026-11-05 17:03:16,364 services 887 135767297889984 [Queue] Message ID 2123 delivered successfully.
+INFO 2026-11-05 17:04:52,435 services 887 135767344709952 [Queue] Message enqueued: ID 2124 to 918743081000
+INFO 2026-11-05 17:04:52,977 services 887 135767297889984 [Queue] Message ID 2124 delivered successfully.
+INFO 2026-11-05 17:25:54,557 services 887 135767344709952 [Queue] Message enqueued: ID 2125 to 919813700056
+INFO 2026-11-05 17:25:56,221 services 887 135767297889984 [Queue] Message ID 2125 delivered successfully.
+INFO 2026-11-05 17:40:07,491 services 874 135767344709952 [Queue] Message enqueued: ID 2126 to 917419555310
+INFO 2026-11-05 17:40:09,187 services 874 135767297889984 [Queue] Message ID 2126 delivered successfully.
+INFO 2026-11-05 17:48:40,648 services 887 135767344709952 [Queue] Message enqueued: ID 2127 to 919050550936
+INFO 2026-11-05 17:48:42,130 services 887 135767297889984 [Queue] Message ID 2127 delivered successfully.
+INFO 2026-11-05 17:49:19,572 services 862 135767344709952 [Queue] Message enqueued: ID 2128 to 919050550936
+INFO 2026-11-05 17:49:20,506 services 862 135767297889984 [Queue] Message ID 2128 delivered successfully.
+INFO 2026-11-05 17:54:43,392 services 862 135767344709952 [Queue] Message enqueued: ID 2129 to 919050550936
+INFO 2026-11-05 17:54:45,197 services 862 135767297889984 [Queue] Message ID 2129 delivered successfully.
+INFO 2026-11-05 17:55:50,205 services 862 135767344709952 [Queue] Message enqueued: ID 2130 to 917015777056
+INFO 2026-11-05 17:55:51,441 services 862 135767297889984 [Queue] Message ID 2130 delivered successfully.
+INFO 2026-11-05 18:00:35,717 services 887 135767344709952 [Queue] Message enqueued: ID 2131 to 917015777056
+INFO 2026-11-05 18:00:37,420 services 887 135767297889984 [Queue] Message ID 2131 delivered successfully.
+INFO 2026-11-05 18:57:47,721 services 874 135767344709952 [Queue] Message enqueued: ID 2132 to 917419555310
+INFO 2026-11-05 18:57:49,119 services 874 135767297889984 [Queue] Message ID 2132 delivered successfully.
+INFO 2026-11-06 08:35:34,758 services 862 135767344709952 [Queue] Message enqueued: ID 2133 to 918950218921
+INFO 2026-11-06 08:35:36,575 services 862 135767297889984 [Queue] Message ID 2133 delivered successfully.
+INFO 2026-11-06 08:37:07,980 services 874 135767344709952 [Queue] Message enqueued: ID 2134 to 919050205943
+INFO 2026-11-06 08:37:09,507 services 874 135767297889984 [Queue] Message ID 2134 delivered successfully.
+INFO 2026-11-06 08:37:49,337 services 862 135767344709952 [Queue] Message enqueued: ID 2135 to 919354864180
+INFO 2026-11-06 08:37:50,817 services 862 135767297889984 [Queue] Message ID 2135 delivered successfully.
+INFO 2026-11-06 09:00:28,575 services 874 135767344709952 [Queue] Message enqueued: ID 2136 to 919354864180
+INFO 2026-11-06 09:00:30,312 services 874 135767297889984 [Queue] Message ID 2136 delivered successfully.
+INFO 2026-11-06 09:24:31,547 services 874 135767344709952 [Queue] Message enqueued: ID 2137 to 919050205943
+INFO 2026-11-06 09:24:33,317 services 874 135767297889984 [Queue] Message ID 2137 delivered successfully.
+INFO 2026-11-06 09:30:27,766 services 862 135767344709952 [Queue] Message enqueued: ID 2138 to 918527098298
+INFO 2026-11-06 09:30:29,213 services 862 135767297889984 [Queue] Message ID 2138 delivered successfully.
+INFO 2026-11-06 10:41:43,928 services 862 135767344709952 [Queue] Message enqueued: ID 2139 to 919416189912
+INFO 2026-11-06 10:41:45,739 services 862 135767297889984 [Queue] Message ID 2139 delivered successfully.
+INFO 2026-11-06 10:57:16,032 services 874 135767344709952 [Queue] Message enqueued: ID 2140 to 919416088509
+WARNING 2026-11-06 10:57:16,287 services 874 135767297889984 [Queue] Message ID 2140 delivery failed: Gateway returned error code 400: {"error":"Number not on WhatsApp"}
+INFO 2026-11-06 11:43:56,651 services 874 135767344709952 [Queue] Message enqueued: ID 2141 to 917419674396
+INFO 2026-11-06 11:43:58,196 services 874 135767297889984 [Queue] Message ID 2141 delivered successfully.
+INFO 2026-11-06 12:07:58,347 services 862 135767344709952 [Queue] Message enqueued: ID 2142 to 918708378509
+INFO 2026-11-06 12:08:00,135 services 862 135767297889984 [Queue] Message ID 2142 delivered successfully.
+INFO 2026-11-06 12:12:34,762 services 862 135767344709952 [Queue] Message enqueued: ID 2143 to 919416088509
+WARNING 2026-11-06 12:12:34,914 services 862 135767297889984 [Queue] Message ID 2143 delivery failed: Gateway returned error code 400: {"error":"Number not on WhatsApp"}
+INFO 2026-11-06 12:27:26,124 services 887 135767344709952 [Queue] Message enqueued: ID 2144 to 917056641815
+INFO 2026-11-06 12:27:27,558 services 887 135767297889984 [Queue] Message ID 2144 delivered successfully.
+INFO 2026-11-06 14:34:41,308 services 887 135767344709952 [Queue] Message enqueued: ID 2145 to 918053377121
+INFO 2026-11-06 14:34:42,757 services 887 135767297889984 [Queue] Message ID 2145 delivered successfully.
+INFO 2026-11-06 14:58:31,604 services 887 135767344709952 [Queue] Message enqueued: ID 2146 to 919050550936
+INFO 2026-11-06 14:58:33,311 services 887 135767297889984 [Queue] Message ID 2146 delivered successfully.
+INFO 2026-11-06 14:59:25,450 services 887 135767344709952 [Queue] Message enqueued: ID 2147 to 919050205943
+INFO 2026-11-06 14:59:27,141 services 887 135767297889984 [Queue] Message ID 2147 delivered successfully.
+INFO 2026-11-06 15:20:03,884 services 874 135767344709952 [Queue] Message enqueued: ID 2148 to 918506094001
+INFO 2026-11-06 15:20:05,518 services 874 135767297889984 [Queue] Message ID 2148 delivered successfully.
+INFO 2026-11-06 16:04:55,229 services 862 135767344709952 [Queue] Message enqueued: ID 2149 to 919050205943
+INFO 2026-11-06 16:04:56,670 services 862 135767297889984 [Queue] Message ID 2149 delivered successfully.
+INFO 2026-11-06 16:18:35,397 services 874 135767344709952 [Queue] Message enqueued: ID 2150 to 919466891026
+INFO 2026-11-06 16:18:36,825 services 874 135767297889984 [Queue] Message ID 2150 delivered successfully.
+INFO 2026-11-06 17:38:55,835 services 887 135767344709952 [Queue] Message enqueued: ID 2151 to 919215001517
+INFO 2026-11-06 17:38:57,157 services 887 135767297889984 [Queue] Message ID 2151 delivered successfully.
+INFO 2026-11-06 17:56:02,844 services 862 135767344709952 [Queue] Message enqueued: ID 2152 to 919050606304
+INFO 2026-11-06 17:56:04,284 services 862 135767297889984 [Queue] Message ID 2152 delivered successfully.
+INFO 2026-11-06 17:56:31,083 services 874 135767344709952 [Queue] Message enqueued: ID 2153 to 919050606304
+INFO 2026-11-06 17:56:31,763 services 874 135767297889984 [Queue] Message ID 2153 delivered successfully.
+INFO 2026-11-06 17:56:55,565 services 874 135767344709952 [Queue] Message enqueued: ID 2154 to 919050606304
+INFO 2026-11-06 17:56:56,273 services 874 135767297889984 [Queue] Message ID 2154 delivered successfully.
+INFO 2026-11-07 11:33:49,792 services 887 135767344709952 [Queue] Message enqueued: ID 2155 to 919050550936
+INFO 2026-11-07 11:33:51,375 services 887 135767297889984 [Queue] Message ID 2155 delivered successfully.
+INFO 2026-11-07 11:40:59,530 services 887 135767344709952 [Queue] Message enqueued: ID 2156 to 919466012400
+INFO 2026-11-07 11:41:01,137 services 887 135767297889984 [Queue] Message ID 2156 delivered successfully.
+INFO 2026-11-07 12:44:18,733 services 862 135767344709952 [Queue] Message enqueued: ID 2157 to 918053377121
+INFO 2026-11-07 12:44:20,031 services 862 135767297889984 [Queue] Message ID 2157 delivered successfully.
+INFO 2026-11-07 12:46:32,051 services 862 135767344709952 [Queue] Message enqueued: ID 2158 to 917876687219
+INFO 2026-11-07 12:46:33,206 services 862 135767297889984 [Queue] Message ID 2158 delivered successfully.
+INFO 2026-11-07 12:58:39,174 services 862 135767344709952 [Queue] Message enqueued: ID 2159 to 919416354422
+INFO 2026-11-07 12:58:40,533 services 862 135767297889984 [Queue] Message ID 2159 delivered successfully.
+INFO 2026-11-07 13:02:41,211 services 862 135767344709952 [Queue] Message enqueued: ID 2160 to 917876687219
+INFO 2026-11-07 13:02:42,362 services 862 135767297889984 [Queue] Message ID 2160 delivered successfully.
+INFO 2026-11-07 15:12:35,154 services 874 135767344709952 [Queue] Message enqueued: ID 2161 to 919518146411
+INFO 2026-11-07 15:12:36,732 services 874 135767297889984 [Queue] Message ID 2161 delivered successfully.
+INFO 2026-11-07 15:31:00,879 services 862 135767344709952 [Queue] Message enqueued: ID 2162 to 919416354422
+INFO 2026-11-07 15:31:02,376 services 862 135767297889984 [Queue] Message ID 2162 delivered successfully.
+INFO 2026-11-07 15:38:40,689 services 862 135767344709952 [Queue] Message enqueued: ID 2163 to 919416354422
+INFO 2026-11-07 15:38:42,003 services 862 135767297889984 [Queue] Message ID 2163 delivered successfully.
+INFO 2026-11-07 16:00:51,750 services 887 135767344709952 [Queue] Message enqueued: ID 2164 to 919467136536
+INFO 2026-11-07 16:00:53,315 services 887 135767297889984 [Queue] Message ID 2164 delivered successfully.
+INFO 2026-11-07 17:15:24,105 services 887 135767344709952 [Queue] Message enqueued: ID 2165 to 919466304080
+INFO 2026-11-07 17:15:25,599 services 887 135767297889984 [Queue] Message ID 2165 delivered successfully.
+INFO 2026-11-08 10:56:39,273 services 862 135767344709952 [Queue] Message enqueued: ID 2166 to 918529712407
+INFO 2026-11-08 10:56:40,769 services 862 135767297889984 [Queue] Message ID 2166 delivered successfully.
+INFO 2026-11-08 11:46:18,380 services 862 135767344709952 [Queue] Message enqueued: ID 2167 to 919729134439
+INFO 2026-11-08 11:46:18,683 services 887 135767344709952 [Queue] Message enqueued: ID 2168 to 919729134439
+INFO 2026-11-08 11:46:19,791 services 862 135767297889984 [Queue] Message ID 2167 delivered successfully.
+INFO 2026-11-08 11:46:19,817 services 887 135767297889984 [Queue] Message ID 2168 delivered successfully.
+INFO 2026-11-08 15:37:28,570 services 862 135767344709952 [Queue] Message enqueued: ID 2169 to 919992396783
+INFO 2026-11-08 15:37:30,297 services 862 135767297889984 [Queue] Message ID 2169 delivered successfully.
+INFO 2026-11-08 15:42:34,293 services 862 135767344709952 [Queue] Message enqueued: ID 2170 to 919992396783
+INFO 2026-11-08 15:42:35,560 services 862 135767297889984 [Queue] Message ID 2170 delivered successfully.
+INFO 2026-11-09 13:41:39,239 services 862 135767344709952 [Queue] Message enqueued: ID 2171 to 919416238726
+INFO 2026-11-09 13:41:40,836 services 862 135767297889984 [Queue] Message ID 2171 delivered successfully.
+INFO 2026-11-10 10:29:08,995 services 887 135767344709952 [Queue] Message enqueued: ID 2172 to 918708321506
+INFO 2026-11-10 10:29:10,679 services 887 135767297889984 [Queue] Message ID 2172 delivered successfully.
+INFO 2026-11-10 10:40:14,828 services 862 135767344709952 [Queue] Message enqueued: ID 2173 to 918708321506
+INFO 2026-11-10 10:40:16,409 services 862 135767297889984 [Queue] Message ID 2173 delivered successfully.
+INFO 2026-11-10 11:00:14,598 services 887 135767344709952 [Queue] Message enqueued: ID 2174 to 918708321506
+INFO 2026-11-10 11:00:16,012 services 887 135767297889984 [Queue] Message ID 2174 delivered successfully.
+INFO 2026-11-10 12:44:03,418 services 887 135767344709952 [Queue] Message enqueued: ID 2175 to 919406218767
+INFO 2026-11-10 12:44:04,724 services 887 135767297889984 [Queue] Message ID 2175 delivered successfully.
+INFO 2026-11-10 13:03:39,877 services 887 135767344709952 [Queue] Message enqueued: ID 2176 to 918901031091
+INFO 2026-11-10 13:03:41,352 services 887 135767297889984 [Queue] Message ID 2176 delivered successfully.
+INFO 2026-11-10 17:46:15,746 services 874 135767344709952 [Queue] Message enqueued: ID 2177 to 918901031091
+INFO 2026-11-10 17:46:17,219 services 874 135767297889984 [Queue] Message ID 2177 delivered successfully.
+INFO 2026-11-10 18:52:18,411 services 874 135767344709952 [Queue] Message enqueued: ID 2178 to 918570997896
+INFO 2026-11-10 18:52:19,945 services 874 135767297889984 [Queue] Message ID 2178 delivered successfully.
+INFO 2026-11-11 09:43:13,853 services 887 135767344709952 [Queue] Message enqueued: ID 2179 to 919416086680
+INFO 2026-11-11 09:43:15,809 services 887 135767297889984 [Queue] Message ID 2179 delivered successfully.
+INFO 2026-11-11 10:40:33,163 services 862 135767344709952 [Queue] Message enqueued: ID 2180 to 917056170550
+INFO 2026-11-11 10:40:34,858 services 862 135767297889984 [Queue] Message ID 2180 delivered successfully.
+INFO 2026-11-11 10:41:59,516 services 887 135767344709952 [Queue] Message enqueued: ID 2181 to 917056170550
+INFO 2026-11-11 10:42:00,148 services 887 135767297889984 [Queue] Message ID 2181 delivered successfully.
+INFO 2026-11-11 10:52:45,490 services 862 135767344709952 [Queue] Message enqueued: ID 2182 to 918950046442
+INFO 2026-11-11 10:52:46,838 services 862 135767297889984 [Queue] Message ID 2182 delivered successfully.
+INFO 2026-11-11 10:55:40,928 services 862 135767344709952 [Queue] Message enqueued: ID 2183 to 919813700056
+INFO 2026-11-11 10:55:42,222 services 862 135767297889984 [Queue] Message ID 2183 delivered successfully.
+INFO 2026-11-11 11:52:47,346 services 874 135767344709952 [Queue] Message enqueued: ID 2184 to 919992577788
+INFO 2026-11-11 11:52:48,678 services 874 135767297889984 [Queue] Message ID 2184 delivered successfully.
+INFO 2026-11-11 12:09:51,568 services 887 135767344709952 [Queue] Message enqueued: ID 2185 to 919992577788
+INFO 2026-11-11 12:09:53,019 services 887 135767297889984 [Queue] Message ID 2185 delivered successfully.
+INFO 2026-11-11 12:10:17,481 services 874 135767344709952 [Queue] Message enqueued: ID 2186 to 919992577788
+INFO 2026-11-11 12:10:18,331 services 874 135767297889984 [Queue] Message ID 2186 delivered successfully.
+INFO 2026-11-11 13:20:29,417 services 862 135767344709952 [Queue] Message enqueued: ID 2187 to 917056641815
+INFO 2026-11-11 13:20:30,770 services 862 135767297889984 [Queue] Message ID 2187 delivered successfully.
+INFO 2026-11-11 13:23:13,374 services 862 135767344709952 [Queue] Message enqueued: ID 2188 to 917056641815
+INFO 2026-11-11 13:23:14,001 services 862 135767297889984 [Queue] Message ID 2188 delivered successfully.
+INFO 2026-11-11 13:30:07,501 services 874 135767344709952 [Queue] Message enqueued: ID 2189 to 919813700056
+INFO 2026-11-11 13:30:09,020 services 874 135767297889984 [Queue] Message ID 2189 delivered successfully.
+INFO 2026-11-11 14:17:12,763 services 887 135767344709952 [Queue] Message enqueued: ID 2190 to 918901031091
+INFO 2026-11-11 14:17:14,212 services 887 135767297889984 [Queue] Message ID 2190 delivered successfully.
+INFO 2026-11-11 14:41:15,783 services 887 135767344709952 [Queue] Message enqueued: ID 2191 to 919466304080
+INFO 2026-11-11 14:41:17,321 services 887 135767297889984 [Queue] Message ID 2191 delivered successfully.
+INFO 2026-11-11 14:44:48,223 services 887 135767344709952 [Queue] Message enqueued: ID 2192 to 919466304080
+INFO 2026-11-11 14:44:48,845 services 887 135767297889984 [Queue] Message ID 2192 delivered successfully.
+INFO 2026-11-11 15:07:48,783 services 862 135767344709952 [Queue] Message enqueued: ID 2193 to 918708378509
+INFO 2026-11-11 15:07:50,235 services 862 135767297889984 [Queue] Message ID 2193 delivered successfully.
+INFO 2026-11-11 15:24:58,373 services 874 135767344709952 [Queue] Message enqueued: ID 2194 to 919068411732
+INFO 2026-11-11 15:24:59,596 services 874 135767297889984 [Queue] Message ID 2194 delivered successfully.
+INFO 2026-11-11 15:28:16,853 services 887 135767344709952 [Queue] Message enqueued: ID 2195 to 919068411732
+INFO 2026-11-11 15:28:17,456 services 887 135767297889984 [Queue] Message ID 2195 delivered successfully.
+INFO 2026-11-11 15:40:47,859 services 862 135767344709952 [Queue] Message enqueued: ID 2196 to 919050550936
+INFO 2026-11-11 15:40:49,168 services 862 135767297889984 [Queue] Message ID 2196 delivered successfully.
+INFO 2026-11-11 16:44:39,605 services 874 135767344709952 [Queue] Message enqueued: ID 2197 to 918901031091
+INFO 2026-11-11 16:44:41,180 services 874 135767297889984 [Queue] Message ID 2197 delivered successfully.
+INFO 2026-11-11 17:23:08,341 services 862 135767344709952 [Queue] Message enqueued: ID 2198 to 919050550936
+INFO 2026-11-11 17:23:09,665 services 862 135767297889984 [Queue] Message ID 2198 delivered successfully.
+INFO 2026-11-11 17:42:58,600 services 874 135767344709952 [Queue] Message enqueued: ID 2199 to 919992577788
+INFO 2026-11-11 17:43:00,008 services 874 135767297889984 [Queue] Message ID 2199 delivered successfully.
+INFO 2026-11-11 17:43:15,842 services 874 135767344709952 [Queue] Message enqueued: ID 2200 to 919992577788
+INFO 2026-11-11 17:43:16,416 services 874 135767297889984 [Queue] Message ID 2200 delivered successfully.
+INFO 2026-11-11 17:53:02,423 services 862 135767344709952 [Queue] Message enqueued: ID 2201 to 919406218767
+INFO 2026-11-11 17:53:03,643 services 862 135767297889984 [Queue] Message ID 2201 delivered successfully.
+INFO 2026-11-11 17:56:18,775 services 862 135767344709952 [Queue] Message enqueued: ID 2202 to 919068414197
+INFO 2026-11-11 17:56:20,269 services 862 135767297889984 [Queue] Message ID 2202 delivered successfully.
+INFO 2026-11-11 18:02:09,966 services 862 135767344709952 [Queue] Message enqueued: ID 2203 to 919068414197
+INFO 2026-11-11 18:02:11,408 services 862 135767297889984 [Queue] Message ID 2203 delivered successfully.
+INFO 2026-11-11 18:09:36,911 services 862 135767344709952 [Queue] Message enqueued: ID 2204 to 919416086680
+INFO 2026-11-11 18:09:38,455 services 862 135767297889984 [Queue] Message ID 2204 delivered successfully.
+INFO 2026-11-11 18:23:13,990 services 874 135767344709952 [Queue] Message enqueued: ID 2205 to 918199845352
+INFO 2026-11-11 18:23:15,499 services 874 135767297889984 [Queue] Message ID 2205 delivered successfully.
+INFO 2026-11-12 12:11:40,353 services 887 135767344709952 [Queue] Message enqueued: ID 2206 to 917419555310
+INFO 2026-11-12 12:11:42,183 services 887 135767297889984 [Queue] Message ID 2206 delivered successfully.
+INFO 2026-11-12 12:48:59,607 services 874 135767344709952 [Queue] Message enqueued: ID 2207 to 917419555310
+INFO 2026-11-12 12:49:01,882 services 874 135767297889984 [Queue] Message ID 2207 delivered successfully.
+INFO 2026-11-12 15:29:28,773 services 862 135767344709952 [Queue] Message enqueued: ID 2208 to 917777021735
+INFO 2026-11-12 15:29:30,696 services 862 135767297889984 [Queue] Message ID 2208 delivered successfully.
+INFO 2026-11-12 16:52:23,762 services 874 135767344709952 [Queue] Message enqueued: ID 2209 to 919896326757
+INFO 2026-11-12 16:52:25,377 services 874 135767297889984 [Queue] Message ID 2209 delivered successfully.
+INFO 2026-11-12 17:01:43,455 services 887 135767344709952 [Queue] Message enqueued: ID 2210 to 919050550936
+INFO 2026-11-12 17:01:44,745 services 887 135767297889984 [Queue] Message ID 2210 delivered successfully.
+INFO 2026-11-12 17:07:14,847 services 887 135767344709952 [Queue] Message enqueued: ID 2211 to 918307355823
+INFO 2026-11-12 17:07:16,397 services 887 135767297889984 [Queue] Message ID 2211 delivered successfully.
+INFO 2026-11-12 17:31:43,097 services 862 135767344709952 [Queue] Message enqueued: ID 2212 to 919416354422
+INFO 2026-11-12 17:31:44,428 services 862 135767297889984 [Queue] Message ID 2212 delivered successfully.
+INFO 2026-11-12 18:06:39,334 services 887 135767344709952 [Queue] Message enqueued: ID 2213 to 919416189912
+INFO 2026-11-12 18:06:40,772 services 887 135767297889984 [Queue] Message ID 2213 delivered successfully.
+INFO 2026-11-12 18:16:45,069 services 887 135767344709952 [Queue] Message enqueued: ID 2214 to 918307355823
+INFO 2026-11-12 18:16:46,902 services 887 135767297889984 [Queue] Message ID 2214 delivered successfully.
+INFO 2026-11-12 18:48:37,652 services 874 135767344709952 [Queue] Message enqueued: ID 2215 to 919050550936
+INFO 2026-11-12 18:48:39,038 services 874 135767297889984 [Queue] Message ID 2215 delivered successfully.
+INFO 2026-11-12 19:30:30,175 services 874 135767344709952 [Queue] Message enqueued: ID 2216 to 918930316987
+INFO 2026-11-12 19:30:31,657 services 874 135767297889984 [Queue] Message ID 2216 delivered successfully.
+INFO 2026-11-13 09:30:44,875 services 887 135767344709952 [Queue] Message enqueued: ID 2217 to 919466928000
+INFO 2026-11-13 09:30:46,296 services 887 135767297889984 [Queue] Message ID 2217 delivered successfully.
+INFO 2026-11-13 10:40:21,505 services 862 135767344709952 [Queue] Message enqueued: ID 2218 to 919466928000
+INFO 2026-11-13 10:40:22,838 services 862 135767297889984 [Queue] Message ID 2218 delivered successfully.
+INFO 2026-11-13 10:42:55,835 services 862 135767344709952 [Queue] Message enqueued: ID 2219 to 918708558919
+WARNING 2026-11-13 10:42:56,020 services 862 135767297889984 [Queue] Message ID 2219 delivery failed: Gateway returned error code 400: {"error":"Number not on WhatsApp"}
+INFO 2026-11-13 10:45:52,387 services 874 135767344709952 [Queue] Message enqueued: ID 2220 to 919466321545
+INFO 2026-11-13 10:45:54,459 services 874 135767297889984 [Queue] Message ID 2220 delivered successfully.
+INFO 2026-11-13 11:08:35,430 services 862 135767344709952 [Queue] Message enqueued: ID 2221 to 919518146411
+INFO 2026-11-13 11:08:36,779 services 862 135767297889984 [Queue] Message ID 2221 delivered successfully.
+INFO 2026-11-13 11:16:33,912 services 887 135767344709952 [Queue] Message enqueued: ID 2222 to 919518146411
+INFO 2026-11-13 11:16:35,198 services 887 135767297889984 [Queue] Message ID 2222 delivered successfully.
+INFO 2026-11-13 11:17:27,075 services 874 135767344709952 [Queue] Message enqueued: ID 2223 to 919467709122
+INFO 2026-11-13 11:17:28,433 services 874 135767297889984 [Queue] Message ID 2223 delivered successfully.
+INFO 2026-11-13 12:54:27,990 services 862 135767344709952 [Queue] Message enqueued: ID 2224 to 919518146411
+INFO 2026-11-13 12:54:29,449 services 862 135767297889984 [Queue] Message ID 2224 delivered successfully.
+INFO 2026-11-13 12:58:40,317 services 874 135767344709952 [Queue] Message enqueued: ID 2225 to 919466928000
+INFO 2026-11-13 12:58:41,513 services 874 135767297889984 [Queue] Message ID 2225 delivered successfully.
+INFO 2026-11-13 13:06:34,407 services 887 135767344709952 [Queue] Message enqueued: ID 2226 to 919416942810
+INFO 2026-11-13 13:06:35,798 services 887 135767297889984 [Queue] Message ID 2226 delivered successfully.
+INFO 2026-11-13 13:11:09,635 services 887 135767344709952 [Queue] Message enqueued: ID 2227 to 919050550936
+INFO 2026-11-13 13:11:10,638 services 887 135767297889984 [Queue] Message ID 2227 delivered successfully.
+INFO 2026-11-13 13:12:46,579 services 862 135767344709952 [Queue] Message enqueued: ID 2228 to 919050550936
+INFO 2026-11-13 13:12:47,775 services 862 135767297889984 [Queue] Message ID 2228 delivered successfully.
+INFO 2026-11-13 13:13:24,591 services 874 135767344709952 [Queue] Message enqueued: ID 2229 to 919050550936
+INFO 2026-11-13 13:13:25,161 services 874 135767297889984 [Queue] Message ID 2229 delivered successfully.
+INFO 2026-11-13 13:18:16,367 services 874 135767344709952 [Queue] Message enqueued: ID 2230 to 919050550936
+INFO 2026-11-13 13:18:17,634 services 874 135767297889984 [Queue] Message ID 2230 delivered successfully.
+INFO 2026-11-13 13:18:53,614 services 887 135767344709952 [Queue] Message enqueued: ID 2231 to 918168135975
+INFO 2026-11-13 13:18:54,910 services 887 135767297889984 [Queue] Message ID 2231 delivered successfully.
+INFO 2026-11-13 14:11:17,722 services 874 135767344709952 [Queue] Message enqueued: ID 2232 to 919416942810
+INFO 2026-11-13 14:11:18,884 services 874 135767297889984 [Queue] Message ID 2232 delivered successfully.
+INFO 2026-11-13 14:39:10,434 services 887 135767344709952 [Queue] Message enqueued: ID 2233 to 919813646200
+INFO 2026-11-13 14:39:11,965 services 887 135767297889984 [Queue] Message ID 2233 delivered successfully.
+INFO 2026-11-13 14:50:43,825 services 862 135767344709952 [Queue] Message enqueued: ID 2234 to 919679980920
+INFO 2026-11-13 14:50:45,809 services 862 135767297889984 [Queue] Message ID 2234 delivered successfully.
+INFO 2026-11-13 17:10:53,546 services 862 135767344709952 [Queue] Message enqueued: ID 2235 to 919416289074
+INFO 2026-11-13 17:10:55,660 services 862 135767297889984 [Queue] Message ID 2235 delivered successfully.
+INFO 2026-11-13 17:14:36,080 services 874 135767344709952 [Queue] Message enqueued: ID 2236 to 919416289074
+INFO 2026-11-13 17:14:36,831 services 874 135767297889984 [Queue] Message ID 2236 delivered successfully.
+INFO 2026-11-13 17:29:20,937 services 874 135767344709952 [Queue] Message enqueued: ID 2237 to 919416289074
+INFO 2026-11-13 17:29:22,309 services 874 135767297889984 [Queue] Message ID 2237 delivered successfully.
+INFO 2026-11-13 18:00:50,665 services 862 135767344709952 [Queue] Message enqueued: ID 2238 to 919813350054
+INFO 2026-11-13 18:00:52,400 services 862 135767297889984 [Queue] Message ID 2238 delivered successfully.
+INFO 2026-11-13 18:29:26,528 services 887 135767344709952 [Queue] Message enqueued: ID 2239 to 919812061530
+INFO 2026-11-13 18:29:28,392 services 887 135767297889984 [Queue] Message ID 2239 delivered successfully.
+INFO 2026-11-13 18:34:59,882 services 887 135767344709952 [Queue] Message enqueued: ID 2240 to 919812061530
+INFO 2026-11-13 18:35:01,603 services 887 135767297889984 [Queue] Message ID 2240 delivered successfully.
+INFO 2026-11-14 11:06:13,936 services 862 135767344709952 [Queue] Message enqueued: ID 2241 to 918684977528
+WARNING 2026-11-14 11:06:14,246 services 862 135767297889984 [Queue] Message ID 2241 delivery failed: Gateway returned error code 400: {"error":"Number not on WhatsApp"}
+INFO 2026-11-14 11:09:06,028 services 887 135767344709952 [Queue] Message enqueued: ID 2242 to 918684975728
+INFO 2026-11-14 11:09:07,705 services 887 135767297889984 [Queue] Message ID 2242 delivered successfully.
+INFO 2026-11-14 11:18:29,017 services 874 135767344709952 [Queue] Message enqueued: ID 2243 to 918684975728
+INFO 2026-11-14 11:18:30,068 services 874 135767297889984 [Queue] Message ID 2243 delivered successfully.
+INFO 2026-11-14 11:39:34,637 services 862 135767344709952 [Queue] Message enqueued: ID 2244 to 919466909042
+INFO 2026-11-14 11:39:36,057 services 862 135767297889984 [Queue] Message ID 2244 delivered successfully.
+INFO 2026-11-14 11:42:07,845 services 874 135767344709952 [Queue] Message enqueued: ID 2245 to 919466909042
+INFO 2026-11-14 11:42:08,743 services 874 135767297889984 [Queue] Message ID 2245 delivered successfully.
+INFO 2026-11-14 12:03:11,788 services 887 135767344709952 [Queue] Message enqueued: ID 2246 to 919812240174
+INFO 2026-11-14 12:03:12,978 services 887 135767297889984 [Queue] Message ID 2246 delivered successfully.
+INFO 2026-11-14 14:12:49,029 services 887 135767344709952 [Queue] Message enqueued: ID 2247 to 919053117152
+INFO 2026-11-14 14:12:50,514 services 887 135767297889984 [Queue] Message ID 2247 delivered successfully.
+INFO 2026-11-14 14:19:04,264 services 862 135767344709952 [Queue] Message enqueued: ID 2248 to 919466928000
+INFO 2026-11-14 14:19:05,611 services 862 135767297889984 [Queue] Message ID 2248 delivered successfully.
+INFO 2026-11-14 14:24:59,418 services 874 135767344709952 [Queue] Message enqueued: ID 2249 to 919053117152
+INFO 2026-11-14 14:25:00,793 services 874 135767297889984 [Queue] Message ID 2249 delivered successfully.
+INFO 2026-11-14 14:54:38,461 services 887 135767344709952 [Queue] Message enqueued: ID 2250 to 918708378509
+INFO 2026-11-14 14:54:39,578 services 887 135767297889984 [Queue] Message ID 2250 delivered successfully.
+INFO 2026-11-14 15:23:55,829 services 887 135767344709952 [Queue] Message enqueued: ID 2251 to 917497856946
+INFO 2026-11-14 15:23:57,449 services 887 135767297889984 [Queue] Message ID 2251 delivered successfully.
+INFO 2026-11-14 15:28:17,145 services 874 135767344709952 [Queue] Message enqueued: ID 2252 to 918168798902
+INFO 2026-11-14 15:28:18,100 services 874 135767297889984 [Queue] Message ID 2252 delivered successfully.
+INFO 2026-11-14 15:28:53,311 services 874 135767344709952 [Queue] Message enqueued: ID 2253 to 918168798902
+INFO 2026-11-14 15:28:53,851 services 874 135767297889984 [Queue] Message ID 2253 delivered successfully.
+INFO 2026-11-14 15:48:30,566 services 862 135767344709952 [Queue] Message enqueued: ID 2254 to 917419674396
+INFO 2026-11-14 15:48:31,983 services 862 135767297889984 [Queue] Message ID 2254 delivered successfully.
+INFO 2026-11-14 15:50:10,446 services 862 135767344709952 [Queue] Message enqueued: ID 2255 to 917419674396
+INFO 2026-11-14 15:50:11,067 services 862 135767297889984 [Queue] Message ID 2255 delivered successfully.
+INFO 2026-11-14 15:50:39,171 services 887 135767344709952 [Queue] Message enqueued: ID 2256 to 917419674396
+INFO 2026-11-14 15:50:39,815 services 887 135767297889984 [Queue] Message ID 2256 delivered successfully.
+INFO 2026-11-14 15:59:41,649 services 862 135767344709952 [Queue] Message enqueued: ID 2257 to 917419674396
+INFO 2026-11-14 15:59:42,925 services 862 135767297889984 [Queue] Message ID 2257 delivered successfully.
+INFO 2026-11-14 16:01:26,080 services 874 135767344709952 [Queue] Message enqueued: ID 2258 to 917419674396
+INFO 2026-11-14 16:01:26,708 services 874 135767297889984 [Queue] Message ID 2258 delivered successfully.
+INFO 2026-11-14 16:02:22,518 services 874 135767344709952 [Queue] Message enqueued: ID 2259 to 917419674396
+INFO 2026-11-14 16:02:23,229 services 874 135767297889984 [Queue] Message ID 2259 delivered successfully.
+INFO 2026-11-14 16:14:12,447 services 862 135767344709952 [Queue] Message enqueued: ID 2260 to 917056066854
+WARNING 2026-11-14 16:14:12,616 services 862 135767297889984 [Queue] Message ID 2260 delivery failed: Gateway returned error code 400: {"error":"Number not on WhatsApp"}
+INFO 2026-11-14 16:17:37,875 services 862 135767344709952 [Queue] Message enqueued: ID 2261 to 919996514624
+INFO 2026-11-14 16:17:39,499 services 862 135767297889984 [Queue] Message ID 2261 delivered successfully.
+INFO 2026-11-14 16:34:16,839 services 862 135767344709952 [Queue] Message enqueued: ID 2262 to 919996514624
+INFO 2026-11-14 16:34:18,251 services 862 135767297889984 [Queue] Message ID 2262 delivered successfully.
+INFO 2026-11-14 18:57:41,680 services 887 135767344709952 [Queue] Message enqueued: ID 2263 to 919034707266
+INFO 2026-11-14 18:57:43,389 services 887 135767297889984 [Queue] Message ID 2263 delivered successfully.
+INFO 2026-11-15 09:38:35,170 services 862 135767344709952 [Queue] Message enqueued: ID 2264 to 919812601226
+INFO 2026-11-15 09:38:36,745 services 862 135767297889984 [Queue] Message ID 2264 delivered successfully.
+INFO 2026-11-15 09:39:12,705 services 874 135767344709952 [Queue] Message enqueued: ID 2265 to 919812601226
+INFO 2026-11-15 09:39:13,474 services 874 135767297889984 [Queue] Message ID 2265 delivered successfully.
+INFO 2026-11-15 10:53:01,952 services 862 135767344709952 [Queue] Message enqueued: ID 2266 to 918708378509
+INFO 2026-11-15 10:53:03,166 services 862 135767297889984 [Queue] Message ID 2266 delivered successfully.
+INFO 2026-11-15 11:35:38,458 services 862 135767344709952 [Queue] Message enqueued: ID 2267 to 919992577788
+INFO 2026-11-15 11:35:39,783 services 862 135767297889984 [Queue] Message ID 2267 delivered successfully.
+INFO 2026-11-15 12:20:46,731 services 887 135767344709952 [Queue] Message enqueued: ID 2268 to 919068598000
+INFO 2026-11-15 12:20:48,118 services 887 135767297889984 [Queue] Message ID 2268 delivered successfully.
+INFO 2026-11-15 12:23:35,392 services 887 135767344709952 [Queue] Message enqueued: ID 2269 to 918053405232
+INFO 2026-11-15 12:23:35,921 services 887 135767297889984 [Queue] Message ID 2269 delivered successfully.
+INFO 2026-11-15 12:36:08,318 services 862 135767344709952 [Queue] Message enqueued: ID 2270 to 919812601226
+INFO 2026-11-15 12:36:09,732 services 862 135767297889984 [Queue] Message ID 2270 delivered successfully.
+INFO 2026-11-15 13:02:06,695 services 862 135767344709952 [Queue] Message enqueued: ID 2271 to 919068598000
+INFO 2026-11-15 13:02:08,302 services 862 135767297889984 [Queue] Message ID 2271 delivered successfully.
+INFO 2026-11-15 13:38:21,001 services 887 135767344709952 [Queue] Message enqueued: ID 2272 to 919467136536
+INFO 2026-11-15 13:38:22,309 services 887 135767297889984 [Queue] Message ID 2272 delivered successfully.
+INFO 2026-11-15 13:46:50,857 services 862 135767344709952 [Queue] Message enqueued: ID 2273 to 918708321506
+INFO 2026-11-15 13:46:52,346 services 862 135767297889984 [Queue] Message ID 2273 delivered successfully.
+INFO 2026-11-15 13:47:51,633 services 887 135767344709952 [Queue] Message enqueued: ID 2274 to 918708321506
+INFO 2026-11-15 13:47:52,242 services 887 135767297889984 [Queue] Message ID 2274 delivered successfully.
+INFO 2026-11-15 14:41:57,347 services 887 135767344709952 [Queue] Message enqueued: ID 2275 to 918708321506
+INFO 2026-11-15 14:41:58,841 services 887 135767297889984 [Queue] Message ID 2275 delivered successfully.
+INFO 2026-11-15 15:31:35,227 services 874 135767344709952 [Queue] Message enqueued: ID 2276 to 919518146411
+INFO 2026-11-15 15:31:36,539 services 874 135767297889984 [Queue] Message ID 2276 delivered successfully.
+INFO 2026-11-15 15:32:09,698 services 887 135767344709952 [Queue] Message enqueued: ID 2277 to 919518146411
+INFO 2026-11-15 15:32:10,725 services 887 135767297889984 [Queue] Message ID 2277 delivered successfully.
+INFO 2026-11-15 15:45:37,510 services 874 135767344709952 [Queue] Message enqueued: ID 2278 to 919518146411
+INFO 2026-11-15 15:45:38,701 services 874 135767297889984 [Queue] Message ID 2278 delivered successfully.
+INFO 2026-11-15 15:46:49,036 services 874 135767344709952 [Queue] Message enqueued: ID 2279 to 919518146411
+INFO 2026-11-15 15:46:49,542 services 874 135767297889984 [Queue] Message ID 2279 delivered successfully.
+INFO 2026-11-15 15:47:37,453 services 874 135767344709952 [Queue] Message enqueued: ID 2280 to 919518146411
+INFO 2026-11-15 15:47:38,099 services 874 135767297889984 [Queue] Message ID 2280 delivered successfully.
+INFO 2026-11-15 16:47:16,669 services 862 135767344709952 [Queue] Message enqueued: ID 2281 to 917056641815
+INFO 2026-11-15 16:47:17,804 services 862 135767297889984 [Queue] Message ID 2281 delivered successfully.
+INFO 2026-11-15 17:02:51,616 services 887 135767344709952 [Queue] Message enqueued: ID 2282 to 919466928000
+INFO 2026-11-15 17:02:52,759 services 887 135767297889984 [Queue] Message ID 2282 delivered successfully.
+INFO 2026-11-15 17:51:12,688 services 887 135767344709952 [Queue] Message enqueued: ID 2283 to 917497856946
+INFO 2026-11-15 17:51:14,225 services 887 135767297889984 [Queue] Message ID 2283 delivered successfully.
+INFO 2026-11-16 09:17:09,685 services 887 135767344709952 [Queue] Message enqueued: ID 2284 to 919050606250
+INFO 2026-11-16 09:17:11,144 services 887 135767297889984 [Queue] Message ID 2284 delivered successfully.
+INFO 2026-11-16 09:17:49,264 services 887 135767344709952 [Queue] Message enqueued: ID 2285 to 919354864180
+INFO 2026-11-16 09:17:50,168 services 887 135767297889984 [Queue] Message ID 2285 delivered successfully.
+INFO 2026-11-16 09:36:51,514 services 874 135767344709952 [Queue] Message enqueued: ID 2286 to 919466928000
+INFO 2026-11-16 09:36:52,704 services 874 135767297889984 [Queue] Message ID 2286 delivered successfully.
+INFO 2026-11-16 09:49:44,911 services 887 135767344709952 [Queue] Message enqueued: ID 2287 to 919466928000
+INFO 2026-11-16 09:49:46,065 services 887 135767297889984 [Queue] Message ID 2287 delivered successfully.
+INFO 2026-11-16 10:36:49,943 services 862 135767344709952 [Queue] Message enqueued: ID 2288 to 917419555310
+INFO 2026-11-16 10:36:51,451 services 862 135767297889984 [Queue] Message ID 2288 delivered successfully.
+INFO 2026-11-16 12:32:23,050 services 862 135767344709952 [Queue] Message enqueued: ID 2289 to 919813700056
+INFO 2026-11-16 12:32:24,646 services 862 135767297889984 [Queue] Message ID 2289 delivered successfully.
+INFO 2026-11-16 13:27:23,903 services 862 135767344709952 [Queue] Message enqueued: ID 2290 to 919518146411
+INFO 2026-11-16 13:27:25,154 services 862 135767297889984 [Queue] Message ID 2290 delivered successfully.
+INFO 2026-11-16 13:49:11,642 services 887 135767344709952 [Queue] Message enqueued: ID 2291 to 919518146411
+INFO 2026-11-16 13:49:12,905 services 887 135767297889984 [Queue] Message ID 2291 delivered successfully.
+INFO 2026-11-16 14:47:56,164 services 887 135767344709952 [Queue] Message enqueued: ID 2292 to 919466928000
+INFO 2026-11-16 14:47:57,548 services 887 135767297889984 [Queue] Message ID 2292 delivered successfully.
+INFO 2026-11-16 14:57:17,156 services 874 135767344709952 [Queue] Message enqueued: ID 2293 to 919812666676
+INFO 2026-11-16 14:57:19,021 services 874 135767297889984 [Queue] Message ID 2293 delivered successfully.
+INFO 2026-11-16 15:11:34,097 services 862 135767344709952 [Queue] Message enqueued: ID 2294 to 918950046442
+INFO 2026-11-16 15:11:35,499 services 862 135767297889984 [Queue] Message ID 2294 delivered successfully.
+INFO 2026-11-16 16:15:56,141 services 874 135767344709952 [Queue] Message enqueued: ID 2295 to 918295548220
+INFO 2026-11-16 16:15:57,312 services 874 135767297889984 [Queue] Message ID 2295 delivered successfully.
+INFO 2026-11-16 16:16:28,655 services 874 135767344709952 [Queue] Message enqueued: ID 2296 to 919518146411
+INFO 2026-11-16 16:16:29,664 services 874 135767297889984 [Queue] Message ID 2296 delivered successfully.
+INFO 2026-11-16 16:58:26,720 services 887 135767344709952 [Queue] Message enqueued: ID 2297 to 919813249674
+INFO 2026-11-16 16:58:28,168 services 887 135767297889984 [Queue] Message ID 2297 delivered successfully.
+INFO 2026-11-16 17:01:11,355 services 887 135767344709952 [Queue] Message enqueued: ID 2298 to 919813249674
+INFO 2026-11-16 17:01:12,014 services 887 135767297889984 [Queue] Message ID 2298 delivered successfully.
+INFO 2026-11-17 09:08:42,902 services 887 135767344709952 [Queue] Message enqueued: ID 2299 to 919354864180
+INFO 2026-11-17 09:08:44,672 services 887 135767297889984 [Queue] Message ID 2299 delivered successfully.
+INFO 2026-11-17 09:26:43,035 services 862 135767344709952 [Queue] Message enqueued: ID 2300 to 919354864180
+INFO 2026-11-17 09:26:44,602 services 862 135767297889984 [Queue] Message ID 2300 delivered successfully.
+INFO 2026-11-17 10:41:03,721 services 887 135767344709952 [Queue] Message enqueued: ID 2301 to 919518146411
+INFO 2026-11-17 10:41:05,421 services 887 135767297889984 [Queue] Message ID 2301 delivered successfully.
+INFO 2026-11-17 10:56:49,479 services 874 135767344709952 [Queue] Message enqueued: ID 2302 to 919518146411
+INFO 2026-11-17 10:56:51,016 services 874 135767297889984 [Queue] Message ID 2302 delivered successfully.
+INFO 2026-11-17 12:07:26,843 services 874 135767344709952 [Queue] Message enqueued: ID 2303 to 919416718908
+INFO 2026-11-17 12:07:28,691 services 874 135767297889984 [Queue] Message ID 2303 delivered successfully.
+INFO 2026-11-17 12:09:47,302 services 862 135767344709952 [Queue] Message enqueued: ID 2304 to 919416718908
+INFO 2026-11-17 12:09:48,139 services 862 135767297889984 [Queue] Message ID 2304 delivered successfully.
+INFO 2026-11-17 12:14:16,670 services 862 135767344709952 [Queue] Message enqueued: ID 2305 to 919416718908
+INFO 2026-11-17 12:14:18,171 services 862 135767297889984 [Queue] Message ID 2305 delivered successfully.
+INFO 2026-11-17 12:17:01,406 services 887 135767344709952 [Queue] Message enqueued: ID 2306 to 919416718908
+INFO 2026-11-17 12:17:02,104 services 887 135767297889984 [Queue] Message ID 2306 delivered successfully.
+INFO 2026-11-17 13:03:45,442 services 862 135767344709952 [Queue] Message enqueued: ID 2307 to 919215001517
+INFO 2026-11-17 13:03:46,964 services 862 135767297889984 [Queue] Message ID 2307 delivered successfully.
+INFO 2026-11-17 13:32:13,501 services 862 135767344709952 [Queue] Message enqueued: ID 2308 to 919215001517
+INFO 2026-11-17 13:32:15,062 services 862 135767297889984 [Queue] Message ID 2308 delivered successfully.
+INFO 2026-11-17 17:28:28,869 services 862 135767344709952 [Queue] Message enqueued: ID 2309 to 919466891026
+INFO 2026-11-17 17:28:30,535 services 862 135767297889984 [Queue] Message ID 2309 delivered successfully.
+INFO 2026-11-17 17:29:55,231 services 887 135767344709952 [Queue] Message enqueued: ID 2310 to 919466891026
+INFO 2026-11-17 17:29:56,693 services 887 135767297889984 [Queue] Message ID 2310 delivered successfully.
+INFO 2026-11-17 17:55:37,857 services 862 135767344709952 [Queue] Message enqueued: ID 2311 to 919518146411
+INFO 2026-11-17 17:55:40,034 services 862 135767297889984 [Queue] Message ID 2311 delivered successfully.
+INFO 2026-11-17 18:00:41,260 services 887 135767344709952 [Queue] Message enqueued: ID 2312 to 919518146411
+INFO 2026-11-17 18:00:42,774 services 887 135767297889984 [Queue] Message ID 2312 delivered successfully.
+INFO 2026-11-17 19:57:10,636 services 887 135767344709952 [Queue] Message enqueued: ID 2313 to 917497856946
+INFO 2026-11-17 19:57:12,095 services 887 135767297889984 [Queue] Message ID 2313 delivered successfully.
+INFO 2026-11-18 09:00:23,615 services 862 135767344709952 [Queue] Message enqueued: ID 2314 to 917056066854
+WARNING 2026-11-18 09:00:23,985 services 862 135767297889984 [Queue] Message ID 2314 delivery failed: Gateway returned error code 400: {"error":"Number not on WhatsApp"}
+INFO 2026-11-18 10:38:45,685 services 862 135767344709952 [Queue] Message enqueued: ID 2315 to 918506094001
+INFO 2026-11-18 10:38:47,248 services 862 135767297889984 [Queue] Message ID 2315 delivered successfully.
+INFO 2026-11-18 11:12:49,877 services 862 135767344709952 [Queue] Message enqueued: ID 2316 to 919050205943
+INFO 2026-11-18 11:12:51,389 services 862 135767297889984 [Queue] Message ID 2316 delivered successfully.
+INFO 2026-11-18 11:15:06,521 services 862 135767344709952 [Queue] Message enqueued: ID 2317 to 919050205943
+INFO 2026-11-18 11:15:07,202 services 862 135767297889984 [Queue] Message ID 2317 delivered successfully.
+INFO 2026-11-18 13:41:15,733 services 862 135767344709952 [Queue] Message enqueued: ID 2318 to 918950046442
+INFO 2026-11-18 13:41:17,213 services 862 135767297889984 [Queue] Message ID 2318 delivered successfully.
+INFO 2026-11-18 14:01:06,388 services 874 135767344709952 [Queue] Message enqueued: ID 2319 to 919467136536
+INFO 2026-11-18 14:01:07,736 services 874 135767297889984 [Queue] Message ID 2319 delivered successfully.
+INFO 2026-11-18 15:10:19,857 services 862 135767344709952 [Queue] Message enqueued: ID 2320 to 917496803758
+INFO 2026-11-18 15:10:21,496 services 862 135767297889984 [Queue] Message ID 2320 delivered successfully.
+INFO 2026-11-18 15:12:59,173 services 862 135767344709952 [Queue] Message enqueued: ID 2321 to 917496803758
+INFO 2026-11-18 15:12:59,817 services 862 135767297889984 [Queue] Message ID 2321 delivered successfully.
+INFO 2026-11-18 16:06:41,369 services 874 135767344709952 [Queue] Message enqueued: ID 2322 to 919812240174
+INFO 2026-11-18 16:06:42,890 services 874 135767297889984 [Queue] Message ID 2322 delivered successfully.
+INFO 2026-11-18 18:17:36,746 services 887 135767344709952 [Queue] Message enqueued: ID 2323 to 919215001517
+INFO 2026-11-18 18:17:38,379 services 887 135767297889984 [Queue] Message ID 2323 delivered successfully.
+INFO 2026-11-18 18:36:33,519 services 862 135767344709952 [Queue] Message enqueued: ID 2324 to 919215001517
+INFO 2026-11-18 18:36:34,980 services 862 135767297889984 [Queue] Message ID 2324 delivered successfully.
+INFO 2026-11-18 18:41:47,855 services 862 135767344709952 [Queue] Message enqueued: ID 2325 to 919215001517
+INFO 2026-11-18 18:41:49,770 services 862 135767297889984 [Queue] Message ID 2325 delivered successfully.
+INFO 2026-11-18 18:49:59,148 services 887 135767344709952 [Queue] Message enqueued: ID 2326 to 917056066854
+WARNING 2026-11-18 18:49:59,395 services 887 135767297889984 [Queue] Message ID 2326 delivery failed: Gateway returned error code 400: {"error":"Number not on WhatsApp"}
+INFO 2026-11-18 19:08:31,406 services 887 135767344709952 [Queue] Message enqueued: ID 2327 to 918529712407
+INFO 2026-11-18 19:08:32,806 services 887 135767297889984 [Queue] Message ID 2327 delivered successfully.
+INFO 2026-11-19 10:59:34,914 services 862 135767344709952 [Queue] Message enqueued: ID 2328 to 917056066854
+WARNING 2026-11-19 10:59:35,223 services 862 135767297889984 [Queue] Message ID 2328 delivery failed: Gateway returned error code 400: {"error":"Number not on WhatsApp"}
+INFO 2026-11-19 11:33:48,386 services 874 135767344709952 [Queue] Message enqueued: ID 2329 to 917056066854
+WARNING 2026-11-19 11:33:48,818 services 874 135767297889984 [Queue] Message ID 2329 delivery failed: Gateway returned error code 400: {"error":"Number not on WhatsApp"}
+INFO 2026-11-19 12:43:38,184 services 862 135767344709952 [Queue] Message enqueued: ID 2330 to 919215001517
+INFO 2026-11-19 12:43:40,019 services 862 135767297889984 [Queue] Message ID 2330 delivered successfully.
+INFO 2026-11-19 12:53:44,739 services 862 135767344709952 [Queue] Message enqueued: ID 2331 to 919896065068
+INFO 2026-11-19 12:53:46,311 services 862 135767297889984 [Queue] Message ID 2331 delivered successfully.
+INFO 2026-11-19 14:18:40,646 services 862 135767344709952 [Queue] Message enqueued: ID 2332 to 919215001517
+INFO 2026-11-19 14:18:42,357 services 862 135767297889984 [Queue] Message ID 2332 delivered successfully.
+INFO 2026-11-19 15:06:01,191 services 862 135767344709952 [Queue] Message enqueued: ID 2333 to 919315569919
+INFO 2026-11-19 15:06:02,885 services 862 135767297889984 [Queue] Message ID 2333 delivered successfully.
+INFO 2026-11-19 15:11:55,784 services 862 135767344709952 [Queue] Message enqueued: ID 2334 to 919053117152
+INFO 2026-11-19 15:11:56,030 services 887 135767344709952 [Queue] Message enqueued: ID 2335 to 919053117152
+INFO 2026-11-19 15:11:57,326 services 862 135767297889984 [Queue] Message ID 2334 delivered successfully.
+INFO 2026-11-19 15:11:57,367 services 887 135767297889984 [Queue] Message ID 2335 delivered successfully.
+INFO 2026-11-19 15:16:25,945 services 887 135767344709952 [Queue] Message enqueued: ID 2336 to 919053117152
+INFO 2026-11-19 15:16:26,609 services 887 135767297889984 [Queue] Message ID 2336 delivered successfully.
+INFO 2026-11-19 16:04:51,095 services 874 135767344709952 [Queue] Message enqueued: ID 2337 to 918168741217
+INFO 2026-11-19 16:04:52,731 services 874 135767297889984 [Queue] Message ID 2337 delivered successfully.
+INFO 2026-11-19 16:34:38,565 services 887 135767344709952 [Queue] Message enqueued: ID 2338 to 917056641815
+INFO 2026-11-19 16:34:40,059 services 887 135767297889984 [Queue] Message ID 2338 delivered successfully.
+INFO 2026-11-19 16:43:53,768 services 874 135767344709952 [Queue] Message enqueued: ID 2339 to 919050606250
+INFO 2026-11-19 16:43:55,399 services 874 135767297889984 [Queue] Message ID 2339 delivered successfully.
+INFO 2026-11-19 16:44:48,528 services 887 135767344709952 [Queue] Message enqueued: ID 2340 to 919050606250
+INFO 2026-11-19 16:44:49,197 services 887 135767297889984 [Queue] Message ID 2340 delivered successfully.
+INFO 2026-11-19 16:48:07,753 services 887 135767344709952 [Queue] Message enqueued: ID 2341 to 919050606250
+INFO 2026-11-19 16:48:08,387 services 887 135767297889984 [Queue] Message ID 2341 delivered successfully.
+INFO 2026-11-19 16:49:53,772 services 887 135767344709952 [Queue] Message enqueued: ID 2342 to 919050606250
+INFO 2026-11-19 16:49:55,265 services 887 135767297889984 [Queue] Message ID 2342 delivered successfully.
+INFO 2026-11-20 11:57:03,397 services 887 135767344709952 [Queue] Message enqueued: ID 2343 to 919315569919
+INFO 2026-11-20 11:57:04,980 services 887 135767297889984 [Queue] Message ID 2343 delivered successfully.
+INFO 2026-11-20 14:46:10,358 services 862 135767344709952 [Queue] Message enqueued: ID 2344 to 917419555310
+INFO 2026-11-20 14:46:12,391 services 862 135767297889984 [Queue] Message ID 2344 delivered successfully.
+INFO 2026-11-20 15:19:39,196 services 862 135767344709952 [Queue] Message enqueued: ID 2345 to 919050606250
+INFO 2026-11-20 15:19:40,681 services 862 135767297889984 [Queue] Message ID 2345 delivered successfully.
+INFO 2026-11-20 15:22:23,960 services 887 135767344709952 [Queue] Message enqueued: ID 2346 to 919896065068
+INFO 2026-11-20 15:22:25,190 services 887 135767297889984 [Queue] Message ID 2346 delivered successfully.
+INFO 2026-11-20 16:51:09,176 services 862 135767344709952 [Queue] Message enqueued: ID 2347 to 917419555310
+INFO 2026-11-20 16:51:11,026 services 862 135767297889984 [Queue] Message ID 2347 delivered successfully.
+INFO 2026-11-20 17:02:28,598 services 887 135767344709952 [Queue] Message enqueued: ID 2348 to 919518146411
+INFO 2026-11-20 17:02:30,260 services 887 135767297889984 [Queue] Message ID 2348 delivered successfully.
+INFO 2026-11-20 18:01:49,507 services 887 135767344709952 [Queue] Message enqueued: ID 2349 to 917419555310
+INFO 2026-11-20 18:01:51,079 services 887 135767297889984 [Queue] Message ID 2349 delivered successfully.
+INFO 2026-11-20 18:03:12,533 services 887 135767344709952 [Queue] Message enqueued: ID 2350 to 919896065068
+INFO 2026-11-20 18:03:13,661 services 887 135767297889984 [Queue] Message ID 2350 delivered successfully.
+INFO 2026-11-20 18:05:59,957 services 862 135767344709952 [Queue] Message enqueued: ID 2351 to 917419555310
+INFO 2026-11-20 18:06:00,745 services 862 135767297889984 [Queue] Message ID 2351 delivered successfully.
+INFO 2026-11-20 18:35:53,734 services 874 135767344709952 [Queue] Message enqueued: ID 2352 to 918950046442
+INFO 2026-11-20 18:35:55,319 services 874 135767297889984 [Queue] Message ID 2352 delivered successfully.
+INFO 2026-11-21 10:02:37,342 services 874 135767344709952 [Queue] Message enqueued: ID 2353 to 919466462508
+INFO 2026-11-21 10:02:38,904 services 874 135767297889984 [Queue] Message ID 2353 delivered successfully.
+INFO 2026-11-21 10:17:11,767 services 887 135767344709952 [Queue] Message enqueued: ID 2354 to 919896065068
+INFO 2026-11-21 10:17:13,159 services 887 135767297889984 [Queue] Message ID 2354 delivered successfully.
+INFO 2026-11-21 10:54:22,859 services 862 135767344709952 [Queue] Message enqueued: ID 2355 to 918814070809
+INFO 2026-11-21 10:54:24,519 services 862 135767297889984 [Queue] Message ID 2355 delivered successfully.
+INFO 2026-11-21 11:18:58,277 services 862 135767344709952 [Queue] Message enqueued: ID 2356 to 919466304080
+INFO 2026-11-21 11:18:59,544 services 862 135767297889984 [Queue] Message ID 2356 delivered successfully.
+INFO 2026-11-21 11:26:04,189 services 862 135767344709952 [Queue] Message enqueued: ID 2357 to 918814070809
+INFO 2026-11-21 11:26:05,644 services 862 135767297889984 [Queue] Message ID 2357 delivered successfully.
+INFO 2026-11-21 11:33:36,420 services 887 135767344709952 [Queue] Message enqueued: ID 2358 to 919466304080
+INFO 2026-11-21 11:33:37,684 services 887 135767297889984 [Queue] Message ID 2358 delivered successfully.
+INFO 2026-11-21 11:59:17,128 services 887 135767344709952 [Queue] Message enqueued: ID 2359 to 919466462508
+INFO 2026-11-21 11:59:18,864 services 887 135767297889984 [Queue] Message ID 2359 delivered successfully.
+INFO 2026-11-21 12:10:24,402 services 887 135767344709952 [Queue] Message enqueued: ID 2360 to 919416942810
+INFO 2026-11-21 12:10:25,988 services 887 135767297889984 [Queue] Message ID 2360 delivered successfully.
+INFO 2026-11-21 12:35:07,581 services 874 135767344709952 [Queue] Message enqueued: ID 2361 to 919253569390
+INFO 2026-11-21 12:35:09,165 services 874 135767297889984 [Queue] Message ID 2361 delivered successfully.
+INFO 2026-11-21 12:37:14,298 services 874 135767344709952 [Queue] Message enqueued: ID 2362 to 919253569390
+INFO 2026-11-21 12:37:14,924 services 874 135767297889984 [Queue] Message ID 2362 delivered successfully.
+INFO 2026-11-21 13:44:55,295 services 862 135767344709952 [Queue] Message enqueued: ID 2363 to 919812199992
+INFO 2026-11-21 13:44:56,654 services 862 135767297889984 [Queue] Message ID 2363 delivered successfully.
+INFO 2026-11-21 14:02:33,600 services 887 135767344709952 [Queue] Message enqueued: ID 2364 to 918950046442
+INFO 2026-11-21 14:02:34,868 services 887 135767297889984 [Queue] Message ID 2364 delivered successfully.
+INFO 2026-11-21 14:03:06,753 services 862 135767344709952 [Queue] Message enqueued: ID 2365 to 919466321545
+INFO 2026-11-21 14:03:07,762 services 862 135767297889984 [Queue] Message ID 2365 delivered successfully.
+INFO 2026-11-21 14:20:05,557 services 887 135767344709952 [Queue] Message enqueued: ID 2366 to 918950181158
+INFO 2026-11-21 14:20:06,978 services 887 135767297889984 [Queue] Message ID 2366 delivered successfully.
+INFO 2026-11-21 15:12:08,711 services 862 135767344709952 [Queue] Message enqueued: ID 2367 to 918571090533
+INFO 2026-11-21 15:12:10,139 services 862 135767297889984 [Queue] Message ID 2367 delivered successfully.
+INFO 2026-11-21 15:13:18,364 services 862 135767344709952 [Queue] Message enqueued: ID 2368 to 918571090533
+INFO 2026-11-21 15:13:18,933 services 862 135767297889984 [Queue] Message ID 2368 delivered successfully.
+INFO 2026-11-21 15:18:46,722 services 887 135767344709952 [Queue] Message enqueued: ID 2369 to 918571090533
+INFO 2026-11-21 15:18:48,193 services 887 135767297889984 [Queue] Message ID 2369 delivered successfully.
+INFO 2026-11-21 15:30:42,461 services 887 135767344709952 [Queue] Message enqueued: ID 2370 to 919406218767
+INFO 2026-11-21 15:30:43,752 services 887 135767297889984 [Queue] Message ID 2370 delivered successfully.
+INFO 2026-11-21 16:38:01,508 services 887 135767344709952 [Queue] Message enqueued: ID 2371 to 919588598514
+INFO 2026-11-21 16:38:02,955 services 887 135767297889984 [Queue] Message ID 2371 delivered successfully.
+INFO 2026-11-21 16:42:04,364 services 887 135767344709952 [Queue] Message enqueued: ID 2372 to 919588598514
+INFO 2026-11-21 16:42:04,988 services 887 135767297889984 [Queue] Message ID 2372 delivered successfully.
+INFO 2026-11-21 16:49:28,515 services 874 135767344709952 [Queue] Message enqueued: ID 2373 to 919315569919
+INFO 2026-11-21 16:49:29,884 services 874 135767297889984 [Queue] Message ID 2373 delivered successfully.
+INFO 2026-11-21 17:50:04,814 services 887 135767344709952 [Queue] Message enqueued: ID 2374 to 919406218767
+INFO 2026-11-21 17:50:06,136 services 887 135767297889984 [Queue] Message ID 2374 delivered successfully.
+INFO 2026-11-21 19:13:15,397 services 862 135767344709952 [Queue] Message enqueued: ID 2375 to 919050606250
+INFO 2026-11-21 19:13:16,690 services 862 135767297889984 [Queue] Message ID 2375 delivered successfully.
+INFO 2026-11-22 10:13:42,521 services 862 135767344709952 [Queue] Message enqueued: ID 2376 to 919416942810
+INFO 2026-11-22 10:13:44,124 services 862 135767297889984 [Queue] Message ID 2376 delivered successfully.
+INFO 2026-11-22 10:43:12,183 services 862 135767344709952 [Queue] Message enqueued: ID 2377 to 919813195725
+INFO 2026-11-22 10:43:13,455 services 862 135767297889984 [Queue] Message ID 2377 delivered successfully.
+INFO 2026-11-22 11:05:46,767 services 862 135767344709952 [Queue] Message enqueued: ID 2378 to 919466462508
+INFO 2026-11-22 11:05:48,062 services 862 135767297889984 [Queue] Message ID 2378 delivered successfully.
+INFO 2026-11-22 11:08:05,135 services 862 135767344709952 [Queue] Message enqueued: ID 2379 to 919050606250
+INFO 2026-11-22 11:08:06,217 services 862 135767297889984 [Queue] Message ID 2379 delivered successfully.
+INFO 2026-11-22 11:15:02,242 services 887 135767344709952 [Queue] Message enqueued: ID 2380 to 919729004223
+INFO 2026-11-22 11:15:03,499 services 887 135767297889984 [Queue] Message ID 2380 delivered successfully.
+INFO 2026-11-22 11:21:03,471 services 862 135767344709952 [Queue] Message enqueued: ID 2381 to 919416942810
+INFO 2026-11-22 11:21:04,839 services 862 135767297889984 [Queue] Message ID 2381 delivered successfully.
+INFO 2026-11-22 11:21:40,798 services 887 135767344709952 [Queue] Message enqueued: ID 2382 to 919416942810
+INFO 2026-11-22 11:21:41,277 services 887 135767297889984 [Queue] Message ID 2382 delivered successfully.
+INFO 2026-11-22 13:46:14,158 services 862 135767344709952 [Queue] Message enqueued: ID 2383 to 919416942810
+INFO 2026-11-22 13:46:15,771 services 862 135767297889984 [Queue] Message ID 2383 delivered successfully.
+INFO 2026-11-22 13:54:37,390 services 887 135767344709952 [Queue] Message enqueued: ID 2384 to 919416942810
+INFO 2026-11-22 13:54:38,788 services 887 135767297889984 [Queue] Message ID 2384 delivered successfully.
+INFO 2026-11-22 17:23:11,694 services 887 135767344709952 [Queue] Message enqueued: ID 2385 to 919416942810
+INFO 2026-11-22 17:23:13,104 services 887 135767297889984 [Queue] Message ID 2385 delivered successfully.
+INFO 2026-11-23 10:35:27,612 services 862 135767344709952 [Queue] Message enqueued: ID 2386 to 919416189912
+INFO 2026-11-23 10:35:29,439 services 862 135767297889984 [Queue] Message ID 2386 delivered successfully.
+INFO 2026-11-23 12:14:14,907 services 887 135767344709952 [Queue] Message enqueued: ID 2387 to 919992471256
+INFO 2026-11-23 12:14:16,370 services 887 135767297889984 [Queue] Message ID 2387 delivered successfully.
+INFO 2026-11-23 12:15:54,014 services 862 135767344709952 [Queue] Message enqueued: ID 2388 to 919518146411
+INFO 2026-11-23 12:15:55,055 services 862 135767297889984 [Queue] Message ID 2388 delivered successfully.
+INFO 2026-11-23 12:36:31,962 services 887 135767344709952 [Queue] Message enqueued: ID 2389 to 919991527151
+INFO 2026-11-23 12:36:33,733 services 887 135767297889984 [Queue] Message ID 2389 delivered successfully.
+INFO 2026-11-23 12:41:31,139 services 887 135767344709952 [Queue] Message enqueued: ID 2390 to 917027101717
+INFO 2026-11-23 12:41:32,099 services 887 135767297889984 [Queue] Message ID 2390 delivered successfully.
+INFO 2026-11-23 13:51:52,230 services 862 135767344709952 [Queue] Message enqueued: ID 2391 to 919991527151
+INFO 2026-11-23 13:51:53,477 services 862 135767297889984 [Queue] Message ID 2391 delivered successfully.
+INFO 2026-11-23 13:52:51,808 services 874 135767344709952 [Queue] Message enqueued: ID 2392 to 919991527151
+INFO 2026-11-23 13:52:52,346 services 874 135767297889984 [Queue] Message ID 2392 delivered successfully.
+INFO 2026-11-23 14:06:31,081 services 887 135767344709952 [Queue] Message enqueued: ID 2393 to 919068411732
+INFO 2026-11-23 14:06:32,393 services 887 135767297889984 [Queue] Message ID 2393 delivered successfully.
+INFO 2026-11-23 14:32:27,484 services 862 135767344709952 [Queue] Message enqueued: ID 2394 to 919068411732
+INFO 2026-11-23 14:32:28,605 services 862 135767297889984 [Queue] Message ID 2394 delivered successfully.
+INFO 2026-11-23 15:51:23,620 services 874 135767344709952 [Queue] Message enqueued: ID 2395 to 919992471256
+INFO 2026-11-23 15:51:24,845 services 874 135767297889984 [Queue] Message ID 2395 delivered successfully.
+INFO 2026-11-23 17:32:40,570 services 862 135767344709952 [Queue] Message enqueued: ID 2396 to 919416189912
+INFO 2026-11-23 17:32:42,277 services 862 135767297889984 [Queue] Message ID 2396 delivered successfully.
+INFO 2026-11-23 17:57:04,526 services 887 135767344709952 [Queue] Message enqueued: ID 2397 to 918295548220
+INFO 2026-11-23 17:57:05,719 services 887 135767297889984 [Queue] Message ID 2397 delivered successfully.
+INFO 2026-11-23 18:28:42,575 services 862 135767344709952 [Queue] Message enqueued: ID 2398 to 919068598000
+INFO 2026-11-23 18:28:43,799 services 862 135767297889984 [Queue] Message ID 2398 delivered successfully.
+INFO 2026-11-23 19:01:17,606 services 874 135767344709952 [Queue] Message enqueued: ID 2399 to 919466462508
+INFO 2026-11-23 19:01:18,783 services 874 135767297889984 [Queue] Message ID 2399 delivered successfully.
+INFO 2026-11-24 08:59:15,418 services 862 135767344709952 [Queue] Message enqueued: ID 2400 to 919812666676
+INFO 2026-11-24 08:59:16,728 services 862 135767297889984 [Queue] Message ID 2400 delivered successfully.
+INFO 2026-11-24 11:11:12,044 services 862 135767344709952 [Queue] Message enqueued: ID 2401 to 919050205943
+INFO 2026-11-24 11:11:13,477 services 862 135767297889984 [Queue] Message ID 2401 delivered successfully.
+INFO 2026-11-24 11:11:38,355 services 874 135767344709952 [Queue] Message enqueued: ID 2402 to 919050205943
+INFO 2026-11-24 11:11:38,934 services 874 135767297889984 [Queue] Message ID 2402 delivered successfully.
+INFO 2026-11-24 11:54:58,432 services 887 135767344709952 [Queue] Message enqueued: ID 2403 to 919518146411
+INFO 2026-11-24 11:54:59,890 services 887 135767297889984 [Queue] Message ID 2403 delivered successfully.
+INFO 2026-11-24 12:44:35,935 services 887 135767344709952 [Queue] Message enqueued: ID 2404 to 919466012400
+INFO 2026-11-24 12:44:37,652 services 887 135767297889984 [Queue] Message ID 2404 delivered successfully.
+INFO 2026-11-24 13:13:18,624 services 887 135767344709952 [Queue] Message enqueued: ID 2405 to 919416189912
+INFO 2026-11-24 13:13:19,929 services 887 135767297889984 [Queue] Message ID 2405 delivered successfully.
+INFO 2026-11-24 13:19:21,057 services 862 135767344709952 [Queue] Message enqueued: ID 2406 to 919416189912
+INFO 2026-11-24 13:19:22,378 services 862 135767297889984 [Queue] Message ID 2406 delivered successfully.
+INFO 2026-11-24 14:23:33,256 services 874 135767344709952 [Queue] Message enqueued: ID 2407 to 918685919413
+INFO 2026-11-24 14:23:34,662 services 874 135767297889984 [Queue] Message ID 2407 delivered successfully.
+INFO 2026-11-24 14:29:25,214 services 874 135767344709952 [Queue] Message enqueued: ID 2408 to 918685919413
+INFO 2026-11-24 14:29:26,605 services 874 135767297889984 [Queue] Message ID 2408 delivered successfully.
+INFO 2026-11-24 14:29:52,135 services 862 135767344709952 [Queue] Message enqueued: ID 2409 to 918685919413
+INFO 2026-11-24 14:29:52,697 services 862 135767297889984 [Queue] Message ID 2409 delivered successfully.
+INFO 2026-11-24 14:36:56,615 services 874 135767344709952 [Queue] Message enqueued: ID 2410 to 919466012400
+INFO 2026-11-24 14:36:57,892 services 874 135767297889984 [Queue] Message ID 2410 delivered successfully.
+INFO 2026-11-24 15:39:04,917 services 874 135767344709952 [Queue] Message enqueued: ID 2411 to 919466797552
+INFO 2026-11-24 15:39:06,505 services 874 135767297889984 [Queue] Message ID 2411 delivered successfully.
+INFO 2026-11-24 15:46:02,837 services 874 135767344709952 [Queue] Message enqueued: ID 2412 to 919812376552
+INFO 2026-11-24 15:46:04,265 services 874 135767297889984 [Queue] Message ID 2412 delivered successfully.
+INFO 2026-11-24 16:44:01,088 services 874 135767344709952 [Queue] Message enqueued: ID 2413 to 919416189912
+INFO 2026-11-24 16:44:02,742 services 874 135767297889984 [Queue] Message ID 2413 delivered successfully.
+INFO 2026-11-24 17:00:36,203 services 887 135767344709952 [Queue] Message enqueued: ID 2414 to 919406218767
+INFO 2026-11-24 17:00:37,493 services 887 135767297889984 [Queue] Message ID 2414 delivered successfully.
+INFO 2026-11-24 17:02:20,513 services 874 135767344709952 [Queue] Message enqueued: ID 2415 to 917496803758
+INFO 2026-11-24 17:02:21,600 services 874 135767297889984 [Queue] Message ID 2415 delivered successfully.
+INFO 2026-11-24 17:03:06,704 services 862 135767344709952 [Queue] Message enqueued: ID 2416 to 918708378509
+INFO 2026-11-24 17:03:07,845 services 862 135767297889984 [Queue] Message ID 2416 delivered successfully.
+INFO 2026-11-24 17:33:08,194 services 862 135767344709952 [Queue] Message enqueued: ID 2417 to 919812376552
+INFO 2026-11-24 17:33:09,637 services 862 135767297889984 [Queue] Message ID 2417 delivered successfully.
+INFO 2026-11-24 17:40:41,215 services 862 135767344709952 [Queue] Message enqueued: ID 2418 to 918685817616
+INFO 2026-11-24 17:40:42,533 services 862 135767297889984 [Queue] Message ID 2418 delivered successfully.
+INFO 2026-11-24 18:55:31,135 services 862 135767344709952 [Queue] Message enqueued: ID 2419 to 919996514624
+INFO 2026-11-24 18:55:32,456 services 862 135767297889984 [Queue] Message ID 2419 delivered successfully.
+INFO 2026-11-25 10:05:08,658 services 862 135767344709952 [Queue] Message enqueued: ID 2420 to 918506094001
+INFO 2026-11-25 10:05:10,227 services 862 135767297889984 [Queue] Message ID 2420 delivered successfully.
+INFO 2026-11-25 11:51:25,889 services 874 135767344709952 [Queue] Message enqueued: ID 2421 to 917015129533
+INFO 2026-11-25 11:51:27,728 services 874 135767297889984 [Queue] Message ID 2421 delivered successfully.
+INFO 2026-11-25 11:57:05,799 services 887 135767344709952 [Queue] Message enqueued: ID 2422 to 919812199992
+INFO 2026-11-25 11:57:07,309 services 887 135767297889984 [Queue] Message ID 2422 delivered successfully.
+INFO 2026-11-25 12:22:21,789 services 862 135767344709952 [Queue] Message enqueued: ID 2423 to 919254797617
+INFO 2026-11-25 12:22:23,569 services 862 135767297889984 [Queue] Message ID 2423 delivered successfully.
+INFO 2026-11-25 12:52:16,487 services 887 135767344709952 [Queue] Message enqueued: ID 2424 to 919254797617
+INFO 2026-11-25 12:52:18,010 services 887 135767297889984 [Queue] Message ID 2424 delivered successfully.
+INFO 2026-11-25 13:21:41,466 services 862 135767344709952 [Queue] Message enqueued: ID 2425 to 919416189912
+INFO 2026-11-25 13:21:42,904 services 862 135767297889984 [Queue] Message ID 2425 delivered successfully.
+INFO 2026-11-25 13:53:41,721 services 887 135767344709952 [Queue] Message enqueued: ID 2426 to 919812199992
+INFO 2026-11-25 13:53:43,059 services 887 135767297889984 [Queue] Message ID 2426 delivered successfully.
+INFO 2026-11-25 16:14:47,202 services 887 135767344709952 [Queue] Message enqueued: ID 2427 to 919813700056
+INFO 2026-11-25 16:14:48,642 services 887 135767297889984 [Queue] Message ID 2427 delivered successfully.
+INFO 2026-11-25 16:25:22,044 services 862 135767344709952 [Queue] Message enqueued: ID 2428 to 919896326757
+INFO 2026-11-25 16:25:23,488 services 862 135767297889984 [Queue] Message ID 2428 delivered successfully.
+INFO 2026-11-25 16:57:31,298 services 862 135767344709952 [Queue] Message enqueued: ID 2429 to 919466928000
+INFO 2026-11-25 16:57:32,662 services 862 135767297889984 [Queue] Message ID 2429 delivered successfully.
+INFO 2026-11-25 17:48:25,777 services 874 135767344709952 [Queue] Message enqueued: ID 2430 to 919813700056
+INFO 2026-11-25 17:48:27,457 services 874 135767297889984 [Queue] Message ID 2430 delivered successfully.
+INFO 2026-11-25 18:26:02,527 services 887 135767344709952 [Queue] Message enqueued: ID 2431 to 919068414197
+INFO 2026-11-25 18:26:04,318 services 887 135767297889984 [Queue] Message ID 2431 delivered successfully.
+INFO 2026-11-25 18:44:20,876 services 874 135767344709952 [Queue] Message enqueued: ID 2432 to 918053377121
+INFO 2026-11-25 18:44:22,388 services 874 135767297889984 [Queue] Message ID 2432 delivered successfully.
+INFO 2026-11-26 11:21:33,375 services 887 135767344709952 [Queue] Message enqueued: ID 2433 to 918950046442
+INFO 2026-11-26 11:21:35,045 services 887 135767297889984 [Queue] Message ID 2433 delivered successfully.
+INFO 2026-11-26 11:50:52,485 services 862 135767344709952 [Queue] Message enqueued: ID 2434 to 919050205943
+INFO 2026-11-26 11:50:54,226 services 862 135767297889984 [Queue] Message ID 2434 delivered successfully.
+INFO 2026-11-26 13:41:01,512 services 874 135767344709952 [Queue] Message enqueued: ID 2435 to 919406218767
+INFO 2026-11-26 13:41:03,286 services 874 135767297889984 [Queue] Message ID 2435 delivered successfully.
+INFO 2026-11-26 18:31:13,874 services 862 135767344709952 [Queue] Message enqueued: ID 2436 to 918950181158
+INFO 2026-11-26 18:31:14,535 services 887 135767344709952 [Queue] Message enqueued: ID 2437 to 918950181158
+INFO 2026-11-26 18:31:15,591 services 887 135767297889984 [Queue] Message ID 2437 delivered successfully.
+INFO 2026-11-26 18:31:15,596 services 862 135767297889984 [Queue] Message ID 2436 delivered successfully.
+INFO 2026-11-27 11:46:34,563 services 874 135767344709952 [Queue] Message enqueued: ID 2438 to 917015129533
+INFO 2026-11-27 11:46:36,264 services 874 135767297889984 [Queue] Message ID 2438 delivered successfully.
+INFO 2026-11-27 12:29:43,910 services 887 135767344709952 [Queue] Message enqueued: ID 2439 to 919306969687
+INFO 2026-11-27 12:29:45,516 services 887 135767297889984 [Queue] Message ID 2439 delivered successfully.
+INFO 2026-11-27 13:24:18,115 services 874 135767344709952 [Queue] Message enqueued: ID 2440 to 917419555310
+INFO 2026-11-27 13:24:19,752 services 874 135767297889984 [Queue] Message ID 2440 delivered successfully.
+INFO 2026-11-27 13:49:56,327 services 874 135767344709952 [Queue] Message enqueued: ID 2441 to 917419555310
+INFO 2026-11-27 13:49:57,870 services 874 135767297889984 [Queue] Message ID 2441 delivered successfully.
+INFO 2026-11-27 14:10:13,492 services 887 135767344709952 [Queue] Message enqueued: ID 2442 to 918950181158
+INFO 2026-11-27 14:10:14,965 services 887 135767297889984 [Queue] Message ID 2442 delivered successfully.
+INFO 2026-11-27 14:35:10,808 services 874 135767344709952 [Queue] Message enqueued: ID 2443 to 918295548220
+INFO 2026-11-27 14:35:12,471 services 874 135767297889984 [Queue] Message ID 2443 delivered successfully.
+INFO 2026-11-27 16:36:05,908 services 887 135767344709952 [Queue] Message enqueued: ID 2444 to 919315569919
+INFO 2026-11-27 16:36:07,822 services 887 135767297889984 [Queue] Message ID 2444 delivered successfully.
+INFO 2026-11-27 17:29:58,560 services 874 135767344709952 [Queue] Message enqueued: ID 2445 to 919466891026
+INFO 2026-11-27 17:30:00,260 services 874 135767297889984 [Queue] Message ID 2445 delivered successfully.
+INFO 2026-11-27 17:31:09,184 services 887 135767344709952 [Queue] Message enqueued: ID 2446 to 919466891026
+INFO 2026-11-27 17:31:09,994 services 887 135767297889984 [Queue] Message ID 2446 delivered successfully.
+INFO 2026-11-27 18:12:00,699 services 874 135767344709952 [Queue] Message enqueued: ID 2447 to 918708435835
+INFO 2026-11-27 18:12:02,220 services 874 135767297889984 [Queue] Message ID 2447 delivered successfully.
+INFO 2026-11-27 18:13:00,645 services 874 135767344709952 [Queue] Message enqueued: ID 2448 to 918708435833
+INFO 2026-11-27 18:13:01,958 services 874 135767297889984 [Queue] Message ID 2448 delivered successfully.
+INFO 2026-11-27 18:25:30,780 services 887 135767344709952 [Queue] Message enqueued: ID 2449 to 918685817616
+INFO 2026-11-27 18:25:32,416 services 887 135767297889984 [Queue] Message ID 2449 delivered successfully.
+INFO 2026-11-27 18:38:26,652 services 874 135767344709952 [Queue] Message enqueued: ID 2450 to 918199845352
+INFO 2026-11-27 18:38:28,169 services 874 135767297889984 [Queue] Message ID 2450 delivered successfully.
+INFO 2026-11-28 09:46:45,514 services 887 135767344709952 [Queue] Message enqueued: ID 2451 to 916280436329
+INFO 2026-11-28 09:46:47,243 services 887 135767297889984 [Queue] Message ID 2451 delivered successfully.
+INFO 2026-11-28 11:37:17,075 services 862 135767344709952 [Queue] Message enqueued: ID 2452 to 919354864180
+INFO 2026-11-28 11:37:18,977 services 862 135767297889984 [Queue] Message ID 2452 delivered successfully.
+INFO 2026-11-28 13:39:20,756 services 862 135767344709952 [Queue] Message enqueued: ID 2453 to 918684897323
+INFO 2026-11-28 13:39:22,646 services 862 135767297889984 [Queue] Message ID 2453 delivered successfully.
+INFO 2026-11-28 16:50:54,923 services 874 135767344709952 [Queue] Message enqueued: ID 2454 to 919518146411
+INFO 2026-11-28 16:50:57,189 services 874 135767297889984 [Queue] Message ID 2454 delivered successfully.
+INFO 2026-11-28 16:51:56,264 services 887 135767344709952 [Queue] Message enqueued: ID 2455 to 919050205943
+INFO 2026-11-28 16:51:57,505 services 887 135767297889984 [Queue] Message ID 2455 delivered successfully.
+INFO 2026-11-28 18:39:33,888 services 887 135767344709952 [Queue] Message enqueued: ID 2456 to 919728367082
+INFO 2026-11-28 18:39:35,621 services 887 135767297889984 [Queue] Message ID 2456 delivered successfully.
+INFO 2026-11-28 18:41:57,719 services 874 135767344709952 [Queue] Message enqueued: ID 2457 to 919728367082
+INFO 2026-11-28 18:41:58,394 services 874 135767297889984 [Queue] Message ID 2457 delivered successfully.
+INFO 2026-11-28 20:29:40,448 services 874 135767344709952 [Queue] Message enqueued: ID 2458 to 919518146411
+INFO 2026-11-28 20:29:42,160 services 874 135767297889984 [Queue] Message ID 2458 delivered successfully.
+INFO 2026-11-29 09:24:07,809 services 887 135767344709952 [Queue] Message enqueued: ID 2459 to 916280436329
+INFO 2026-11-29 09:24:09,611 services 887 135767297889984 [Queue] Message ID 2459 delivered successfully.
+INFO 2026-11-29 11:03:59,859 services 874 135767344709952 [Queue] Message enqueued: ID 2460 to 919518146411
+INFO 2026-11-29 11:04:01,443 services 874 135767297889984 [Queue] Message ID 2460 delivered successfully.
+INFO 2026-11-29 11:19:18,841 services 887 135767344709952 [Queue] Message enqueued: ID 2461 to 919518146411
+INFO 2026-11-29 11:19:20,515 services 887 135767297889984 [Queue] Message ID 2461 delivered successfully.
+INFO 2026-11-29 12:51:24,942 services 862 135767344709952 [Queue] Message enqueued: ID 2462 to 919518146411
+INFO 2026-11-29 12:51:26,447 services 862 135767297889984 [Queue] Message ID 2462 delivered successfully.
+INFO 2026-11-29 13:44:47,531 services 874 135767344709952 [Queue] Message enqueued: ID 2463 to 917015129533
+INFO 2026-11-29 13:44:49,116 services 874 135767297889984 [Queue] Message ID 2463 delivered successfully.
+INFO 2026-11-29 16:01:14,895 services 887 135767344709952 [Queue] Message enqueued: ID 2464 to 919992471256
+INFO 2026-11-29 16:01:16,503 services 887 135767297889984 [Queue] Message ID 2464 delivered successfully.
+INFO 2026-11-29 16:11:05,520 services 874 135767344709952 [Queue] Message enqueued: ID 2465 to 919992471256
+INFO 2026-11-29 16:11:07,136 services 874 135767297889984 [Queue] Message ID 2465 delivered successfully.
+INFO 2026-11-29 18:04:10,082 services 887 135767344709952 [Queue] Message enqueued: ID 2466 to 919540405095
+INFO 2026-11-29 18:04:11,774 services 887 135767297889984 [Queue] Message ID 2466 delivered successfully.
+INFO 2026-11-29 18:21:10,267 services 874 135767344709952 [Queue] Message enqueued: ID 2467 to 919518146411
+INFO 2026-11-29 18:21:11,872 services 874 135767297889984 [Queue] Message ID 2467 delivered successfully.
+INFO 2026-11-30 08:44:19,087 services 874 135767344709952 [Queue] Message enqueued: ID 2468 to 918708378509
+INFO 2026-11-30 08:44:20,788 services 874 135767297889984 [Queue] Message ID 2468 delivered successfully.
+INFO 2026-11-30 08:45:08,235 services 887 135767344709952 [Queue] Message enqueued: ID 2469 to 918708378509
+INFO 2026-11-30 08:45:08,962 services 887 135767297889984 [Queue] Message ID 2469 delivered successfully.
+INFO 2026-11-30 10:21:16,610 services 874 135767344709952 [Queue] Message enqueued: ID 2470 to 919812199992
+INFO 2026-11-30 10:21:18,091 services 874 135767297889984 [Queue] Message ID 2470 delivered successfully.
+INFO 2026-11-30 10:29:14,115 services 874 135767344709952 [Queue] Message enqueued: ID 2471 to 919812199992
+INFO 2026-11-30 10:29:15,580 services 874 135767297889984 [Queue] Message ID 2471 delivered successfully.
+INFO 2026-11-30 10:43:24,094 services 862 135767344709952 [Queue] Message enqueued: ID 2472 to 919518146411
+INFO 2026-11-30 10:43:25,673 services 862 135767297889984 [Queue] Message ID 2472 delivered successfully.
+INFO 2026-11-30 12:45:24,489 services 887 135767344709952 [Queue] Message enqueued: ID 2473 to 919466304080
+INFO 2026-11-30 12:45:26,376 services 887 135767297889984 [Queue] Message ID 2473 delivered successfully.
+INFO 2026-11-30 13:43:17,423 services 874 135767344709952 [Queue] Message enqueued: ID 2474 to 919518146411
+INFO 2026-11-30 13:43:20,114 services 874 135767297889984 [Queue] Message ID 2474 delivered successfully.
+INFO 2026-11-30 14:43:09,265 services 887 135767344709952 [Queue] Message enqueued: ID 2475 to 919068411732
+INFO 2026-11-30 14:43:11,264 services 887 135767297889984 [Queue] Message ID 2475 delivered successfully.
+INFO 2026-11-30 14:48:55,784 services 862 135767344709952 [Queue] Message enqueued: ID 2476 to 919068411732
+INFO 2026-11-30 14:48:58,170 services 862 135767297889984 [Queue] Message ID 2476 delivered successfully.
+INFO 2026-11-30 17:33:47,009 services 874 135767344709952 [Queue] Message enqueued: ID 2477 to 919416189912
+INFO 2026-11-30 17:33:48,941 services 874 135767297889984 [Queue] Message ID 2477 delivered successfully.
