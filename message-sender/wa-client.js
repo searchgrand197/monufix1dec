@@ -15,7 +15,6 @@ const pino = require('pino');
 const {
   makeWASocket,
   useMultiFileAuthState,
-  fetchLatestBaileysVersion,
   fetchLatestWaWebVersion,
   makeCacheableSignalKeyStore,
   DisconnectReason,
@@ -24,6 +23,9 @@ const {
 
 const AUTH_DIR = path.join(__dirname, '.baileys_auth');
 const MAX_RECONNECT_DELAY_MS = 30000;
+// Used only when web.whatsapp.com cannot be reached. A stale Baileys default
+// is rejected with 405 and never produces a QR.
+const PINNED_WA_VERSION = [2, 3000, 1056658690];
 
 class WhatsAppClient {
   constructor({ log } = {}) {
@@ -191,9 +193,8 @@ class WhatsAppClient {
       this.log(`live WhatsApp Web revision ${live.version.join('.')}`);
       return live.version;
     }
-    const fallback = await fetchLatestBaileysVersion();
-    this.log(`live WhatsApp Web revision unavailable, using Baileys ${fallback.version.join('.')}`);
-    return fallback.version;
+    this.log(`live WhatsApp Web revision unavailable, using pinned ${PINNED_WA_VERSION.join('.')}`);
+    return PINNED_WA_VERSION;
   }
 
   async _closeSocket() {

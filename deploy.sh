@@ -105,9 +105,11 @@ else
   echo "Code updated. Restart the app process if it is not managed by systemd."
 fi
 
-if pgrep -f "$APP_DIR/message-sender/server.js" >/dev/null 2>&1; then
-  pkill -f "$APP_DIR/message-sender/server.js" || true
-  echo "Stopped WhatsApp sender so the app can start it again"
+# An old sender keeps port 8787 and the new code never loads, so no QR appears.
+if command -v fuser >/dev/null 2>&1; then
+  fuser -k 8787/tcp >/dev/null 2>&1 || true
 fi
+pkill -f "message-sender/server.js" >/dev/null 2>&1 || true
+echo "Stopped any WhatsApp sender on port 8787"
 
 echo "Deploy finished. VPS database was kept at $APP_DIR/db.sqlite3"
