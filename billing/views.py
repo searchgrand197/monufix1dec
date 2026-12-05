@@ -344,7 +344,10 @@ class WhatsAppStatusView(APIView):
         from messaging import whatsapp_runtime
 
         try:
-            whatsapp_runtime.ensure_whatsapp_sender_running()
+            # Only auto-spawn when enabled. Polling this page must not start
+            # competing Node processes that peg CPU on small VPS hosts.
+            if getattr(settings, "WHATSAPP_AUTO_START", True):
+                whatsapp_runtime.ensure_whatsapp_sender_running()
             res = requests.get(f"{base_url}/api/status", timeout=8)
             return Response(res.json(), status=res.status_code)
         except Exception:

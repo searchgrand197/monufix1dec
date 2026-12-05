@@ -22,10 +22,11 @@ const {
 } = require('@whiskeysockets/baileys');
 
 const AUTH_DIR = path.join(__dirname, '.baileys_auth');
-const MAX_RECONNECT_DELAY_MS = 30000;
+const MAX_RECONNECT_DELAY_MS = 60000;
+const MAX_RECONNECT_ATTEMPTS = 8;
 // Used only when web.whatsapp.com cannot be reached. A stale Baileys default
 // is rejected with 405 and never produces a QR.
-const PINNED_WA_VERSION = [2, 3000, 1056658690];
+const PINNED_WA_VERSION = [2, 3000, 1057531129];
 
 class WhatsAppClient {
   constructor({ log } = {}) {
@@ -41,6 +42,7 @@ class WhatsAppClient {
     this.onUpdate = () => {};
     this.startPromise = null;
     this.reconnectAttempts = 0;
+    this.reconnectTimer = null;
     this.stopped = false;
   }
 
@@ -81,6 +83,7 @@ class WhatsAppClient {
   start({ resetAuth = false } = {}) {
     if (this.startPromise) return this.startPromise;
     this.stopped = false;
+    this._clearReconnectTimer();
     this.startPromise = this._start({ resetAuth })
       .catch((err) => {
         this.lastError = err && err.message ? err.message : String(err);
@@ -117,6 +120,7 @@ class WhatsAppClient {
       syncFullHistory: false,
       markOnlineOnConnect: false,
       generateHighQualityLinkPreview: false,
+      getMessage: async () => undefined,
     });
 
     this.sock = sock;
@@ -124,6 +128,39 @@ class WhatsAppClient {
     sock.ev.on('connection.update', (update) => {
       void this._onConnectionUpdate(update);
     });
+  }
+
+  _clearReconnectTimer() {
+    if (this.reconnectTimer) {
+      clearTimeout(this.reconnectTimer);
+      this.reconnectTimer = null;
+    }
+  }
+
+  _scheduleReconnect() {
+    if (this.stopped) return;
+    if (this.reconnectAttempts >= MAX_RECONNECT_ATTEMPTS) {
+      this.lastError =
+        'WhatsApp reconnect stopped after too many failures. Click Restart WhatsApp sender.';
+      this.initializing = false;
+      this.log(this.lastError);
+      this.emit();
+      return;
+    }
+
+    const delay = Math.min(
+      MAX_RECONNECT_DELAY_MS,
+      3000 * 2 ** this.reconnectAttempts,
+    );
+    this.reconnectAttempts += 1;
+    this.initializing = true;
+    this.log(`reconnect scheduled in ${delay}ms (attempt ${this.reconnectAttempts}/${MAX_RECONNECT_ATTEMPTS})`);
+    this.emit();
+    this._clearReconnectTimer();
+    this.reconnectTimer = setTimeout(() => {
+      this.reconnectTimer = null;
+      if (!this.stopped) void this.start();
+    }, delay);
   }
 
   async _onConnectionUpdate({ connection, lastDisconnect, qr }) {
@@ -145,6 +182,7 @@ class WhatsAppClient {
       this.qrDataUrl = null;
       this.lastError = null;
       this.reconnectAttempts = 0;
+      this._clearReconnectTimer();
       this.log(`WhatsApp connected as ${(this.sock && this.sock.user && this.sock.user.id) || 'unknown'}`);
       this.emit();
     }
@@ -160,30 +198,24 @@ class WhatsAppClient {
       if (this.stopped) return;
 
       if (statusCode === 405) {
-        this.lastError = 'WhatsApp rejected this client version (405). Restart the sender to fetch a new QR.';
+        // Do not spin forever — that is what pegged CPU on the VPS.
+        this.lastError = 'WhatsApp rejected this client version (405). Click Restart WhatsApp sender.';
         this.initializing = false;
         this.emit();
+        return;
       }
 
       if (statusCode === DisconnectReason.loggedOut) {
         // The session is dead; only a fresh QR scan can restore it.
         this.lastError = 'WhatsApp session was logged out. Scan the QR code again.';
         this.qrDataUrl = null;
+        this.reconnectAttempts = 0;
         this.emit();
         await this.start({ resetAuth: true });
         return;
       }
 
-      const delay = Math.min(
-        MAX_RECONNECT_DELAY_MS,
-        2000 * 2 ** this.reconnectAttempts,
-      );
-      this.reconnectAttempts += 1;
-      this.initializing = true;
-      this.emit();
-      setTimeout(() => {
-        if (!this.stopped) void this.start();
-      }, delay);
+      this._scheduleReconnect();
     }
   }
 
@@ -198,6 +230,7 @@ class WhatsAppClient {
   }
 
   async _closeSocket() {
+    this._clearReconnectTimer();
     if (!this.sock) return;
     const sock = this.sock;
     this.sock = null;
