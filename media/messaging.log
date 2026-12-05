@@ -3699,3 +3699,10 @@ INFO 2026-11-30 14:48:55,784 services 862 135767344709952 [Queue] Message enqueu
 INFO 2026-11-30 14:48:58,170 services 862 135767297889984 [Queue] Message ID 2476 delivered successfully.
 INFO 2026-11-30 17:33:47,009 services 874 135767344709952 [Queue] Message enqueued: ID 2477 to 919416189912
 INFO 2026-11-30 17:33:48,941 services 874 135767297889984 [Queue] Message ID 2477 delivered successfully.
+INFO 2026-12-01 12:17:47,891 whatsapp_runtime 21352 11004 Installing WhatsApp sender dependencies in C:\Users\nvnsa\OneDrive\Desktop\monufix\monufix1dec\message-sender
+INFO 2026-12-01 12:17:51,682 whatsapp_runtime 10952 11480 Starting WhatsApp sender on 127.0.0.1:8787
+INFO 2026-12-01 12:18:08,871 whatsapp_runtime 17328 20852 Another process is already starting the WhatsApp sender; skipping.
+INFO 2026-12-01 12:24:45,918 whatsapp_runtime 10728 15624 Starting WhatsApp sender on 127.0.0.1:8787
+INFO 2026-12-01 12:25:04,380 whatsapp_runtime 12700 21796 WhatsApp sender already running on 127.0.0.1:8787
+INFO 2026-12-01 12:25:30,743 whatsapp_runtime 19132 13200 WhatsApp sender already running on 127.0.0.1:8787
+INFO 2026-12-01 12:28:33,872 whatsapp_runtime 19132 15120 Starting WhatsApp sender on 127.0.0.1:8787
