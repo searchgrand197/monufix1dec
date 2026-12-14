@@ -11,10 +11,9 @@ class Migration(migrations.Migration):
     ]
 
     operations = [
-        migrations.RemoveField(
-            model_name='businesssettings',
-            name='whatsapp_manual_send',
-        ),
+        # whatsapp_manual_send is removed by sibling migration
+        # 0009_remove_businesssettings_whatsapp_manual_send — do not RemoveField
+        # again here or migrate KeyErrors when both branches are applied.
         migrations.AlterField(
             model_name='businesssettings',
             name='updated_at',
