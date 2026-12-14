@@ -46,7 +46,11 @@ class ProductListCreateView(generics.ListCreateAPIView):
 
             qs = qs.filter(current_stock__lte=F("minimum_stock"))
 
+        # Billing autocomplete must stay light — skip the billitem sales aggregate.
+        lite = self.request.query_params.get("lite") == "1"
         search = self.request.query_params.get("search")
+        if lite:
+            return qs.order_by("name")
         if not search:
             from django.db.models import Sum, Q
             from django.db.models.functions import Coalesce

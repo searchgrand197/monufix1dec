@@ -1,7 +1,17 @@
 import { useState } from "react";
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
 import { useNavigate } from "react-router-dom";
-import { TextField, Button, Stack, Box, IconButton, CircularProgress } from "@mui/material";
+import {
+  TextField,
+  Button,
+  Stack,
+  Box,
+  IconButton,
+  CircularProgress,
+  ToggleButton,
+  ToggleButtonGroup,
+  Typography,
+} from "@mui/material";
 import AddIcon from "@mui/icons-material/Add";
 import VisibilityIcon from "@mui/icons-material/Visibility";
 import EditIcon from "@mui/icons-material/Edit";
@@ -24,8 +34,13 @@ interface CustomerRow {
   credit_limit?: number;
 }
 
+type PaymentFilter = "pending" | "zero";
+type AmountSort = "high-low" | "low-high";
+
 export default function CustomerParties() {
   const [search, setSearch] = useState("");
+  const [paymentFilter, setPaymentFilter] = useState<PaymentFilter>("pending");
+  const [amountSort, setAmountSort] = useState<AmountSort>("high-low");
   const [open, setOpen] = useState(false);
   const [editingId, setEditingId] = useState<number | null>(null);
   const [form, setForm] = useState({
@@ -142,6 +157,17 @@ export default function CustomerParties() {
     }
   };
 
+  const rows = data || [];
+  const pendingRows = rows.filter((row) => Number(row.current_due) > 0);
+  const zeroRows = rows.filter((row) => Number(row.current_due) <= 0);
+  const totalPending = pendingRows.reduce((sum, row) => sum + (Number(row.current_due) || 0), 0);
+  const filteredRows = paymentFilter === "pending" ? pendingRows : zeroRows;
+  const visibleRows = [...filteredRows].sort((a, b) => {
+    const left = Number(a.current_due) || 0;
+    const right = Number(b.current_due) || 0;
+    return amountSort === "high-low" ? right - left : left - right;
+  });
+
   const columns: TableColumn<CustomerRow>[] = [
     { id: "code", label: "Code" },
     { id: "shop_name", label: "Customer Name" },
@@ -221,7 +247,28 @@ export default function CustomerParties() {
 
   return (
     <PageShell>
-      <PageHeader title="Retail Customers" subtitle="Manage walk-in / regular customers, pending credit & payment history" />
+      <PageHeader
+        title="Retail Customers"
+        subtitle="Manage walk-in / regular customers, pending credit & payment history"
+        end={
+          <Box sx={{ textAlign: { xs: "left", sm: "right" }, minWidth: 140 }}>
+            <Typography
+              variant="caption"
+              color="text.secondary"
+              fontWeight={700}
+              sx={{ letterSpacing: 0.4, display: "block" }}
+            >
+              Total Pending
+            </Typography>
+            <Typography variant="h6" fontWeight={800} sx={{ color: "var(--color-warning)", lineHeight: 1.2 }}>
+              {formatCurrency(totalPending)}
+            </Typography>
+            <Typography variant="caption" color="text.secondary">
+              {pendingRows.length} customer{pendingRows.length === 1 ? "" : "s"}
+            </Typography>
+          </Box>
+        }
+      />
       <PageToolbar
         searchValue={search}
         onSearchChange={setSearch}
@@ -236,15 +283,62 @@ export default function CustomerParties() {
           icon: <AddIcon />,
         }}
       />
+      <Stack
+        direction={{ xs: "column", sm: "row" }}
+        spacing={1.5}
+        alignItems={{ xs: "stretch", sm: "center" }}
+        sx={{ mb: 2 }}
+      >
+        <ToggleButtonGroup
+          exclusive
+          size="small"
+          value={paymentFilter}
+          onChange={(_, value: PaymentFilter | null) => {
+            if (value) setPaymentFilter(value);
+          }}
+          sx={{
+            "& .MuiToggleButton-root": {
+              textTransform: "none",
+              fontWeight: 700,
+              px: 2,
+            },
+          }}
+        >
+          <ToggleButton value="pending">Pending Payment ({pendingRows.length})</ToggleButton>
+          <ToggleButton value="zero">Zero Payment ({zeroRows.length})</ToggleButton>
+        </ToggleButtonGroup>
+        <ToggleButtonGroup
+          exclusive
+          size="small"
+          value={amountSort}
+          onChange={(_, value: AmountSort | null) => {
+            if (value) setAmountSort(value);
+          }}
+          sx={{
+            "& .MuiToggleButton-root": {
+              textTransform: "none",
+              fontWeight: 700,
+              px: 2,
+            },
+          }}
+        >
+          <ToggleButton value="high-low">High to Low</ToggleButton>
+          <ToggleButton value="low-high">Low to High</ToggleButton>
+        </ToggleButtonGroup>
+      </Stack>
       {isLoading ? (
         <LoadingState />
       ) : (
         <AppTable
           columns={columns}
-          rows={data || []}
+          rows={visibleRows}
           pageSize={10}
           getRowKey={(r) => r.id}
-          emptyMessage="No customers found — add your first retail customer"
+          emptyMessage={
+            paymentFilter === "pending"
+              ? "No customers with pending payment"
+              : "No customers with zero pending payment"
+          }
           onRowClick={(r) => navigate(`/customer/customers/${r.id}`)}
         />
       )}

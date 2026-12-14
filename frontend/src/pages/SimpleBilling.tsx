@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import toast from "react-hot-toast";
 import { useSearchParams } from "react-router-dom";
 import {
@@ -45,6 +45,7 @@ import { sumLineAmounts, billTotal, roundMoney, lineAmountWithDisc } from "@/uti
 import type { BillLine, BillLineField } from "@/types";
 import { decimalNumberFieldProps, integerNumberFieldProps } from "@/utils/numberField";
 import QuickAddProductDialog from "@/components/products/QuickAddProductDialog";
+import MobileBillingProductSearch from "@/components/billing/MobileBillingProductSearch";
 
 type PortalProductRow = {
   id: number;
@@ -142,16 +143,39 @@ export default function SimpleBilling() {
     setPaymentOpen(false);
   };
 
-  const handleProductSearch = async (q: string) => {
+  const handleProductSearch = (q: string) => {
     setProductSearch(q);
-    const trimmed = q.trim();
-    const { data } = await portalApi.products(
-      trimmed ? { search: trimmed } : { all: true }
-    );
-    const rows = data as PortalProductRow[];
-    rows.forEach((p) => portalProductCache.current.set(p.id, p));
-    setProducts(rows);
   };
+
+  useEffect(() => {
+    let cancelled = false;
+    const run = async () => {
+      const trimmed = productSearch.trim();
+      const { data } = await portalApi.products(
+        trimmed ? { search: trimmed } : undefined
+      );
+      if (cancelled) return;
+      const rows = data as PortalProductRow[];
+      rows.forEach((p) => portalProductCache.current.set(p.id, p));
+      setProducts(rows);
+    };
+    void run();
+    return () => {
+      cancelled = true;
+    };
+  }, [productSearch]);
+
+  const productOptions = useMemo(
+    () =>
+      products.map((p) => ({
+        id: p.id,
+        name: p.name,
+        code: p.code,
+        priceText: formatCurrency(p.retail_rate ?? p.your_rate),
+        stockText: "",
+      })),
+    [products]
+  );
 
   const resolvePortalProduct = (productId: number): PortalProductRow | undefined => {
     return products.find((p) => p.id === productId) ?? portalProductCache.current.get(productId);
@@ -181,7 +205,6 @@ export default function SimpleBilling() {
   };
 
   useEffect(() => {
-    void handleProductSearch("");
     if (editId) {
       setDraftRestored(true);
       return;
@@ -421,7 +444,7 @@ export default function SimpleBilling() {
           const mappedLines = await Promise.all(
             (bill.items || []).map(async (item: any) => {
               try {
-                const searchRes = await portalApi.products({ search: item.product_code, all: true });
+                const searchRes = await portalApi.products({ search: item.product_code });
                 const matchingProducts = searchRes.data as PortalProductRow[];
                 const prod = matchingProducts.find((p) => p.id === item.product);
                 if (!prod) throw new Error("Product not found in portal");
@@ -805,108 +828,20 @@ export default function SimpleBilling() {
         </Box>
         {lines.length === 0 || productSearchRowOpen ? (
         <Box className="billing-mobile-search-bar">
-          <Autocomplete
-            size="small"
-            fullWidth
-            openOnFocus={true}
-            options={(() => {
-              const base = products.map((p) => ({
-                id: p.id,
-                name: p.name,
-                code: p.code,
-                priceText: formatCurrency(p.retail_rate ?? p.your_rate),
-                stockText: "",
-                isLowStock: Boolean(p.is_low_stock),
-              }));
-              if (productSearch && productSearch.trim()) {
-                const query = productSearch.trim().toLowerCase();
-                const exactMatch = products.some((p) => p.name.toLowerCase() === query);
-                if (!exactMatch) {
-                  base.push({
-                    id: -9999,
-                    name: `+ Add "${productSearch.trim()}" as new product`,
-                    code: "QUICK_ADD",
-                    priceText: "",
-                    stockText: "",
-                    isLowStock: false,
-                  });
-                }
-              }
-              return base;
-            })()}
-            getOptionLabel={(option) => option.name}
-            inputValue={productSearch}
-            onInputChange={(_, value, reason) => {
-              if (reason === "reset") return;
-              void handleProductSearch(value);
+          <MobileBillingProductSearch
+            productSearch={productSearch}
+            options={productOptions}
+            onProductSearchChange={handleProductSearch}
+            productSearchInputRef={productRef}
+            onQuickAddProduct={(name) => {
+              setQuickAddName(name);
+              setQuickAddOpen(true);
             }}
-            clearOnBlur={false}
-            filterOptions={(opts) => opts}
-            onChange={(_, option) => {
-              if (option) {
-                if (option.id === -9999) {
-                  setQuickAddName(productSearch);
-                  setQuickAddOpen(true);
-                } else {
-                  const selected = resolvePortalProduct(option.id);
-                  if (selected) addProduct(selected);
-                  else toast.error("Could not add product — search and select again");
-                }
-              }
+            onSelectProduct={(productId) => {
+              const selected = resolvePortalProduct(productId);
+              if (selected) addProduct(selected);
+              else toast.error("Could not add product — search and select again");
             }}
-            renderOption={(props, option) => {
-              if (option.id === -9999) {
-                return (
-                  <Box component="li" {...props} key={option.id} sx={{ py: 1.5, px: 2, color: "primary.main" }}>
-                    <Typography variant="body2" color="primary" fontWeight={700}>
-                      {option.name}
-                    </Typography>
-                  </Box>
-                );
-              }
-              return (
-                <Box component="li" {...props} key={option.id} sx={{ py: 1 }}>
-                  <Box sx={{ width: "100%" }}>
-                    <Box sx={{ display: "flex", justifyContent: "space-between", gap: 1 }}>
-                      <Typography variant="body2" fontWeight={700}>
-                        {option.name}
-                      </Typography>
-                      <Typography variant="body2" fontWeight={700} color="primary.main">
-                        {option.priceText}
-                      </Typography>
-                    </Box>
-                    <Box sx={{ display: "flex", justifyContent: "space-between", mt: 0.25 }}>
-                      <Typography variant="caption" color="text.secondary">
-                        {option.code}
-                      </Typography>
-                      {option.stockText && (
-                        <Typography variant="caption" color="success.main" fontWeight={600}>
-                          {option.stockText}
-                        </Typography>
-                      )}
-                    </Box>
-                  </Box>
-                </Box>
-              );
-            }}
-            renderInput={(params) => (
-              <TextField
-                {...params}
-                variant="outlined"
-                placeholder="Search items to add..."
-                inputRef={productRef}
-                slotProps={{
-                  input: {
-                    ...params.InputProps,
-                    startAdornment: (
-                      <InputAdornment position="start">
-                        <SearchIcon color="action" fontSize="small" />
-                      </InputAdornment>
-                    ),
-                  }
-                }}
-              />
-            )}
           />
         </Box>
         ) : (
@@ -1406,14 +1341,8 @@ export default function SimpleBilling() {
               setQuickAddName(name);
               setQuickAddOpen(true);
             }}
-            productOptions={products.map((p) => ({
-              id: p.id,
-              name: p.name,
-              code: p.code,
-              priceText: formatCurrency(p.retail_rate ?? p.your_rate),
-              stockText: "",
-            }))}
-            onProductSearchChange={(q) => void handleProductSearch(q)}
+            productOptions={productOptions}
+            onProductSearchChange={handleProductSearch}
             onSelectProduct={(productId) => {
               const selected = resolvePortalProduct(productId);
               if (selected) addProduct(selected);

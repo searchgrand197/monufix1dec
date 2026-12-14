@@ -4,10 +4,12 @@ interface PageHeaderProps {
   title: string;
   subtitle?: React.ReactNode;
   action?: { label: string; onClick: () => void; icon?: React.ReactNode };
+  /** Optional content on the right (e.g. totals). Shown before `action` if both set. */
+  end?: React.ReactNode;
   size?: "page" | "section";
 }
 
-export default function PageHeader({ title, subtitle, action, size = "page" }: PageHeaderProps) {
+export default function PageHeader({ title, subtitle, action, end, size = "page" }: PageHeaderProps) {
   const isPage = size === "page";
 
   return (
@@ -37,16 +39,30 @@ export default function PageHeader({ title, subtitle, action, size = "page" }: P
           </Box>
         )}
       </Box>
-      {action && (
-        <Button
-          variant="contained"
-          className="gradient-button"
-          startIcon={action.icon}
-          onClick={action.onClick}
-          sx={{ alignSelf: { xs: "stretch", sm: "center" }, flexShrink: 0 }}
+      {(end || action) && (
+        <Box
+          sx={{
+            display: "flex",
+            alignItems: "center",
+            gap: 1.5,
+            flexShrink: 0,
+            alignSelf: { xs: "stretch", sm: "center" },
+            justifyContent: { xs: "space-between", sm: "flex-end" },
+          }}
         >
-          {action.label}
-        </Button>
+          {end}
+          {action && (
+            <Button
+              variant="contained"
+              className="gradient-button"
+              startIcon={action.icon}
+              onClick={action.onClick}
+              sx={{ flexShrink: 0 }}
+            >
+              {action.label}
+            </Button>
+          )}
+        </Box>
       )}
     </Box>
   );

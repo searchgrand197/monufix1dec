@@ -146,22 +146,35 @@ class CustomerPortalProductsView(CustomerPortalMixin, APIView):
         if customer.code != "CUS-WALK":
             return Response({"detail": "Unauthorized."}, status=401)
 
-        qs = Product.objects.filter(is_active=True)
+        # Keep search fast for Quick Sale: never join bill items, always cap rows.
+        SEARCH_LIMIT = 40
+        ALL_LIMIT = 200
+
+        qs = Product.objects.filter(is_active=True).only(
+            "id",
+            "code",
+            "name",
+            "image",
+            "unit",
+            "pieces_per_pack",
+            "packs_per_box",
+            "allow_length_sale",
+            "length_per_piece_m",
+            "current_stock",
+            "minimum_stock",
+            "sale_price",
+            "retail_price",
+        )
         search = (request.query_params.get("search") or "").strip()
         all_products = request.query_params.get("all") == "true"
         if search:
-            qs = qs.filter(Q(name__icontains=search) | Q(code__icontains=search)).order_by("name")
+            qs = qs.filter(Q(name__icontains=search) | Q(code__icontains=search)).order_by("name")[
+                :SEARCH_LIMIT
+            ]
         elif all_products:
-            qs = qs.order_by("name")
+            qs = qs.order_by("name")[:ALL_LIMIT]
         else:
-            from django.db.models import Sum
-            from django.db.models.functions import Coalesce
-            qs = qs.annotate(
-                total_sold=Coalesce(
-                    Sum("billitem__quantity", filter=Q(billitem__bill__is_cancelled=False)),
-                    0
-                )
-            ).order_by("-total_sold", "name")[:20]
+            qs = qs.order_by("name")[:SEARCH_LIMIT]
 
         rows = []
         for p in qs:

@@ -1,7 +1,19 @@
 import { useState } from "react";
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
 import { useNavigate } from "react-router-dom";
-import { TextField, Button, Stack, Box, IconButton, CircularProgress, Checkbox, FormControlLabel } from "@mui/material";
+import {
+  TextField,
+  Button,
+  Stack,
+  Box,
+  IconButton,
+  CircularProgress,
+  Checkbox,
+  FormControlLabel,
+  ToggleButton,
+  ToggleButtonGroup,
+  Typography,
+} from "@mui/material";
 import AddIcon from "@mui/icons-material/Add";
 import VisibilityIcon from "@mui/icons-material/Visibility";
 import PaymentsIcon from "@mui/icons-material/Payments";
@@ -19,8 +31,13 @@ interface Props {
   type?: "wholesale" | "retail";
 }
 
+type PaymentFilter = "pending" | "zero";
+type AmountSort = "high-low" | "low-high";
+
 export default function Customers({ embedded, type }: Props) {
   const [search, setSearch] = useState("");
+  const [paymentFilter, setPaymentFilter] = useState<PaymentFilter>("pending");
+  const [amountSort, setAmountSort] = useState<AmountSort>("high-low");
   const [open, setOpen] = useState(false);
   const [editingId, setEditingId] = useState<number | null>(null);
   const [form, setForm] = useState({
@@ -129,6 +146,34 @@ export default function Customers({ embedded, type }: Props) {
   };
 
   const rows = ((data as Customer[]) || []).filter((c) => c.code !== "CUS-WALK");
+  const pendingRows = rows.filter((row) => Number(row.current_due) > 0);
+  const zeroRows = rows.filter((row) => Number(row.current_due) <= 0);
+  const totalPending = pendingRows.reduce((sum, row) => sum + (Number(row.current_due) || 0), 0);
+  const filteredRows = paymentFilter === "pending" ? pendingRows : zeroRows;
+  const visibleRows = [...filteredRows].sort((a, b) => {
+    const left = Number(a.current_due) || 0;
+    const right = Number(b.current_due) || 0;
+    return amountSort === "high-low" ? right - left : left - right;
+  });
+
+  const totalPendingBlock = (
+    <Box sx={{ textAlign: { xs: "left", sm: "right" }, minWidth: 140 }}>
+      <Typography
+        variant="caption"
+        color="text.secondary"
+        fontWeight={700}
+        sx={{ letterSpacing: 0.4, display: "block" }}
+      >
+        Total Pending
+      </Typography>
+      <Typography variant="h6" fontWeight={800} sx={{ color: "var(--color-warning)", lineHeight: 1.2 }}>
+        {formatCurrency(totalPending)}
+      </Typography>
+      <Typography variant="caption" color="text.secondary">
+        {pendingRows.length} part{pendingRows.length === 1 ? "y" : "ies"}
+      </Typography>
+    </Box>
+  );
 
   const columns: TableColumn<Customer>[] = [
     { id: "code", label: "Code" },
@@ -139,11 +184,20 @@ export default function Customers({ embedded, type }: Props) {
       id: "current_due",
       label: "Due",
       align: "right",
-      render: (r) => (
-        <Box component="span" sx={{ color: "var(--color-warning)", fontWeight: 700 }}>
-          {formatCurrency(r.current_due || 0)}
-        </Box>
-      ),
+      render: (r) => {
+        const hasDue = Number(r.current_due) > 0;
+        return (
+          <Box
+            component="span"
+            sx={{
+              color: hasDue ? "var(--color-warning)" : "var(--color-success)",
+              fontWeight: 700,
+            }}
+          >
+            {formatCurrency(r.current_due || 0)}
+          </Box>
+        );
+      },
     },
     {
       id: "actions",
@@ -195,7 +249,22 @@ export default function Customers({ embedded, type }: Props) {
   const body = (
     <>
       {!embedded && (
-        <PageHeader title="Parties" subtitle="Parties with ledger, credit & billing history" />
+        <PageHeader
+          title="Parties"
+          subtitle="Parties with ledger, credit & billing history"
+          end={totalPendingBlock}
+        />
+      )}
+      {embedded && (
+        <Box
+          sx={{
+            display: "flex",
+            justifyContent: "flex-end",
+            mb: 1.5,
+          }}
+        >
+          {totalPendingBlock}
+        </Box>
       )}
       <PageToolbar
         searchValue={search}
@@ -211,10 +280,64 @@ export default function Customers({ embedded, type }: Props) {
           icon: <AddIcon />,
         }}
       />
+      <Stack
+        direction={{ xs: "column", sm: "row" }}
+        spacing={1.5}
+        alignItems={{ xs: "stretch", sm: "center" }}
+        sx={{ mb: 2 }}
+      >
+        <ToggleButtonGroup
+          exclusive
+          size="small"
+          value={paymentFilter}
+          onChange={(_, value: PaymentFilter | null) => {
+            if (value) setPaymentFilter(value);
+          }}
+          sx={{
+            "& .MuiToggleButton-root": {
+              textTransform: "none",
+              fontWeight: 700,
+              px: 2,
+            },
+          }}
+        >
+          <ToggleButton value="pending">Pending Payment ({pendingRows.length})</ToggleButton>
+          <ToggleButton value="zero">Zero Payment ({zeroRows.length})</ToggleButton>
+        </ToggleButtonGroup>
+        <ToggleButtonGroup
+          exclusive
+          size="small"
+          value={amountSort}
+          onChange={(_, value: AmountSort | null) => {
+            if (value) setAmountSort(value);
+          }}
+          sx={{
+            "& .MuiToggleButton-root": {
+              textTransform: "none",
+              fontWeight: 700,
+              px: 2,
+            },
+          }}
+        >
+          <ToggleButton value="high-low">High to Low</ToggleButton>
+          <ToggleButton value="low-high">Low to High</ToggleButton>
+        </ToggleButtonGroup>
+      </Stack>
       {isLoading ? (
         <LoadingState />
       ) : (
-        <AppTable columns={columns} rows={rows} getRowKey={(r) => r.id} emptyMessage="No parties — add your first party" />
+        <AppTable
+          columns={columns}
+          rows={visibleRows}
+          pageSize={10}
+          getRowKey={(r) => r.id}
+          emptyMessage={
+            paymentFilter === "pending"
+              ? "No parties with pending payment"
+              : "No parties with zero pending payment"
+          }
+          onRowClick={(r) => navigate(`/wholesale/parties/customers/${r.id}`)}
+        />
       )}
       <AppDialog
         open={open}

@@ -14,6 +14,7 @@ import DeleteIcon from "@mui/icons-material/Delete";
 import { forwardRef, useCallback, useEffect, useImperativeHandle, useRef, useState } from "react";
 import BillingErpDesktopTable from "./BillingErpDesktopTable";
 import { formatCurrency } from "@/utils/format";
+import { useLocalDebouncedInput } from "@/hooks/useLocalDebouncedInput";
 import { lineAmountWithDisc } from "@/utils/money";
 import { decimalNumberFieldProps, integerNumberFieldProps, parseDecimalInput } from "@/utils/numberField";
 import type { BillLine, BillLineField } from "@/types";
@@ -150,16 +151,23 @@ function ProductSearchField({
   | "productSearchInputRef"
   | "onQuickAddProduct"
 >) {
+  const { value: inputValue, setInputValue } = useLocalDebouncedInput(
+    productSearch ?? "",
+    onProductSearchChange ?? (() => undefined),
+    200
+  );
+
   if (!onProductSearchChange || !onSelectProduct) return null;
 
-  const options = [...productOptions];
-  if (productSearch && productSearch.trim()) {
-    const query = productSearch.trim().toLowerCase();
+  const trimmedInput = inputValue.trim();
+  const options = productOptions.length ? productOptions.slice() : [];
+  if (trimmedInput) {
+    const query = trimmedInput.toLowerCase();
     const exactMatch = productOptions.some((p) => p.name.toLowerCase() === query);
     if (!exactMatch) {
       options.push({
         id: -9999,
-        name: `+ Add "${productSearch.trim()}" as new product`,
+        name: `+ Add "${trimmedInput}" as new product`,
         code: "QUICK_ADD",
         priceText: "",
       } as any);
@@ -173,17 +181,17 @@ function ProductSearchField({
       openOnFocus={true}
       options={options}
       getOptionLabel={(option) => option.name}
-      inputValue={productSearch ?? ""}
+      inputValue={inputValue}
       onInputChange={(_, value, reason) => {
         if (reason === "reset") return;
-        onProductSearchChange(value);
+        setInputValue(value);
       }}
       clearOnBlur={false}
       filterOptions={(opts) => opts}
       onChange={(_, option) => {
         if (option) {
           if (option.id === -9999) {
-            onQuickAddProduct?.(productSearch ?? "");
+            onQuickAddProduct?.(inputValue);
           } else {
             onSelectProduct(option.id);
           }
@@ -194,7 +202,7 @@ function ProductSearchField({
           e.preventDefault();
           const first = options[0];
           if (first.id === -9999) {
-            onQuickAddProduct?.(productSearch ?? "");
+            onQuickAddProduct?.(inputValue);
           } else {
             onSelectProduct(first.id);
           }

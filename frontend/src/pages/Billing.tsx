@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import toast from "react-hot-toast";
 import { useSearchParams } from "react-router-dom";
@@ -12,13 +12,11 @@ import {
   Typography,
   useMediaQuery,
   useTheme,
-  Autocomplete,
   TextField,
   Dialog,
   DialogTitle,
   DialogContent,
   DialogActions,
-  InputAdornment,
   Collapse,
 } from "@mui/material";
 import PersonIcon from "@mui/icons-material/Person";
@@ -56,6 +54,7 @@ import { AppOutlinedField } from "@/components/ui";
 import type { BillLine, BillLineField, BillingContext, Customer, Product, RateHint } from "@/types";
 import { decimalNumberFieldProps, integerNumberFieldProps } from "@/utils/numberField";
 import QuickAddProductDialog from "@/components/products/QuickAddProductDialog";
+import MobileBillingProductSearch from "@/components/billing/MobileBillingProductSearch";
 
 export default function Billing() {
   const LAST_CUSTOMER_KEY = "billing_last_customer_id";
@@ -107,9 +106,39 @@ export default function Billing() {
 
   const { data: products } = useQuery({
     queryKey: ["products-billing", organizationId, productSearch],
-    queryFn: () => productsApi.list({ search: productSearch }).then((r) => r.data.results || r.data),
+    queryFn: () =>
+      productsApi
+        .list({ search: productSearch, lite: "1" })
+        .then((r) => r.data.results || r.data),
   });
   const productList = (products as Product[]) || [];
+  const productOptions = useMemo(
+    () =>
+      productList.map((p) => ({
+        id: p.id,
+        name: p.name,
+        code: p.code,
+        stockText: "",
+        priceText: formatCurrency(p.sale_price),
+        globalRateText: formatCurrency(Number(rateHints[p.id]?.global_rate ?? p.sale_price)),
+        partyRateText:
+          rateHints[p.id]?.party_rate == null
+            ? null
+            : formatCurrency(Number(rateHints[p.id]?.party_rate)),
+      })),
+    [productList, rateHints]
+  );
+  const mobileProductOptions = useMemo(
+    () =>
+      productList.map((p) => ({
+        id: p.id,
+        name: p.name,
+        code: p.code,
+        stockText: "",
+        priceText: formatCurrency(p.sale_price),
+      })),
+    [productList]
+  );
 
   const { data: context, refetch: refetchContext } = useQuery({
     queryKey: ["billing-context", customer?.id, selectedProductId],
@@ -828,102 +857,19 @@ export default function Billing() {
         </Box>
         {lines.length === 0 || productSearchRowOpen ? (
         <Box className="billing-mobile-search-bar">
-          <Autocomplete
-            size="small"
-            fullWidth
-            options={(() => {
-              const base = productList.map((p) => ({
-                id: p.id,
-                name: p.name,
-                code: p.code,
-                stockText: "",
-                priceText: formatCurrency(p.sale_price),
-              }));
-              if (productSearch && productSearch.trim()) {
-                const query = productSearch.trim().toLowerCase();
-                const exactMatch = productList.some((p) => p.name.toLowerCase() === query);
-                if (!exactMatch) {
-                  base.push({
-                    id: -9999,
-                    name: `+ Add "${productSearch.trim()}" as new product`,
-                    code: "QUICK_ADD",
-                    stockText: "",
-                    priceText: "",
-                  });
-                }
-              }
-              return base;
-            })()}
-            getOptionLabel={(option) => option.name}
-            inputValue={productSearch}
-            onInputChange={(_, value, reason) => {
-              if (reason === "reset") return;
-              setProductSearch(value);
+          <MobileBillingProductSearch
+            productSearch={productSearch}
+            options={mobileProductOptions}
+            onProductSearchChange={setProductSearch}
+            productSearchInputRef={productRef}
+            onQuickAddProduct={(name) => {
+              setQuickAddName(name);
+              setQuickAddOpen(true);
             }}
-            clearOnBlur={false}
-            filterOptions={(opts) => opts}
-            onChange={(_, option) => {
-              if (option) {
-                if (option.id === -9999) {
-                  setQuickAddName(productSearch);
-                  setQuickAddOpen(true);
-                } else {
-                  const selected = productList.find((p) => p.id === option.id);
-                  if (selected) void addProduct(selected);
-                }
-              }
+            onSelectProduct={(productId) => {
+              const selected = productList.find((p) => p.id === productId);
+              if (selected) void addProduct(selected);
             }}
-            renderOption={(props, option) => {
-              if (option.id === -9999) {
-                return (
-                  <Box component="li" {...props} key={option.id} sx={{ py: 1.5, px: 2, color: "primary.main" }}>
-                    <Typography variant="body2" color="primary" fontWeight={700}>
-                      {option.name}
-                    </Typography>
-                  </Box>
-                );
-              }
-              return (
-                <Box component="li" {...props} key={option.id} sx={{ py: 1 }}>
-                  <Box sx={{ width: "100%" }}>
-                    <Box sx={{ display: "flex", justifyContent: "space-between", gap: 1 }}>
-                      <Typography variant="body2" fontWeight={700}>
-                        {option.name}
-                      </Typography>
-                      <Typography variant="body2" fontWeight={700} color="primary.main">
-                        {option.priceText}
-                      </Typography>
-                    </Box>
-                    <Box sx={{ display: "flex", justifyContent: "space-between", mt: 0.25 }}>
-                      <Typography variant="caption" color="text.secondary">
-                        {option.code}
-                      </Typography>
-                      {option.stockText && (
-                        <Typography variant="caption" color="success.main" fontWeight={600}>
-                          {option.stockText}
-                        </Typography>
-                      )}
-                    </Box>
-                  </Box>
-                </Box>
-              );
-            }}
-            renderInput={(params) => (
-              <TextField
-                {...params}
-                variant="outlined"
-                placeholder="Search items to add..."
-                inputRef={productRef}
-                InputProps={{
-                  ...params.InputProps,
-                  startAdornment: (
-                    <InputAdornment position="start">
-                      <SearchIcon color="action" fontSize="small" />
-                    </InputAdornment>
-                  ),
-                }}
-              />
-            )}
           />
         </Box>
         ) : (
@@ -1448,18 +1394,7 @@ export default function Billing() {
               setQuickAddName(name);
               setQuickAddOpen(true);
             }}
-            productOptions={productList.map((p) => ({
-              id: p.id,
-              name: p.name,
-              code: p.code,
-              stockText: "",
-              priceText: formatCurrency(p.sale_price),
-              globalRateText: formatCurrency(Number(rateHints[p.id]?.global_rate ?? p.sale_price)),
-              partyRateText:
-                rateHints[p.id]?.party_rate == null
-                  ? null
-                  : formatCurrency(Number(rateHints[p.id]?.party_rate)),
-            }))}
+            productOptions={productOptions}
             onProductSearchChange={setProductSearch}
             onSelectProduct={(productId) => {
               const selected = productList.find((p) => p.id === productId);
